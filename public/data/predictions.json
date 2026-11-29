@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T06:10:23.425Z",
+  "lastUpdated": "2026-11-29T09:06:43.562Z",
   "items": [
     {
       "provider": "Anthropic",
@@ -30,7 +30,7 @@
       "name": "Grok 4.8+",
       "date": "2026-12-09",
       "precision": "after",
-      "probability": 0.49,
+      "probability": 0.495,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
@@ -38,7 +38,7 @@
       "name": "DeepSeek Pro",
       "date": "2026-12-31",
       "precision": "after",
-      "probability": 0.195,
+      "probability": 0.225,
       "url": "https://polymarket.com/event/next-deepseek-pro-released-byptptpt"
     }
   ]
