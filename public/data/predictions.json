@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T00:17:47.277Z",
+  "lastUpdated": "2026-11-30T03:09:13.327Z",
   "items": [
     {
       "provider": "Anthropic",
@@ -14,7 +14,7 @@
       "name": "Gemini Argon",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.405,
+      "probability": 0.45,
       "url": "https://polymarket.com/event/next-gemini-argon-released-byptptpt-20261014"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Grok 4.8+",
       "date": "2026-12-09",
       "precision": "near",
-      "probability": 0.56,
+      "probability": 0.52,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
