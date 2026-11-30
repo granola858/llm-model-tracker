@@ -1,7 +1,97 @@
 {
-  "lastUpdated": "2026-11-30T15:06:53.421Z",
+  "lastUpdated": "2026-11-30T18:08:27.027Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9hbnRocm9waWMtZGVsYXlzLWFpLW1vZGVsLXRyYWluaW5nLXRvLWFkZHJlc3Mtc2FmZXR5LXNlbGYtaW1wcm92ZW1lbnQtY29uY2VybnMv",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "source": "Ars Technica AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-11-30T17:22:08.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL25ldy1haS1kcml2ZW4tY2hlbWlzdHJ5LWRpc2NvdmVyeS1wb2ludHMtdGhlLXdheS10by1hbGllbi1zY2llbmNlLw==",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-11-30T17:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2dvb2dsZS1iYWNrdHJhY2tzLW9uLWNvbnRyb3ZlcnNpYWwtYWktdHJhaW5pbmctcG9saWN5Lw==",
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-11-30T16:44:41.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvb2xtaWNybw==",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T16:17:39.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL252aWRpYS10aWdodGVucy1jaGlwLWNvbnRyb2xzLXdpdGgtbmV3LWhpcmVzLWFuZC10cmFja2luZy1yZXF1aXJlbWVudHMv",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T16:15:45.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2FudGhyb3BpYy1kZWxheXMtaXRzLW5leHQtYWktbW9kZWwtYXMtYW1vZGVpLWNhbGxzLWZvci1sYXdzLXRvLXNsb3ctdGhlLWZyb250aWVyLw==",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-11-30T15:59:45.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL3RhaXdhbnMtZ2lnYWJ5dGUtc2F5cy1udmlkaWEtc2VydmVyLXJlcG9ydGVkbHktaW4tY2hpbmEtd2FzLXNoaXBwZWQtdG8tbWFsYXlzaWEv",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T15:45:19.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NjQ1My9hcHBsZS1zaXJpLWFpLWFzc29jaWF0ZWQtcHJlc3MtY25uLWJiYw==",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date i...",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-11-30T15:15:41.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDY1MTEvYW50aHJvcGljLWNlby1kYXJpby1hbW9kZWktYWktc2xvd2Rvd24=",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legi...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source": "The Verge AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-11-30T15:10:04.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1ncmFuaXRlL2dyYW5pdGUtZG9jbGluZy12Mi1jb21wYWN0LXZpc2lvbi1sYW5ndWFnZS1tb2RlbHM=",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T15:10:01.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2FwcGxlLXN0cmlrZXMtZGVhbHMtd2l0aC1uZXdzLXB1Ymxpc2hlcnMtdG8tbWFrZS1zaXJpLWFpLW1vcmUtdXNlZnVsLw==",
       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
@@ -19,15 +109,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-11-30T15:03:11.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1ncmFuaXRlL2dyYW5pdGUtZW1iZWRkaW5nLTc0OG0tdmlzaW9uLXIy",
-      "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T15:00:45.000Z"
     },
     {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9zZWFyY2gtc2VydmljZXMtaGlzdG9yeS1jb250cm9scy8=",
@@ -50,7 +131,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL3RoaXMtc3RhcnR1cC11c2VzLWFpLXRvLXByZWRpY3QtYnVpbGRpbmctYW5kLWJyaWRnZS1jb2xsYXBzZXMtZnJvbS1zcGFjZS8=",
       "title": "This startup uses AI to predict building and bridge collapses from space",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
       "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -59,7 +140,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL25leHQtZ2VuLWNwdS1zdGFydHVwLW51dmFjb3JlLWhpdHMtMi0yYi12YWx1YXRpb24v",
       "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
       "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -138,15 +219,6 @@
       "publishedAt": "2026-11-29T15:36:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI4L2FudGhyb3BpYy1kZW5pZXMtdGhhdC1jbGF1ZGUtaXMtdHJhaW5lZC10by1zYWJvdGFnZS13b3JrLw==",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-11-28T20:45:00.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NTMzNy9zYW1zdW5nLXJlY29tcG9zZS1haS1jYW1lcmE=",
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui...",
@@ -154,24 +226,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-11-28T18:54:58.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI4L29wZW5haXMtbmV3LWNvdW50ZXJzdWl0LWFjY3VzZXMtYXBwbGUtb2YtdW5sYXdmdWxseS1wcmVzc3VyaW5nLXZlbmRvcnMv",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-28T17:46:47.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI4L3Nha2FuYS1haXMtY2VvLXNheXMtaXRzLWhvbWVncm93bi1tb2RlbHMtYXJlLWFib3V0LW1vcmUtdGhhbi1qYXBhbnMtbmF0aW9uYWwtc2VjdXJpdHkv",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-28T14:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0MTgwMS9hbmRyb2lkLWludGVsbGlnZW5jZS1jcmVhdGUtbXktd2lkZ2V0LWdlbWluaQ==",
@@ -190,24 +244,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI2L252aWRpYS1oaXRzLXBhdXNlLW9uLWNoaXAtc2hpcG1lbnRzLXRvLXNvdXRoZWFzdC1hc2lhLw==",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-26T20:03:54.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI2L2FzLWFudGhyb3BpYy1pcG9zLWdyYW5kLXRoZWZ0LWF1dG8tdmktcHJvdmVzLXdoeS1lZmZpY2llbmN5LWlzbnQtYS12aXJ0dWUv",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-11-26T16:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2dnbWwtb3JnL2xsYW1hY3BwLWFtZC1iZW5jaA==",
@@ -246,15 +282,6 @@
       "publishedAt": "2026-11-25T21:51:26.000Z"
     },
     {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvd2hlcmUtc2NpZW50aXN0cy1kcmF3LXRoZS1saW5lLW9uLWFpLWFnZW50cw==",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T18:52:55.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3NjaWVuY2UvMTA0MjI3OC9zcGFjZXgtZmNjLXN0YXJtaW5kLWFpLXNwYWNlLWRhdGEtY2VudGVycw==",
       "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
       "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing t...",
@@ -271,24 +298,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-11-25T16:47:14.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2dhZGdldHMvMTA0MjE2Mi9ub3RoaW5nLWVhci1ub3RlLWFpLWVhcmJ1ZHMtcmV2ZWFs",
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize yo...",
-      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T16:00:59.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0MjA3MS9tZXRhLWFtYXpvbi1tdXNlLWFpLXNob3BwaW5nLWRpc2N1c3Npb25z",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of prod...",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T14:12:33.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9haS1jYW4tZG8tdGhlLWNhbGN1bGF0aW9ucy1waHlzaWNpc3RzLWFyZS1maWd1cmluZy1vdXQtd2hhdC1jb21lcy1uZXh0Lw==",
@@ -496,15 +505,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-22T00:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9nb29nbGVzLWxhdGVzdC1zZWFyY2gtcGFnZS1yZWRlc2lnbi1kcm9wcy10aGUtc2VhcmNoLWJ1dHRvbi1hZGRzLWFpLXNpZGViYXIv",
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "summary": "Google search is making it even easier to access AI tools on the search page.",
-      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-20T21:58:29.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2NvbWJhdHRpbmctYWR2ZXJzYXJpYWwtZGlzdGlsbGF0aW9u",
