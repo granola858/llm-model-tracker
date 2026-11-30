@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-11-30T09:09:47.267Z",
+  "lastUpdated": "2026-11-30T12:10:04.441Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL0FybS9lZGdlLWFpLWluLXdvbmRlcmxhbmQ=",
+      "title": "Edge AI in wonderland",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T11:16:32.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI5L2Zyb20tc21hcnQtY29udGFjdC1sZW5zZXMtdG8tc21hcnQtYmFuZGFnZXMtdGVjaC1pcy1nZXR0aW5nLWNsb3Nlci10by10aGUtaHVtYW4tYm9keS8=",
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -532,15 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-11-19T18:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2RpYWxvZ3Vlcy13YWx0ZXItaXNhYWNzb24v",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp\">Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human jud...",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-19T17:00:00.000Z"
     }
   ]
 }
