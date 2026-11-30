@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-11-29T21:05:57.040Z",
+  "lastUpdated": "2026-11-30T00:17:45.533Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI5L2Zyb20tc21hcnQtY29udGFjdC1sZW5zZXMtdG8tc21hcnQtYmFuZGFnZXMtdGVjaC1pcy1nZXR0aW5nLWNsb3Nlci10by10aGUtaHVtYW4tYm9keS8=",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-29T21:54:57.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDYwMjMvamVuc2VuLWh1YW5nLXNjaGVkdWxlZC10by10ZXN0aWZ5LWJlZm9yZS1jb25ncmVzcy10aGlzLXdlZWs=",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door sess...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-29T21:43:48.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI5L3doYXRldmVyLXlvdS1kby13aXRoLWFpLWRvbnQtdXNlLWl0LXRvLXNlY3JldGx5LXJlY29yZC15b3VyLWRhdGVzLw==",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-29T21:29:31.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI5L3JvY2tldC1hbi1pbmRpYW4tcml2YWwtdG8tbG92YWJsZS1hbmQtcmVwbGl0LWlzLXNodXR0aW5nLWRvd24v",
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -174,15 +201,6 @@
       "publishedAt": "2026-11-25T18:52:55.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI1L3dhbnQtdG8tYnV5LXlvdXIta2lkLWFuLWFpLXRveS10aGlzLWNocmlzdG1hcy1ub3QtaW4tbmV3LXlvcmsv",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T18:11:46.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3NjaWVuY2UvMTA0MjI3OC9zcGFjZXgtZmNjLXN0YXJtaW5kLWFpLXNwYWNlLWRhdGEtY2VudGVycw==",
       "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
       "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing t...",
@@ -190,15 +208,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-11-25T17:44:51.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI1L3N0YXRlLWFncy1maWdodC1jaGFyYWN0ZXItYWlzLXBsYW4tdG8tYXVjdGlvbi1vZmYtdXNlcnMtcHJpdmF0ZS1jaGF0cy8=",
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T17:35:58.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzExL2Fycy1saXZlLXJlY2FwLWRvbnQtZXhwZWN0LW1pbGl0YXJ5LWF0dGFja3Mtb24tZGF0YS1jZW50ZXJzLXRvLXN0b3Av",
@@ -289,15 +298,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-11-24T18:47:57.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2VudGVydGFpbm1lbnQvMTA0MTQxNy9kYXZpZC1maW5jaGVyLW5ldGZsaXgtY2xpZmYtYm9vdGgtYWktaW50ZXJwb3NpdGl2ZQ==",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether gen...",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-24T18:15:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS90aWRhbC13aWxsLWJhbi1mdWxseS1haS1nZW5lcmF0ZWQtbXVzaWMtb24tZGVjZW1iZXItOS8=",
