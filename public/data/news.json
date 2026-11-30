@@ -1,7 +1,97 @@
 {
-  "lastUpdated": "2026-11-30T12:10:04.441Z",
+  "lastUpdated": "2026-11-30T15:06:53.421Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2FwcGxlLXN0cmlrZXMtZGVhbHMtd2l0aC1uZXdzLXB1Ymxpc2hlcnMtdG8tbWFrZS1zaXJpLWFpLW1vcmUtdXNlZnVsLw==",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T15:05:53.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDY0NTEvbnZpZGlhLWFpLWV4cG9ydC1jb250cm9scy1jb21wbGlhbmNl",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nv...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T15:03:11.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1ncmFuaXRlL2dyYW5pdGUtZW1iZWRkaW5nLTc0OG0tdmlzaW9uLXIy",
+      "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T15:00:45.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9zZWFyY2gtc2VydmljZXMtaGlzdG9yeS1jb250cm9scy8=",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping ...",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-11-30T15:00:00.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMS9vcGVuYWktc2F5cy1hcHBsZS1pcy10cnlpbmctdG8tY3J1c2gtaXRzLWhhcmR3YXJlLWFtYml0aW9ucy8=",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "source": "Ars Technica AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-11-30T14:40:03.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL3RoaXMtc3RhcnR1cC11c2VzLWFpLXRvLXByZWRpY3QtYnVpbGRpbmctYW5kLWJyaWRnZS1jb2xsYXBzZXMtZnJvbS1zcGFjZS8=",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T14:23:06.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL25leHQtZ2VuLWNwdS1zdGFydHVwLW51dmFjb3JlLWhpdHMtMi0yYi12YWx1YXRpb24v",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T14:11:43.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9hdXRvZmE=",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-11-30T13:56:10.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2FtYXpvbi1sYXVuY2hlcy1haS1uYXRpdmUtZG9jcy1zaGVldHMtYW5kLXNsaWRlcy10by1jaGFsbGVuZ2UtbWljcm9zb2Z0LWFuZC1nb29nbGUv",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. T...",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-11-30T13:47:50.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NjI5My9hbWF6b24tYXdzLXF1aWNrLXdvcmtzcGFjZS1hcHBzLWRvY3Mtc2hlZXRzLXNsaWRlcw==",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools anno...",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-11-30T13:14:30.000Z"
+    },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL0FybS9lZGdlLWFpLWluLXdvbmRlcmxhbmQ=",
       "title": "Edge AI in wonderland",
@@ -138,15 +228,6 @@
       "publishedAt": "2026-11-26T09:54:40.000Z"
     },
     {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9idWlsZGluZy1vbi1uZW1vdHJvbi0zNS1wYXJzZS1vcGVuLWRhdGEtZmluZS10dW5pbg==",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-26T05:05:36.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3RyYWluaW5nLXN3YXJtcw==",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "summary": "點擊閱讀完整原文報導。",
@@ -156,15 +237,6 @@
       "publishedAt": "2026-11-26T00:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI1L3NwLWNvbnNpZGVycy1udmlkaWEtY3JlZGl0LWRvd25ncmFkZS1vdmVyLWdvdmVybmFuY2UtYW5kLWtleS1tYW4tcmlza3Mv",
-      "title": "S&#038;P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T22:44:32.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2VudGVydGFpbm1lbnQvMTA0MjIyMS9nb29nbGUtbXktY2hhbm5lbC1haS12aWRlby1wYXRlbnQ=",
       "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
       "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The...",
@@ -172,33 +244,6 @@
       "source": "The Verge AI",
       "providerTag": "Google",
       "publishedAt": "2026-11-25T21:51:26.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI1L29wZW5haS1zYXlzLWhlYXZ5LWNoYXRncHQtdXNlcnMtbWF5LWhpdC1saW1pdHMtc29vbmVyLWFzLWl0LW1lcmdlcy1jaGF0LWFuZC13b3JrLw==",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-25T20:03:27.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI1L2plbnNlbi1odWFuZy1icm9rZS1udmlkaWFzLWNvZGUtb2YtY29uZHVjdC1hbmQtaGlzLWVtcGxveWVlcy1tYXktbm90LWZvcmdldC1pdC8=",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T19:54:57.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI1L2FudGhyb3BpY3MtZGFyaW8tYW1vZGVpLWNhbGxzLWFjY3VzYXRpb25zLW9mLXN1cnJlbmRlcmluZy1odW1hbi1jb250cm9sLXRvLWFpLWFic3VyZC8=",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-11-25T19:44:24.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvd2hlcmUtc2NpZW50aXN0cy1kcmF3LXRoZS1saW5lLW9uLWFpLWFnZW50cw==",
@@ -246,15 +291,6 @@
       "publishedAt": "2026-11-25T14:12:33.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDAwODEvdmliZS1jb2Rpbmctb3Blbi1zb3VyY2UtbXVzaWMtZmlybXdhcmU=",
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have rem...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T13:00:00.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9haS1jYW4tZG8tdGhlLWNhbGN1bGF0aW9ucy1waHlzaWNpc3RzLWFyZS1maWd1cmluZy1vdXQtd2hhdC1jb21lcy1uZXh0Lw==",
       "title": "AI may soon change what it means to be a theoretical physicist",
       "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
@@ -289,15 +325,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-11-24T20:34:53.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0MTU3MS9qZW5zZW4taHVhbmctYWxsLWhhbmRzLW52aWRpYS1hcG9sb2d5",
-      "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job ...",
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-24T20:02:03.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzExL2ZhYS1vcGVucy1wcm9iZS1hZnRlci1hbWF6b24tZGVsaXZlcnktZHJvbmUtY2xpcHMtY2FibGUtY3Jhc2hlcy1pbnRvLWdhcmFnZS8=",
@@ -480,15 +507,6 @@
       "publishedAt": "2026-11-20T21:58:29.000Z"
     },
     {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9tZXRhLXJlY29uc2lkZXJzLTIwMzAtbmV0LXplcm8tZ29hbC1hbWlkLXJlY29yZC1lbWlzc2lvbnMtZnJvbS1haS1kYXRhLWNlbnRlcnMv",
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-20T21:47:10.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2NvbWJhdHRpbmctYWR2ZXJzYXJpYWwtZGlzdGlsbGF0aW9u",
       "title": "Combatting adversarial distillation",
       "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
@@ -523,24 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2hhcm5lc3MtYWRhcHRlcnMtYXQtc2NhbGU=",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2RldmVsb3BlcnMtdG9vbHMvZ2VtaW5pLWFwaS10b29sLXJldHJpZXZhbC8=",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp\">Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now i...",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-19T18:00:00.000Z"
     }
   ]
 }
