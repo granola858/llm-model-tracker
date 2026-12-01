@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-01T06:14:59.437Z",
+  "lastUpdated": "2026-12-01T09:10:37.229Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2luZGlhLWxlYWRzLXNva2V0cy0yN20tcm91bmQtYWZ0ZXItdmNzLWRvdWJ0ZWQtaXRzLWFpLW1vZGVsLWFtYml0aW9ucy8=",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T08:30:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2FpLXJvbGx1cC1zdGFydHVwLWFyaWVzLWdsb2JhbC1sYW5kcy01MDBtLWluLW5vbi1kaWx1dGl2ZS1mdW5kaW5nLWZyb20tZ2VuZXJhbC1jYXRhbHlzdC8=",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T08:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDczODgvYS1teXN0ZXJ5LWN5YmVyc2VjdXJpdHktcGFwZXItaXMtc293aW5nLXBhbmljLWluLXRoZS1haS13b3JsZA==",
       "title": "Anthropic says its AI hasn’t broken current encryption standards",
@@ -246,15 +264,6 @@
       "publishedAt": "2026-11-30T13:56:10.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2FtYXpvbi1sYXVuY2hlcy1haS1uYXRpdmUtZG9jcy1zaGVldHMtYW5kLXNsaWRlcy10by1jaGFsbGVuZ2UtbWljcm9zb2Z0LWFuZC1nb29nbGUv",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-30T13:47:50.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NjI5My9hbWF6b24tYXdzLXF1aWNrLXdvcmtzcGFjZS1hcHBzLWRvY3Mtc2hlZXRzLXNsaWRlcw==",
       "title": "Amazon launches AI office apps to challenge Microsoft and Google",
       "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools anno...",
@@ -298,15 +307,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzI5L2Zyb20tc21hcnQtY29udGFjdC1sZW5zZXMtdG8tc21hcnQtYmFuZGFnZXMtdGVjaC1pcy1nZXR0aW5nLWNsb3Nlci10by10aGUtaHVtYW4tYm9keS8=",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-29T21:54:57.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDYwMjMvamVuc2VuLWh1YW5nLXNjaGVkdWxlZC10by10ZXN0aWZ5LWJlZm9yZS1jb25ncmVzcy10aGlzLXdlZWs=",
