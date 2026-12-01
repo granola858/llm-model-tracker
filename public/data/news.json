@@ -1,7 +1,79 @@
 {
-  "lastUpdated": "2026-12-01T15:08:38.516Z",
+  "lastUpdated": "2026-12-01T18:11:07.031Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2FtYXpvbi1yZWxlYXNlcy1pdHMtZmlyc3Qtb3Blbi13ZWlnaHQtbW9kZWwtZXJnby10by1wcm90ZWN0LWVudGVycHJpc2UtZXhoYXVzdC8=",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T17:45:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL3VzLWp1ZGdlLWFkbW9uaXNoZXMtbGF3eWVyLXdoby1hbG1vc3QtZW50aXJlbHktZGVwZW5kZWQtb24tcmVhbC10aW1lLWFpLXVzZS1pbi1jb3VydC8=",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T17:15:52.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L29wZW5haS1hd3MtcmVpbnZlbnQtMjAyNg==",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-01T16:30:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2dvb2dsZS1leHBhbmRzLWl0cy10b29scy1mb3ItcHVibGlzaGVycy1hcy1zZWFyY2gtdHJhZmZpYy1kcmllcy11cC8=",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-01T16:01:24.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvZHItdHVsdTI=",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T15:56:55.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9jdWdhLWxlc3NvbnMtZnJvbS12YWtyYQ==",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T15:50:26.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODA5My9udmlkaWEtamVuc2VuLWh1YW5nLW9wZW5pbmctcmVtYXJrcy1jb25ncmVzcw==",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmak...",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T15:21:28.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2h1YW5nLWRlZmVuZHMtY2hpbmEtY2hpcC1zdHJhdGVneS1kZW5pZXMtbmF0aW9uYWwtc2VjdXJpdHktdmlvbGF0aW9ucy8=",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security ...",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T15:10:22.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0Nzk5OS9zcGFjZXgtbnZpZGlhLWdwdXMtYWktZGF0YS1jZW50ZXJzLXNwYWNl",
       "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -40,7 +112,7 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2FpLXJvbGx1cC1zdGFydHVwLWFyaWVzLWdsb2JhbC1sYW5kcy01MDBtLWluLW5vbi1kaWx1dGl2ZS1mdW5kaW5nLWZyb20tZ2VuZXJhbC1jYXRhbHlzdC8=",
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
       "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
       "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
       "source": "TechCrunch AI",
@@ -165,15 +237,6 @@
       "publishedAt": "2026-11-30T16:44:41.000Z"
     },
     {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvb2xtaWNybw==",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T16:17:39.000Z"
-    },
-    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL252aWRpYS10aWdodGVucy1jaGlwLWNvbnRyb2xzLXdpdGgtbmV3LWhpcmVzLWFuZC10cmFja2luZy1yZXF1aXJlbWVudHMv",
       "title": "Nvidia tightens chip controls with new hires and tracking requirements",
       "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
@@ -181,24 +244,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-11-30T16:15:45.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2FudGhyb3BpYy1kZWxheXMtaXRzLW5leHQtYWktbW9kZWwtYXMtYW1vZGVpLWNhbGxzLWZvci1sYXdzLXRvLXNsb3ctdGhlLWZyb250aWVyLw==",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-11-30T15:59:45.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL3RhaXdhbnMtZ2lnYWJ5dGUtc2F5cy1udmlkaWEtc2VydmVyLXJlcG9ydGVkbHktaW4tY2hpbmEtd2FzLXNoaXBwZWQtdG8tbWFsYXlzaWEv",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T15:45:19.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NjQ1My9hcHBsZS1zaXJpLWFpLWFzc29jaWF0ZWQtcHJlc3MtY25uLWJiYw==",
@@ -228,15 +273,6 @@
       "publishedAt": "2026-11-30T15:10:01.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2FwcGxlLXN0cmlrZXMtZGVhbHMtd2l0aC1uZXdzLXB1Ymxpc2hlcnMtdG8tbWFrZS1zaXJpLWFpLW1vcmUtdXNlZnVsLw==",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T15:05:53.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDY0NTEvbnZpZGlhLWFpLWV4cG9ydC1jb250cm9scy1jb21wbGlhbmNl",
       "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
       "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nv...",
@@ -262,15 +298,6 @@
       "source": "Ars Technica AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-30T14:40:03.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL3RoaXMtc3RhcnR1cC11c2VzLWFpLXRvLXByZWRpY3QtYnVpbGRpbmctYW5kLWJyaWRnZS1jb2xsYXBzZXMtZnJvbS1zcGFjZS8=",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T14:23:06.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9hdXRvZmE=",
@@ -327,15 +354,6 @@
       "publishedAt": "2026-11-30T00:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDYwMjMvamVuc2VuLWh1YW5nLXNjaGVkdWxlZC10by10ZXN0aWZ5LWJlZm9yZS1jb25ncmVzcy10aGlzLXdlZWs=",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door sess...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-29T21:43:48.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3ZpZGVvLXRyYWluaXVtMw==",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "summary": "點擊閱讀完整原文報導。",
@@ -379,15 +397,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-11-25T12:00:28.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9hbi1pbmRpYy12b2ljZS1hZ2VudC13aXRoLWN1Z2E=",
-      "title": "An Indic Voice Agent with CUGA",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T10:22:09.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2lua2xpbmctMi1taW5pLWluZmVyZW5jZS1oaWxsY2xpbWI=",
@@ -532,15 +541,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-23T08:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FnZW50aWMtZXZhbHM=",
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-23T00:00:00.000Z"
     }
   ]
 }
