@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-01T12:13:36.652Z",
+  "lastUpdated": "2026-12-01T15:08:38.516Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0Nzk5OS9zcGFjZXgtbnZpZGlhLWdwdXMtYWktZGF0YS1jZW50ZXJzLXNwYWNl",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on t...",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T14:55:32.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2Zvb2RtYXJibGUtcmFpc2VzLTgtOW0tdG8tdXNlLWJyZWF0aC10ZXN0cy1hbmQtYWktdG8tZGVjb2RlLXRoZS1ndXQtbWljcm9iaW9tZS8=",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T14:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2dhbWVzLzEwNDc4Nzkvc3RlYW0tbmV4dC1mZXN0LWZlYnJ1YXJ5LTIwMjctY2FuY2VsZWQtYWktc2xvcA==",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to impr...",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T11:48:41.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2luZGlhLWxlYWRzLXNva2V0cy0yN20tcm91bmQtYWZ0ZXItdmNzLWRvdWJ0ZWQtaXRzLWFpLW1vZGVsLWFtYml0aW9ucy8=",
       "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -246,15 +273,6 @@
       "publishedAt": "2026-11-30T14:23:06.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL25leHQtZ2VuLWNwdS1zdGFydHVwLW51dmFjb3JlLWhpdHMtMi0yYi12YWx1YXRpb24v",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T14:11:43.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9hdXRvZmE=",
       "title": "AutoFA: Towards Targeted AI Improvement",
       "summary": "點擊閱讀完整原文報導。",
@@ -316,24 +334,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-11-29T21:43:48.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NTMzNy9zYW1zdW5nLXJlY29tcG9zZS1haS1jYW1lcmE=",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui...",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-28T18:54:58.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0MTgwMS9hbmRyb2lkLWludGVsbGlnZW5jZS1jcmVhdGUtbXktd2lkZ2V0LWdlbWluaQ==",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around...",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-27T14:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3ZpZGVvLXRyYWluaXVtMw==",
