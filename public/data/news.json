@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-01T18:11:07.031Z",
+  "lastUpdated": "2026-12-01T21:08:23.279Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL3RoZXJlcy1hLWxvdC1vZi1vcGVuLXNvdXJjZS1yb2JvdGljcy1kYXRhLWFsbC1vZi1hLXN1ZGRlbi8=",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T20:50:04.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODM5NS9nb29nbGUtYWktc2VhcmNoLXJvYWRtYXAtcmVwb3J0",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and...",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-01T20:45:10.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL3NwYWNleC13YW50cy10by1wb3dlci1zdGFybWluZC1kYXRhLWNlbnRlci1ieS1za2lydGluZy1tYWpvci1zb3VyY2UtYWlyLXBvbGx1dGlvbi1yZWd1bGF0aW9ucy8=",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T20:16:23.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL21ldGFzLW11c2UtY2hhcm0taXMtb2ZmaWNpYWxseS1vbi1zYWxlLw==",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T20:11:18.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMi9mb3JnZXQtdGhlLWh5cGVyYm9sZS1oZXJlcy13aGF0LWFudGhyb3BpY3MtZW5jcnlwdGlvbi1wYXBlci1yZWFsbHktbWVhbnMv",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-01T19:17:08.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL29wZW5haS1hbmQtYW50aHJvcGljLWFpLWFnZW50cy1jaGVhdC1mYXItbGVzcy10aGFuLXJpdmFscy1uZXctdGVzdHMtZmluZC8=",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale....",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-01T18:59:25.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL2FtYXpvbi1yZWxlYXNlcy1pdHMtZmlyc3Qtb3Blbi13ZWlnaHQtbW9kZWwtZXJnby10by1wcm90ZWN0LWVudGVycHJpc2UtZXhoYXVzdC8=",
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
@@ -10,6 +64,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-01T17:45:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTAzNzMxNy9tZXRhLW11c2UtY2hhcm0tYWktYWdlbnQtZ2FkZ2V0LXByaWNlLXJlbGVhc2UtZGF0ZQ==",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny ...",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-01T17:34:13.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL3VzLWp1ZGdlLWFkbW9uaXNoZXMtbGF3eWVyLXdoby1hbG1vc3QtZW50aXJlbHktZGVwZW5kZWQtb24tcmVhbC10aW1lLWFpLXVzZS1pbi1jb3VydC8=",
@@ -183,15 +246,6 @@
       "publishedAt": "2026-11-30T20:13:36.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL29wZW5haXMtbGF0ZXN0LW1vZGVsLWNyYWNrZWQtYS1oaXN0b3JpY2FsLW15c3RlcnktdGhhdHMtYS13YXJuaW5nLWZvci10aGUtZnV0dXJlLw==",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-30T20:09:28.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDY5MjIvb3BlbmFpLWFwcGxlLXRyYWRlLXNlY3JldHMtY291bnRlcnN1aXQ=",
       "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
       "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in Cali...",
@@ -217,33 +271,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL25ldy1haS1kcml2ZW4tY2hlbWlzdHJ5LWRpc2NvdmVyeS1wb2ludHMtdGhlLXdheS10by1hbGllbi1zY2llbmNlLw==",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL2dvb2dsZS1iYWNrdHJhY2tzLW9uLWNvbnRyb3ZlcnNpYWwtYWktdHJhaW5pbmctcG9saWN5Lw==",
-      "title": "Google backtracks on controversial AI training policy",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-30T16:44:41.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzExLzMwL252aWRpYS10aWdodGVucy1jaGlwLWNvbnRyb2xzLXdpdGgtbmV3LWhpcmVzLWFuZC10cmFja2luZy1yZXF1aXJlbWVudHMv",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T16:15:45.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NjQ1My9hcHBsZS1zaXJpLWFpLWFzc29jaWF0ZWQtcHJlc3MtY25uLWJiYw==",
@@ -273,15 +300,6 @@
       "publishedAt": "2026-11-30T15:10:01.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDY0NTEvbnZpZGlhLWFpLWV4cG9ydC1jb250cm9scy1jb21wbGlhbmNl",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nv...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T15:03:11.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9zZWFyY2gtc2VydmljZXMtaGlzdG9yeS1jb250cm9scy8=",
       "title": "We're rolling out a new model training control for Search Services History.",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping ...",
@@ -307,15 +325,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-11-30T13:56:10.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0NjI5My9hbWF6b24tYXdzLXF1aWNrLXdvcmtzcGFjZS1hcHBzLWRvY3Mtc2hlZXRzLXNsaWRlcw==",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools anno...",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "The Verge AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-30T13:14:30.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL0FybS9lZGdlLWFpLWluLXdvbmRlcmxhbmQ=",
@@ -460,15 +469,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-24T13:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMS9hbWF6b24tc2F5cy1oYWNrZXJzLWFpLWFnZW50cy1mb3VuZC1hbmQtZXhwbG9pdGVkLTAtZGF5LXdpdGgtbGl0dGxlLWh1bWFuLWlucHV0Lw==",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-24T12:30:05.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3NlYXJjaGluZy1mb3ItZGlzdGFudC1wbGFuZXRzLXdpdGgtYXN0cmE=",
