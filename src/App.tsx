@@ -13,6 +13,7 @@ import {
   readVisitBaseline,
   toTime,
   writeNewsOpenPref,
+  writeProvidersPref,
   writeUrlState,
 } from './lib/format';
 import { TimelineView } from './components/TimelineView';
@@ -123,7 +124,9 @@ export const App: React.FC = () => {
   const toggleProvider = (p: ProviderId) =>
     setProviders((prev) => {
       const next = prev.includes(p) ? prev.filter((x) => x !== p) : [...prev, p];
-      return ALL_PROVIDERS.filter((x) => next.includes(x));
+      const ordered = ALL_PROVIDERS.filter((x) => next.includes(x));
+      writeProvidersPref(ordered);
+      return ordered;
     });
   const allOn = providers.length === ALL_PROVIDERS.length;
 
@@ -131,9 +134,12 @@ export const App: React.FC = () => {
   const pickModel = useCallback((id: string) => {
     const m = INITIAL_MODELS.find((x) => x.id === id);
     if (m) {
-      setProviders((prev) =>
-        prev.includes(m.provider) ? prev : ALL_PROVIDERS.filter((x) => x === m.provider || prev.includes(x))
-      );
+      setProviders((prev) => {
+        if (prev.includes(m.provider)) return prev;
+        const next = ALL_PROVIDERS.filter((x) => x === m.provider || prev.includes(x));
+        writeProvidersPref(next);
+        return next;
+      });
       setYear((y) => (y !== 'ALL' && !m.releaseDate.startsWith(y) ? 'ALL' : y));
     }
     setActiveId(id);
@@ -199,7 +205,11 @@ export const App: React.FC = () => {
         <span className="sr-only">廠商篩選</span>
         <button
           type="button"
-          onClick={() => setProviders(allOn ? [] : ALL_PROVIDERS)}
+          onClick={() => {
+            const next = allOn ? [] : ALL_PROVIDERS;
+            writeProvidersPref(next);
+            setProviders(next);
+          }}
           className="shrink-0 rounded-sm border border-rule px-3 py-1 text-sm text-paper-dim hover:text-paper"
         >
           {allOn ? '全部取消' : '全部'}

@@ -133,7 +133,7 @@ export const readUrlState = (): UrlState => {
     .filter((x): x is ProviderId => (ALL_PROVIDERS as string[]).includes(x));
   return {
     tab: tab === 'compare' || tab === 'stats' ? tab : 'timeline',
-    providers: providers.length ? providers : ALL_PROVIDERS,
+    providers: providers.length ? providers : (readProvidersPref() ?? ALL_PROVIDERS),
     q: p.get('q') ?? '',
     year: p.get('y') ?? 'ALL',
     model: p.get('m') ?? '',
@@ -195,6 +195,30 @@ export function readNewsOpenPref(): boolean {
 export function writeNewsOpenPref(open: boolean) {
   try {
     localStorage.setItem(NEWS_OPEN_KEY, open ? 'on' : 'off');
+  } catch {
+    // 無痕模式等情況寫不進去，只影響下次開啟
+  }
+}
+
+/** 廠商篩選偏好：存在 localStorage；網址帶 ?p= 時以分享網址優先 */
+const PROVIDERS_KEY = 'llm_tracker_providers_v1';
+
+export function readProvidersPref(): ProviderId[] | null {
+  try {
+    const raw = localStorage.getItem(PROVIDERS_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return null;
+    const valid = ALL_PROVIDERS.filter((x) => parsed.includes(x));
+    return valid.length ? valid : null;
+  } catch {
+    return null;
+  }
+}
+
+export function writeProvidersPref(providers: ProviderId[]) {
+  try {
+    localStorage.setItem(PROVIDERS_KEY, JSON.stringify(providers));
   } catch {
     // 無痕模式等情況寫不進去，只影響下次開啟
   }
