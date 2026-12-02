@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-02T18:10:53.956Z",
+  "lastUpdated": "2026-12-02T21:08:14.200Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2Jlcm5pZS1zYW5kZXJzLWRlY2xhcmVzLWFpLWEtbmF0aW9uYWwtZW1lcmdlbmN5LWFuZC1jYWxscy11cG9uLWNvbmdyZXNzLXRvLXByZXZlbnQtYS1jYXRhc3Ryb3BoZS1mb3ItaHVtYW5pdHkv",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-02T20:46:53.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3RoZS1kZW1hbmQtZm9yLWZyb250aWVyLWludGVsbGlnZW5jZQ==",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-02T20:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL3BlcnBsZXhpdHktY2F1Z2h0LWFuLWF1dG9ub21vdXMtYWktaGFja2VyLXRyeWluZy10by1zdGVhbC10b2tlbnMv",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-02T19:29:16.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nb29nbGUtcmV2ZWFscy1nZW1pbmktNC1saXZlLWFuZC1nZW1pbmktNC1saXZlLXRyYW5zbGF0ZS13aXRoLWEtbWFqb3Itc3BlZWQtYm9vc3Qv",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source": "Ars Technica AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-02T19:21:36.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODk3Ny9nb29nbGUtZ2VtaW5pLTQtbGl2ZS1sYXVuY2g=",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive vi...",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-02T19:01:43.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2FpLXNvZnR3YXJlLWZhY3Rvcmllcy1zdGlsbC1uZWVkLWh1bWFuLWhlbHAtc2F5cy1zb25hci1jZW8tdGFyaXEtc2hhdWthdC8=",
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
@@ -14,7 +59,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL252aWRpYS1jZW8tamVuc2VuLWh1YW5ncy1oZWFyaW5nLWluLWEtd29yZC15aWtlcy8=",
       "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
       "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -59,7 +104,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL29wZW5haS1yb2xscy1vdXQtZG90cy1hZ2VudC10by1jaGF0Z3B0LXBsdXMv",
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
       "source": "TechCrunch AI",
       "providerTag": "OpenAI",
@@ -77,7 +122,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2F3cy1pcy1tYWtpbmctYW50aHJvcGljLWNsYXVkZS1hdmFpbGFibGUtb24tcHJlbWlzZXMtZm9yLXRoZS1maXJzdC10aW1lLw==",
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch AI",
       "providerTag": "Anthropic",
@@ -85,7 +130,7 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2FtYmFuaXMtamlvLXRha2VzLWFpbS1hdC10aGUtdS1zLWVudGVycHJpc2UtYWktbWFya2V0LWluLTQ4MG0tdmVudHVyZS13aXRoLWFjY2VudHVyZS8=",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
       "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
       "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
       "source": "TechCrunch AI",
@@ -165,24 +210,6 @@
       "publishedAt": "2026-12-01T22:15:33.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL3NwYWNleC1pcy1wbGFubmluZy10by1sYXVuY2gtMTktYmlsbGlvbi1vZi1jaGlwcy1pbnRvLXNwYWNlLWV2ZXJ5LXllYXIv",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-01T21:31:12.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL29uY2Utd29ydGgtb3Zlci0xYi1iYW5rcnVwdC1jaGFyYWN0ZXItYWktaXMtcG9pc2VkLXRvLXNlbGwtdXNlci1kYXRhLWZvci0xMG0tdG8tYW4tYW5vbnltb3VzLWJpZGRlci8=",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-01T21:21:29.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDgzNjAvYW50aHJvcGljLXNlZW1lZC1wb2lzZWQtdG8tZW5kLXByaXZhY3ktdGhlbi1pdHMtcmVzZWFyY2gtZHJvcHBlZA==",
       "title": "Anthropic seemed poised to end privacy — then its research dropped",
       "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI ...",
@@ -244,15 +271,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-01T15:21:28.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0Nzk5OS9zcGFjZXgtbnZpZGlhLWdwdXMtYWktZGF0YS1jZW50ZXJzLXNwYWNl",
-      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on t...",
-      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-01T14:55:32.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FtaW5nLzIwMjYvMTEvdmFsdmUtY2FuY2Vscy1pdHMtbmV4dC1zdGVhbS1uZXh0LWZlc3QtYW1pZC1hLWdsdXQtb2YtYWktYWlkZWQtZGVtb3Mv",
@@ -471,15 +489,6 @@
       "publishedAt": "2026-11-24T16:00:00.000Z"
     },
     {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMS9ob3ctdHJ1bXAtYW5kLXNpbGljb24tdmFsbGV5LWZvcmNlZC1udmlkaWEtdG8tdGFrZS1qZW5zZW4taHVhbmctYmFjay8=",
-      "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-      "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
-      "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-24T14:56:50.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2dwdC02LW1vZGVscy1kZW1vbnN0cmF0ZS1pbnRyaW5zaWMtcHJvdGVpbi1kZXNpZ24tY2FwYWJpbGl0aWVz",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
@@ -496,6 +505,15 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-24T11:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaW50ZW50ZnVsLWRvdHM=",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-11-24T00:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaWZvb2Q=",
@@ -516,15 +534,6 @@
       "publishedAt": "2026-11-24T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaW50ZW50ZnVsLWRvdHM=",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-24T00:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLXNoaXJ1ZG8=",
       "title": "OpenAI and Cisco introduce Shirudo",
       "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
@@ -532,15 +541,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-23T21:20:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9nb29nbGUtc2VhcmNoLXBlcnNvbmFsLWludGVsbGlnZW5jZS1hcHBzLw==",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp\">Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, an...",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-23T17:00:00.000Z"
     }
   ]
 }
