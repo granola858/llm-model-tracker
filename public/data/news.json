@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-02T09:10:17.386Z",
+  "lastUpdated": "2026-12-02T12:13:05.434Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDg0OTUvamVuc2VuLWh1YW5nLWRvbmFsZC10cnVtcC1haS1wb2xpdGljcw==",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-02T12:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL252aWRpYS1jZW8tamVuc2VuLWh1YW5ncy1hZmZhaXItd2l0aC1hbGxlZ2VkLWNoaW5lc2Utc3B5LWEtdGltZWxpbmUv",
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -262,15 +271,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-11-30T20:13:36.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDY5MjIvb3BlbmFpLWFwcGxlLXRyYWRlLXNlY3JldHMtY291bnRlcnN1aXQ=",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in Cali...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-30T19:14:07.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9hbnRocm9waWMtZGVsYXlzLWFpLW1vZGVsLXRyYWluaW5nLXRvLWFkZHJlc3Mtc2FmZXR5LXNlbGYtaW1wcm92ZW1lbnQtY29uY2VybnMv",
