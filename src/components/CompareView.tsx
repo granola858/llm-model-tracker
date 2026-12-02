@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useId, useMemo, useState } from 'react';
 import { ArrowDown, ArrowUp, ChevronRight } from 'lucide-react';
 import { AIModel } from '../types';
 import { PROVIDERS } from '../data/modelsData';
@@ -32,6 +32,9 @@ export const CompareView: React.FC<{ models: AIModel[]; years: string[] }> = ({ 
   const [onlyReasoning, setOnlyReasoning] = useState(false);
   const [year, setYear] = useState('ALL');
   const [open, setOpen] = useState<string | null>(null);
+  const licenseId = useId();
+  const yearId = useId();
+  const reasoningId = useId();
 
   const rows = useMemo(() => {
     const list = models.filter(
@@ -56,7 +59,7 @@ export const CompareView: React.FC<{ models: AIModel[]; years: string[] }> = ({ 
           return m.name.toLowerCase();
       }
     };
-    return [...list].sort((a, b) => {
+    return list.toSorted((a, b) => {
       const va = val(a);
       const vb = val(b);
       const c = typeof va === 'number' && typeof vb === 'number' ? va - vb : String(va).localeCompare(String(vb));
@@ -77,17 +80,17 @@ export const CompareView: React.FC<{ models: AIModel[]; years: string[] }> = ({ 
   return (
     <section aria-label="規格比較" className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-rule-soft px-5 py-3 text-sm">
-        <label className="flex items-center gap-2 text-muted">
-          授權
-          <select value={license} onChange={(e) => setLicense(e.target.value as License)} className={selectCls}>
+        <div className="flex items-center gap-2 text-muted">
+          <label htmlFor={licenseId}>授權</label>
+          <select id={licenseId} value={license} onChange={(e) => setLicense(e.target.value as License)} className={selectCls}>
             <option value="ALL">全部</option>
             <option value="Proprietary">閉源</option>
             <option value="Open-Weights">開放權重</option>
           </select>
-        </label>
-        <label className="flex items-center gap-2 text-muted">
-          年份
-          <select value={year} onChange={(e) => setYear(e.target.value)} className={selectCls}>
+        </div>
+        <div className="flex items-center gap-2 text-muted">
+          <label htmlFor={yearId}>年份</label>
+          <select id={yearId} value={year} onChange={(e) => setYear(e.target.value)} className={selectCls}>
             <option value="ALL">全部</option>
             {years.map((y) => (
               <option key={y} value={y}>
@@ -95,21 +98,23 @@ export const CompareView: React.FC<{ models: AIModel[]; years: string[] }> = ({ 
               </option>
             ))}
           </select>
-        </label>
-        <label className="flex items-center gap-2 text-paper-dim">
+        </div>
+        <div className="flex items-center gap-2 text-paper-dim">
           <input
+            id={reasoningId}
             type="checkbox"
             checked={onlyReasoning}
             onChange={(e) => setOnlyReasoning(e.target.checked)}
             className="h-4 w-4 accent-paper"
           />
-          只看推理模型
-        </label>
+          <label htmlFor={reasoningId}>只看推理模型</label>
+        </div>
         <span className="ml-auto text-muted tabular-nums">{rows.length} 款</span>
       </div>
 
       <div className="min-h-0 flex-1 overflow-auto">
         <table className="w-full border-collapse text-sm">
+          <caption className="sr-only">AI 模型規格比較表</caption>
           <thead className="sticky top-0 z-10 bg-ink-raised">
             <tr>
               {COLUMNS.map((c) => (
@@ -137,12 +142,16 @@ export const CompareView: React.FC<{ models: AIModel[]; years: string[] }> = ({ 
             </tr>
           </thead>
           <tbody>
-            {rows.map((m) => {
+            {rows.map((m, idx) => {
               const meta = PROVIDERS[m.provider];
               const expanded = open === m.id;
               return (
                 <React.Fragment key={m.id}>
-                  <tr className={`border-b border-rule-soft ${expanded ? 'bg-ink-raised' : 'hover:bg-ink-raised/60'}`}>
+                  <tr
+                    className={`border-b border-rule-soft ${expanded ? 'bg-ink-raised' : 'hover:bg-ink-raised/60'} ${
+                      idx >= 25 && !expanded ? 'deferred-row' : ''
+                    }`}
+                  >
                     <td className="px-4 py-2.5">
                       <button
                         type="button"

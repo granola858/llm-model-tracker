@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useId, useState } from 'react';
 import { PanelRightClose, PanelRightOpen, RefreshCw } from 'lucide-react';
 import { NewsDataPayload, ProviderId } from '../types';
 import { PROVIDERS } from '../data/modelsData';
@@ -19,6 +19,7 @@ export const NewsColumn = React.memo(function NewsColumn({ collapsed, onToggle }
   const [payload, setPayload] = useState<NewsDataPayload | null>(null);
   const [status, setStatus] = useState<Status>('loading');
   const [topic, setTopic] = useState<string>('ALL');
+  const topicId = useId();
 
   const load = useCallback(async () => {
     setStatus('loading');
@@ -72,9 +73,10 @@ export const NewsColumn = React.memo(function NewsColumn({ collapsed, onToggle }
         {payload?.lastUpdated && (
           <span className="text-2xs whitespace-nowrap text-muted tabular-nums">更新於 {newsTime(payload.lastUpdated)}</span>
         )}
-        <label className="order-last flex w-full items-center gap-2 text-2xs text-muted">
-          主題
+        <div className="order-last flex w-full items-center gap-2 text-2xs text-muted">
+          <label htmlFor={topicId}>主題</label>
           <select
+            id={topicId}
             value={topic}
             onChange={(e) => setTopic(e.target.value)}
             className="flex-1 rounded-sm border border-rule bg-ink-raised px-2 py-1.5 text-sm text-paper"
@@ -85,7 +87,7 @@ export const NewsColumn = React.memo(function NewsColumn({ collapsed, onToggle }
               </option>
             ))}
           </select>
-        </label>
+        </div>
         <div className="ml-auto flex items-center gap-1">
           <button
             type="button"

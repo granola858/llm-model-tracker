@@ -54,6 +54,25 @@ export const App: React.FC = () => {
     });
   }, []);
   const searchRef = useRef<HTMLInputElement>(null);
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  // 切換檢視分頁時同步更新文件標題（WCAG 2.4.2）
+  useEffect(() => {
+    const label = TABS.find((t) => t.id === tab)?.label;
+    document.title = tab === 'timeline' || !label ? 'AI 模型演進追蹤器' : `${label}｜AI 模型演進追蹤器`;
+  }, [tab]);
+
+  const onTabKeyDown = (e: React.KeyboardEvent, idx: number) => {
+    let nextIdx: number | null = null;
+    if (e.key === 'ArrowRight') nextIdx = (idx + 1) % TABS.length;
+    else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + TABS.length) % TABS.length;
+    else if (e.key === 'Home') nextIdx = 0;
+    else if (e.key === 'End') nextIdx = TABS.length - 1;
+    if (nextIdx === null) return;
+    e.preventDefault();
+    setTab(TABS[nextIdx].id);
+    tabRefs.current[nextIdx]?.focus();
+  };
 
   const filtered = useMemo(
     () =>
@@ -62,7 +81,7 @@ export const App: React.FC = () => {
       ),
     [providers, query]
   );
-  const newestFirst = useMemo(() => [...filtered].reverse(), [filtered]);
+  const newestFirst = useMemo(() => filtered.toReversed(), [filtered]);
   const years = useMemo(
     () => Array.from({ length: now.getFullYear() - 2019 }, (_, i) => String(2020 + i)),
     [now]
@@ -123,18 +142,26 @@ export const App: React.FC = () => {
 
   return (
     <div className="flex min-h-dvh flex-col lg:h-dvh lg:overflow-hidden">
+      <a href="#main-content" className="skip-link">
+        跳至主內容
+      </a>
       <header className="flex flex-wrap items-center gap-x-8 gap-y-3 border-b border-rule px-5 py-3 lg:px-6">
         <h1 className="text-lg font-black tracking-wide">AI 模型演進追蹤器</h1>
         <div role="tablist" aria-label="檢視" className="flex gap-1">
-          {TABS.map((t) => (
+          {TABS.map((t, i) => (
             <button
               key={t.id}
+              ref={(el) => {
+                tabRefs.current[i] = el;
+              }}
               type="button"
               role="tab"
               id={`tab-${t.id}`}
+              tabIndex={tab === t.id ? 0 : -1}
               aria-selected={tab === t.id}
               aria-controls={`panel-${t.id}`}
               onClick={() => setTab(t.id)}
+              onKeyDown={(e) => onTabKeyDown(e, i)}
               className={`rounded-sm px-3.5 py-1.5 text-sm font-medium ${
                 tab === t.id ? 'bg-paper text-ink' : 'text-paper-dim hover:bg-ink-raised hover:text-paper'
               }`}
@@ -153,11 +180,12 @@ export const App: React.FC = () => {
               id="search"
               ref={searchRef}
               type="search"
+              enterKeyHint="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => e.key === 'Escape' && setQuery('')}
               placeholder="搜尋模型、參數、關鍵字"
-              className="w-full rounded-sm border border-rule bg-ink-raised py-2 pr-9 pl-9 text-sm text-paper focus:border-paper-dim focus:outline-none"
+              className="w-full rounded-sm border border-rule bg-ink-raised py-2 pr-9 pl-9 text-sm text-paper focus:border-paper-dim"
             />
             <kbd className="pointer-events-none absolute top-1/2 right-2.5 -translate-y-1/2 rounded-sm border border-rule px-1.5 text-2xs text-muted">
               /
@@ -212,7 +240,7 @@ export const App: React.FC = () => {
         )}
       </div>
 
-      <main className="flex min-h-0 flex-1 flex-col">
+      <main id="main-content" tabIndex={-1} className="flex min-h-0 flex-1 flex-col focus:outline-none">
         {tab === 'timeline' && (
           <div
             role="tabpanel"
@@ -246,7 +274,7 @@ export const App: React.FC = () => {
         )}
         {tab === 'compare' && (
           <div role="tabpanel" id="panel-compare" aria-labelledby="tab-compare" className="flex min-h-0 flex-1 flex-col">
-            <CompareView models={newestFirst} years={[...years].reverse()} />
+            <CompareView models={newestFirst} years={years.toReversed()} />
           </div>
         )}
         {tab === 'stats' && (

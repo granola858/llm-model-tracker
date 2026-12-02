@@ -224,7 +224,7 @@ export const TimelineView: React.FC<Props> = ({ models, providers, activeId, onA
         };
       });
       const spots = layoutLabels(
-        [...entries].reverse().map((e) => ({ id: e.id, from: px(e.members[0]), to: px(e.members[e.members.length - 1]), w: e.w })),
+        entries.toReversed().map((e) => ({ id: e.id, from: px(e.members[0]), to: px(e.members[e.members.length - 1]), w: e.w })),
         track.w,
         track.h,
         lane.models.map(px)
@@ -298,7 +298,7 @@ export const TimelineView: React.FC<Props> = ({ models, providers, activeId, onA
             全部
           </button>
           {/* 新到舊：最新、最常點的年份緊接在「全部」下方 */}
-          {[...years].reverse().map((y) => {
+          {years.toReversed().map((y) => {
             const on = year === y.year;
             return (
               <button

@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { ExternalLink, GitMerge } from 'lucide-react';
 import { INITIAL_MODELS, PROVIDERS } from '../data/modelsData';
 import { newsTime, shortDate } from '../lib/format';
@@ -34,8 +34,8 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
   const [open, setOpen] = useState(false);
   const [lastSeenPr, setLastSeenPr] = useState<number | null>(readLastSeenMergedPr);
 
-  const rootRef = useRef<HTMLDivElement>(null);
-  const buttonRef = useRef<HTMLButtonElement>(null);
+  const popoverId = useId();
+  const popoverRef = useRef<HTMLDivElement>(null);
   const lastFetchRef = useRef(0);
 
   const modelIndex = useMemo(() => {
@@ -52,7 +52,7 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
     if (!force && (document.hidden || Date.now() - lastFetchRef.current < REFRESH_GAP)) return;
     lastFetchRef.current = Date.now();
     try {
-      const res = await fetch(MERGED_PRS_API_URL, { signal });
+      const res = await fetch(MERGED_PRS_API_URL, { signal, priority: 'low' } as RequestInit);
       if (!res.ok) {
         setFailed(true);
         return;
@@ -92,26 +92,6 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
     if (open && entries) markSeen(entries);
   }, [open, entries, markSeen]);
 
-  // 點擊外部或按 Escape 關閉下拉清單
-  useEffect(() => {
-    if (!open) return;
-    const onPointerDown = (e: PointerEvent) => {
-      if (!rootRef.current?.contains(e.target as Node)) setOpen(false);
-    };
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        setOpen(false);
-        buttonRef.current?.focus();
-      }
-    };
-    document.addEventListener('pointerdown', onPointerDown);
-    document.addEventListener('keydown', onKeyDown);
-    return () => {
-      document.removeEventListener('pointerdown', onPointerDown);
-      document.removeEventListener('keydown', onKeyDown);
-    };
-  }, [open]);
-
   const unreadCount = useMemo(
     () => (entries === null ? null : countUnreadMerged(entries, lastSeenPr)),
     [entries, lastSeenPr]
@@ -119,8 +99,8 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
 
   const label = prLinkLabel(unreadCount);
 
-  const toggleOpen = () => {
-    const next = !open;
+  const onPopoverToggle = (e: React.ToggleEvent<HTMLDivElement>) => {
+    const next = e.newState === 'open';
     setOpen(next);
     if (next) {
       if (entries) markSeen(entries);
@@ -129,12 +109,10 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
   };
 
   return (
-    <div ref={rootRef} className="relative shrink-0">
+    <div className="relative shrink-0">
       <button
-        ref={buttonRef}
         type="button"
-        onClick={toggleOpen}
-        aria-haspopup="true"
+        popoverTarget={popoverId}
         aria-expanded={open}
         aria-label={label}
         title={label}
@@ -153,12 +131,15 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
         ) : null}
       </button>
 
-      {open && (
-        <div
-          role="region"
-          aria-label="最近合併的模型"
-          className="absolute top-full right-0 z-50 mt-1.5 w-80 max-w-[calc(100vw-2.5rem)] rounded-sm border border-rule bg-ink-raised text-paper"
-        >
+      <div
+        ref={popoverRef}
+        id={popoverId}
+        popover="auto"
+        onToggle={onPopoverToggle}
+        role="region"
+        aria-label="最近合併的模型"
+        className="pr-popover w-80 max-w-[calc(100vw-2.5rem)] rounded-sm border border-rule bg-ink-raised p-0 text-paper"
+      >
           <div className="flex items-center justify-between border-b border-rule px-3.5 py-2.5">
             <span className="text-sm font-bold text-paper">最近合併的模型</span>
             <a
@@ -209,7 +190,7 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
                           type="button"
                           onClick={() => {
                             onPick(deployed.id);
-                            setOpen(false);
+                            popoverRef.current?.hidePopover();
                           }}
                           className="flex min-w-0 flex-1 items-start gap-2.5 text-left"
                         >
@@ -256,8 +237,7 @@ export const PullRequestLink = React.memo(function PullRequestLink({ onPick }: P
               </ul>
             )}
           </div>
-        </div>
-      )}
+      </div>
     </div>
   );
 });

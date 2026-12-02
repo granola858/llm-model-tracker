@@ -34,6 +34,17 @@
 }
 
 @layer base {
+  :root {
+    /* 墨底捲軸：#6f665c 在 #1a1714 上對比 > 3:1（WCAG 1.4.11） */
+    --scrollbar-thumb: #6f665c;
+    --scrollbar-track: transparent;
+  }
+  @media (prefers-contrast: more) {
+    :root {
+      --scrollbar-thumb: var(--color-paper);
+      --scrollbar-track: var(--color-ink-sunk);
+    }
+  }
   html {
     background: var(--color-ink);
     color-scheme: dark;
@@ -55,7 +66,22 @@
   }
   * {
     scrollbar-width: thin;
-    scrollbar-color: var(--color-rule) transparent;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+  @supports not (scrollbar-color: auto) {
+    * {
+      scrollbar-width: auto;
+    }
+    *::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    *::-webkit-scrollbar-thumb {
+      background: var(--scrollbar-thumb);
+    }
+    *::-webkit-scrollbar-track {
+      background: var(--scrollbar-track);
+    }
   }
   input::placeholder {
     color: var(--color-muted);
@@ -64,6 +90,63 @@
     background: var(--color-ink-raised);
     color: var(--color-paper);
   }
+}
+
+/* 紙白底的獨立面板（TodaySheet）：切換局部 color-scheme 讓原生 UI 與捲軸配合亮底 */
+.paper-surface {
+  color-scheme: light;
+  --scrollbar-thumb: #7c7266;
+  --scrollbar-track: transparent;
+}
+@media (prefers-contrast: more) {
+  .paper-surface {
+    --scrollbar-thumb: var(--color-ink);
+    --scrollbar-track: var(--color-paper);
+  }
+}
+
+/* 跳至主內容連結：平時視覺隱藏，鍵盤聚焦時浮出左上角 */
+.skip-link:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+.skip-link:focus-visible {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.125rem;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 0.875rem;
+  font-weight: 700;
+  outline: 2px solid var(--color-ink);
+  outline-offset: -4px;
+}
+
+/* 原生 Popover + CSS Anchor Positioning（不支援時保留瀏覽器預設居中） */
+@supports (position-area: block-end) {
+  [popover].pr-popover {
+    inset: auto;
+    margin: 0;
+    margin-block-start: 0.375rem;
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+}
+
+/* 長表格非首屏列延遲渲染，搭配預估高度避免捲動條跳動 */
+.deferred-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 44px;
 }
 
 /* 唯一的進場動作：今天這一頁從上緣撕開露出 */

@@ -44,6 +44,7 @@ export const ParamsValue: React.FC<{ model: AIModel }> = ({ model }) => {
     return (
       <span className="est" title={EST_TITLE}>
         ≈{model.parameters.replace(/^~/, '').replace(/\s*\(?MoE 預估\)?/, ' MoE')}
+        <span className="sr-only">（{EST_TITLE}）</span>
       </span>
     );
   return <span>{model.parameters}</span>;
@@ -53,6 +54,7 @@ export const ContextValue: React.FC<{ model: AIModel }> = ({ model }) =>
   isEstimated(model, 'context') ? (
     <span className="est" title={EST_TITLE}>
       ≈{model.contextWindow}
+      <span className="sr-only">（{EST_TITLE}）</span>
     </span>
   ) : (
     <span>{model.contextWindow}</span>

@@ -19,16 +19,16 @@ const FALLBACK_COUNT = 5;
 export const TodaySheet = React.memo(function TodaySheet({ now, models, providers, baseline, onPick }: Props) {
   const [predictions, setPredictions] = useState<Prediction[]>([]);
   useEffect(() => {
-    let cancelled = false;
-    fetch(`./data/predictions.json?t=${Date.now()}`)
+    const abort = new AbortController();
+    fetch(`./data/predictions.json?t=${Date.now()}`, { signal: abort.signal, priority: 'low' } as RequestInit)
       .then((res) => (res.ok ? (res.json() as Promise<PredictionsPayload>) : null))
       .then((payload) => {
-        if (!cancelled && Array.isArray(payload?.items)) setPredictions(payload.items);
+        if (!abort.signal.aborted && Array.isArray(payload?.items)) setPredictions(payload.items);
       })
       // 預測只是附加資訊，讀不到就整區不顯示
       .catch(() => {});
     return () => {
-      cancelled = true;
+      abort.abort();
     };
   }, []);
 
@@ -45,7 +45,7 @@ export const TodaySheet = React.memo(function TodaySheet({ now, models, provider
   return (
     <aside
       aria-label="今天"
-      className="flex flex-col bg-paper lg:h-full text-paper-ink lg:min-h-0 lg:overflow-y-auto"
+      className="paper-surface flex flex-col bg-paper lg:h-full text-paper-ink lg:min-h-0 lg:overflow-y-auto"
     >
       <div className="sheet-tear flex items-end gap-5 px-6 pt-5 pb-4 lg:flex-col lg:items-center lg:gap-0 lg:pt-7 lg:text-center">
         <p className="sr-only">
@@ -78,8 +78,9 @@ export const TodaySheet = React.memo(function TodaySheet({ now, models, provider
                 <a
                   href={p.url}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   title={predictionDetail(p)}
+                  aria-description={predictionDetail(p)}
                   className="flex w-full items-start gap-2.5 py-2 text-left text-sm hover:underline focus-visible:outline-paper-ink"
                 >
                   <span className="mt-1.5 flex shrink-0 items-center">

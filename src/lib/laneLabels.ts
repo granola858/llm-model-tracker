@@ -63,7 +63,7 @@ export const poleOf = (item: LabelItem, anchor: LabelSpot['anchor']) => (anchor 
 /** 依位置由左到右分組，相鄰圓點疊在一起的歸成同一組 */
 export function clusterByX<T>(list: T[], x: (t: T) => number): T[][] {
   const groups: T[][] = [];
-  for (const t of [...list].sort((a, b) => x(a) - x(b))) {
+  for (const t of list.toSorted((a, b) => x(a) - x(b))) {
     const last = groups[groups.length - 1];
     if (last && x(t) - x(last[last.length - 1]) < CLUSTER_GAP) last.push(t);
     else groups.push([t]);
