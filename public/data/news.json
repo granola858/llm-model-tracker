@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-03T00:22:08.024Z",
+  "lastUpdated": "2026-12-03T03:10:41.077Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL29wZW5haS1yZXZlcnNlcy1jdXJzb3ItY3V0b2ZmLWFmdGVyLW5ldy1kZWFsLXdpdGgtc3BhY2V4Lw==",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-03T02:10:36.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2Jlcm5pZS1zYW5kZXJzLWRlY2xhcmVzLWFpLWEtbmF0aW9uYWwtZW1lcmdlbmN5LWFuZC1jYWxscy11cG9uLWNvbmdyZXNzLXRvLXByZXZlbnQtYS1jYXRhc3Ryb3BoZS1mb3ItaHVtYW5pdHkv",
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
@@ -192,6 +201,24 @@
       "publishedAt": "2026-12-02T01:05:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvZ29kYWRkeQ==",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW9tZW50aWM=",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2JyaW5naW5nLWRvdHMtdG8tbW9yZS1wZW9wbGUtaW4tY2hhdGdwdA==",
       "title": "Bringing dots to more people in ChatGPT",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
@@ -217,15 +244,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-01T23:45:58.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL3lvdS1jYW4tbm93LXVzZS1jbGF1ZGUtYnktdGFsa2luZy10by15b3VyLWFwcGxlLXdhdGNoLw==",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-01T23:25:16.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODQxNi9nb29nbGUtYWktdHJhaW5pbmctc2V0dGluZ3Mtc2VhcmNoLWhpc3Rvcnk=",
@@ -523,24 +541,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-11-24T13:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3NlYXJjaGluZy1mb3ItZGlzdGFudC1wbGFuZXRzLXdpdGgtYXN0cmE=",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-24T11:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvY2xheS1wbHVnaW5zLW9wZW5haQ==",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-24T00:00:00.000Z"
     }
   ]
 }
