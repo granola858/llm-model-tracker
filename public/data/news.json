@@ -1,13 +1,58 @@
 {
-  "lastUpdated": "2026-12-03T18:09:56.628Z",
+  "lastUpdated": "2026-12-03T21:08:02.776Z",
   "totalSources": 7,
   "items": [
     {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dlbWluaS1tb2RlbHMvZ2VtaW5pLWFwaS1taWQtY29udmVyc2F0aW9uLXVwZGF0ZXMv",
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk4MTcvb3BlbmFpLWNoYXRncHQtaHVtYW4tcmlnaHRzLWNvbXBsYWludC1jbGltYXRl",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-03T20:22:46.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL3RoZS1tb3N0LWltcG9ydGFudC1pbmRpY2F0b3ItaW4tYWktaGFzbnQtdHVybmVkLXJlZC15ZXQv",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T19:59:55.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL252aWRpYS1jZW8tamVuc2VuLWh1YW5nLWJsYW1lZC1zdXBwbHktY2hhaW4tbGVha2FnZXMtZm9yLWNoaXAtc211Z2dsaW5nLw==",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T19:52:11.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9taWNyb3NvZnQtc3VlZC1ieS1mYW1pbGllcy1zaWNrLW9mLWRhdGEtY2VudGVycy0yNC03LW5vaXNlLWhpZ2gtcGl0Y2hlZC1zcXVlYWxpbmcv",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T18:39:06.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2RldmVsb3BlcnMtdG9vbHMvZ2VtaW5pLWFwaS1taWQtY29udmVyc2F0aW9uLXVwZGF0ZXMv",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c...",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-03T18:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0OTY1OS9nb29nbGUtcGlsbG93Zm9ydC1sYWJzLWFpLWV4cGVyaW1lbnQtZ2FtaW5n",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, i...",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-03T18:00:00.000Z"
     },
@@ -129,6 +174,24 @@
       "publishedAt": "2026-12-03T14:00:00.000Z"
     },
     {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9wcm9kdWN0cy9nZW1pbmktYXBwL2hvbGlkYXktdHJlbmRzLXRpcHMtcHJvbXB0cy0yMDI2Lw==",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swap...",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvdy13ZS1tZWFzdXJlLWFsaWdubWVudA==",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-03T12:00:00.000Z"
+    },
+    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDkyNjMvY2lzYS1hbnRocm9waWMtb3BlbmFpLWNyeXB0b2dyYXBoaWMtc2VjdXJpdHktc3RhdGVtZW50",
       "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
       "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving ...",
@@ -136,6 +199,15 @@
       "source": "The Verge AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-03T10:28:30.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGlsbHNidXJ5",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdmlzaW9ucHN5Mi1ibG9n",
@@ -219,24 +291,6 @@
       "publishedAt": "2026-12-02T17:02:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL252aWRpYS1jZW8tamVuc2VuLWh1YW5ncy1oZWFyaW5nLWluLWEtd29yZC15aWtlcy8=",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-02T16:55:23.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2luc3RhZ3JhbS1jcmFja3MtZG93bi1vbi11bmRpc2Nsb3NlZC1yZWFsaXN0aWMtYWktZ2VuZXJhdGVkLWNvbnRlbnQv",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-02T16:00:00.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODY5OS9pbnN0YWdyYW0tdW5sYWJlbGVkLWFpLWNvbnRlbnQtcmVjb21tZW5kYXRpb25zLWJsb2NrZWQ=",
       "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
       "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t...",
@@ -253,24 +307,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-02T15:06:47.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDg1MDAvb3BlbmFpLWNoYXRncHQtZG90cy1wbHVzLW1vYmlsZS1yZWRlc2lnbg==",
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, whi...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-02T14:30:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODU4MC9nb29nbGUtZmF2b3JpdGVzLXNlYXJjaC1uZXdzLWRpc2NvdmVyLWFpLXN1bW1hcmllcw==",
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, whi...",
-      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "source": "The Verge AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-02T12:27:57.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2pvaW50LXN0YXRlbWVudC1wb3N0LXF1YW50dW0tY3J5cHRvZ3JhcGh5",
@@ -300,19 +336,19 @@
       "publishedAt": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2JyaW5naW5nLWRvdHMtdG8tbW9yZS1wZW9wbGUtaW4tY2hhdGdwdA==",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW9tZW50aWM=",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW9tZW50aWM=",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2JyaW5naW5nLWRvdHMtdG8tbW9yZS1wZW9wbGUtaW4tY2hhdGdwdA==",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-02T00:00:00.000Z"
@@ -462,24 +498,6 @@
       "publishedAt": "2026-11-30T08:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3Blb3BsZS1tdXN0LXJlbWFpbi1pbi1jb250cm9sLW9mLXRoZS1mdXR1cmU=",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvc21hcnQtYml6LWl0LWRvdHM=",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-30T00:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FnZW50LWV2YWxzLW9uLXRoZS1odWI=",
       "title": "Evaluating agents entirely on the Hub",
       "summary": "點擊閱讀完整原文報導。",
@@ -523,24 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-11-25T12:00:28.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS93aGF0cy1nb2luZy1vbi13aXRoLXRoZS1yaWVtYW5uLWh5cG90aGVzaXMv",
-      "title": "What's going on with the Riemann hypothesis?",
-      "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
-      "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-24T20:34:53.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzExL2ZhYS1vcGVucy1wcm9iZS1hZnRlci1hbWF6b24tZGVsaXZlcnktZHJvbmUtY2xpcHMtY2FibGUtY3Jhc2hlcy1pbnRvLWdhcmFnZS8=",
-      "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-      "summary": "Amazon says Prime Air drones made “hundreds of thousands” of deliveries in 2026.",
-      "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-24T18:47:57.000Z"
     }
   ]
 }
