@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T15:08:41.222Z",
+  "lastUpdated": "2026-12-03T18:09:58.691Z",
   "items": [
     {
       "provider": "OpenAI",
       "name": "GPT Astra 6.3+",
       "date": "2027-01-31",
       "precision": "by",
-      "probability": 0.69,
+      "probability": 0.715,
       "url": "https://polymarket.com/event/gpt-astra-6pt3-released-byptptpt"
     },
     {
@@ -14,7 +14,7 @@
       "name": "Claude Fable 5.3+",
       "date": "2027-02-28",
       "precision": "by",
-      "probability": 0.66,
+      "probability": 0.665,
       "url": "https://polymarket.com/event/next-fable-model-5pt3-released-byptptpt"
     },
     {
@@ -22,15 +22,15 @@
       "name": "Gemini Argon",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.315,
+      "probability": 0.33,
       "url": "https://polymarket.com/event/next-gemini-argon-released-byptptpt-20261014"
     },
     {
       "provider": "Meta",
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
-      "precision": "after",
-      "probability": 0.485,
+      "precision": "by",
+      "probability": 0.51,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
