@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-03T03:10:41.077Z",
+  "lastUpdated": "2026-12-03T06:14:45.022Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdmlzaW9ucHN5Mi1ibG9n",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T05:01:31.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL29wZW5haS1yZXZlcnNlcy1jdXJzb3ItY3V0b2ZmLWFmdGVyLW5ldy1kZWFsLXdpdGgtc3BhY2V4Lw==",
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -190,6 +199,15 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2pvaW50LXN0YXRlbWVudC1wb3N0LXF1YW50dW0tY3J5cHRvZ3JhcGh5",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-02T08:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2V4cGFuZGluZy1vdXItc2FsZXNmb3JjZS1wYXJ0bmVyc2hpcA==",
@@ -489,15 +507,6 @@
       "publishedAt": "2026-11-25T12:00:28.000Z"
     },
     {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2lua2xpbmctMi1taW5pLWluZmVyZW5jZS1oaWxsY2xpbWI=",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T00:00:00.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS93aGF0cy1nb2luZy1vbi13aXRoLXRoZS1yaWVtYW5uLWh5cG90aGVzaXMv",
       "title": "What's going on with the Riemann hypothesis?",
       "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
@@ -532,15 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-11-24T16:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2dwdC02LW1vZGVscy1kZW1vbnN0cmF0ZS1pbnRyaW5zaWMtcHJvdGVpbi1kZXNpZ24tY2FwYWJpbGl0aWVz",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-24T13:00:00.000Z"
     }
   ]
 }
