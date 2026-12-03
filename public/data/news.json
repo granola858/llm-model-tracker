@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-03T09:10:12.125Z",
+  "lastUpdated": "2026-12-03T12:12:24.368Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDkyNjMvY2lzYS1hbnRocm9waWMtb3BlbmFpLWNyeXB0b2dyYXBoaWMtc2VjdXJpdHktc3RhdGVtZW50",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-03T10:28:30.000Z"
+    },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdmlzaW9ucHN5Mi1ibG9n",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -325,15 +334,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-01T15:50:26.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODA5My9udmlkaWEtamVuc2VuLWh1YW5nLW9wZW5pbmctcmVtYXJrcy1jb25ncmVzcw==",
-      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmak...",
-      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-01T15:21:28.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FtaW5nLzIwMjYvMTEvdmFsdmUtY2FuY2Vscy1pdHMtbmV4dC1zdGVhbS1uZXh0LWZlc3QtYW1pZC1hLWdsdXQtb2YtYWktYWlkZWQtZGVtb3Mv",
