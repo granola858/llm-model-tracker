@@ -40,5 +40,8 @@
   "news:https://blog.google/products-and-platforms/products/search/search-services-history-controls/": "2026-11-30",
   "news:https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/": "2026-11-30",
   "news:https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": "2026-11-30",
-  "news:https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/": "2026-12-02"
+  "news:https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/": "2026-12-02",
+  "hf:google/medgemma-2-26B-A4B-it": "2026-12-03",
+  "hf:google/medgemma-2-E4B-it": "2026-12-03",
+  "news:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/": "2026-12-03"
 }
