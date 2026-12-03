@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-03T12:12:24.368Z",
+  "lastUpdated": "2026-12-03T15:08:38.655Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA0NzIzNi96b2Nkb2MtY2VvLW9saXZlci1raGFycmF6LWhlYWx0aGNhcmUtYWktYWdlbnRzLWRvY3RvcnMtbWVkaWNhbC13ZWItYXBwcw==",
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents ...",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T15:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL2FtaWQtcmVvcmdhbml6YXRpb24tYXV0b21hdHRpYy1idXlzLWFuLWFpLWRlc2lnbi10b29sLWZvci13b3JkcHJlc3Mv",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T14:20:33.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaW50dWl0",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-03T14:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDkyNjMvY2lzYS1hbnRocm9waWMtb3BlbmFpLWNyeXB0b2dyYXBoaWMtc2VjdXJpdHktc3RhdGVtZW50",
       "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
@@ -237,19 +264,19 @@
       "publishedAt": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW9tZW50aWM=",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2JyaW5naW5nLWRvdHMtdG8tbW9yZS1wZW9wbGUtaW4tY2hhdGdwdA==",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-02T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2JyaW5naW5nLWRvdHMtdG8tbW9yZS1wZW9wbGUtaW4tY2hhdGdwdA==",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW9tZW50aWM=",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-02T00:00:00.000Z"
@@ -262,15 +289,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAxL252aWRpYS1jZW8tamVuc2VuLWh1YW5ncy1hZmZhaXItd2l0aC1hbGxlZ2VkLWNoaW5lc2Utc3B5LWEtdGltZWxpbmUv",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-01T23:45:58.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODQxNi9nb29nbGUtYWktdHJhaW5pbmctc2V0dGluZ3Mtc2VhcmNoLWhpc3Rvcnk=",
@@ -307,15 +325,6 @@
       "source": "Ars Technica AI",
       "providerTag": "Anthropic",
       "publishedAt": "2026-12-01T19:17:08.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTAzNzMxNy9tZXRhLW11c2UtY2hhcm0tYWktYWdlbnQtZ2FkZ2V0LXByaWNlLXJlbGVhc2UtZGF0ZQ==",
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny ...",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-01T17:34:13.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L29wZW5haS1hd3MtcmVpbnZlbnQtMjAyNg==",
@@ -462,6 +471,15 @@
       "publishedAt": "2026-11-30T00:00:00.000Z"
     },
     {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FnZW50LWV2YWxzLW9uLXRoZS1odWI=",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3ZpZGVvLXRyYWluaXVtMw==",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "summary": "點擊閱讀完整原文報導。",
@@ -478,15 +496,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "Meta",
       "publishedAt": "2026-11-26T11:37:17.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3RyYWluaW5nLXN3YXJtcw==",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-26T00:00:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzExL2Fycy1saXZlLXJlY2FwLWRvbnQtZXhwZWN0LW1pbGl0YXJ5LWF0dGFja3Mtb24tZGF0YS1jZW50ZXJzLXRvLXN0b3Av",
@@ -532,15 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-11-24T17:34:34.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL2dlbWluaS9nZW1pbmktZ29sZGVuLXN0YXRlLw==",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\">Google Gemini partners with Golden State to power fan experiences and business operations for the Wa...",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-24T16:00:00.000Z"
     }
   ]
 }
