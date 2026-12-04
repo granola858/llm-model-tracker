@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T09:07:43.576Z",
+  "lastUpdated": "2026-12-04T12:09:13.043Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MDExMC93aGF0LWlzLWEtdmlkZW8td29ybGQtbGFicy1hdGxhcy1oaWdnc2ZpZWxkLXNlZWRhbmNlLXRoZS1yZWlkcy1nYXVzc2lhbi1zcGxhdA==",
+      "title": "Reframing reality",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The la...",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL252aWRpYS1jZW8tamVuc2VuLWh1YW5ncy1jcmVkaWJpbGl0eS10YWtlcy1hLWJlYXRpbmctaW4tdGhlLXNlbmF0ZS8=",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -262,15 +271,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDkyNjMvY2lzYS1hbnRocm9waWMtb3BlbmFpLWNyeXB0b2dyYXBoaWMtc2VjdXJpdHktc3RhdGVtZW50",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving ...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-03T10:28:30.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGlsbHNidXJ5",
