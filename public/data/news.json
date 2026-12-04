@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T00:21:13.144Z",
+  "lastUpdated": "2026-12-04T03:08:40.523Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL252aWRpYS1jZW8tamVuc2VuLWh1YW5ncy1jcmVkaWJpbGl0eS10YWtlcy1hLWJlYXRpbmctaW4tdGhlLXNlbmF0ZS8=",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "providerTag": "Meta",
+      "publishedAt": "2026-12-04T00:35:52.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL2plbnNlbi1odWFuZy1saWVkLXRvLWNvbmdyZXNzLWFuZC1zaG91bGQtYmUtcHJvc2VjdXRlZC13YXJyZW4tc2F5cy8=",
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -10,6 +19,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-04T00:14:12.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F3ZW40",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "providerTag": "Qwen",
+      "publishedAt": "2026-12-04T00:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTAwNDkvamVuc2VuLWh1YW5nLWRpc2FzdHJvdXMtcGVyZm9ybWFuY2UtY29uZ3Jlc3M=",
@@ -282,15 +300,6 @@
       "publishedAt": "2026-12-03T02:10:36.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2Jlcm5pZS1zYW5kZXJzLWRlY2xhcmVzLWFpLWEtbmF0aW9uYWwtZW1lcmdlbmN5LWFuZC1jYWxscy11cG9uLWNvbmdyZXNzLXRvLXByZXZlbnQtYS1jYXRhc3Ryb3BoZS1mb3ItaHVtYW5pdHkv",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-02T20:46:53.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3RoZS1kZW1hbmQtZm9yLWZyb250aWVyLWludGVsbGlnZW5jZQ==",
       "title": "The demand for frontier intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -532,15 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2dnbWwtb3JnL2xsYW1hY3BwLWFtZC1iZW5jaA==",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face Blog",
-      "providerTag": "Meta",
-      "publishedAt": "2026-11-26T11:37:17.000Z"
     }
   ]
 }
