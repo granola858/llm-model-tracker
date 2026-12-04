@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-03T21:08:02.776Z",
+  "lastUpdated": "2026-12-04T00:21:13.144Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL2plbnNlbi1odWFuZy1saWVkLXRvLWNvbmdyZXNzLWFuZC1zaG91bGQtYmUtcHJvc2VjdXRlZC13YXJyZW4tc2F5cy8=",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-04T00:14:12.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTAwNDkvamVuc2VuLWh1YW5nLWRpc2FzdHJvdXMtcGVyZm9ybWFuY2UtY29uZ3Jlc3M=",
+      "title": "Silicon Valley, is this your king?",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T23:15:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk4NTIvZW5jcnlwdGlvbi1haS1jcmFja2VkLXJ1bW9ycw==",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T22:59:14.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL3ZpYmUtY29kaW5nLXN0YXJ0dXBzLWxvb2stdG8tYWR2ZXJ0aXNpbmctZm9yLWdyb3d0aC1idXQtc3BhbS1yaXNrcy1sb29tLw==",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-03T22:22:38.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tdGlnaHRlbnMtc2FmZXR5LXJ1bGVzLWFmdGVyLWFpLXRveXMtdGVhY2gta2lkcy1hYm91dC1rbml2ZXMtYW5kLXNleC8=",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T21:38:30.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk4MTcvb3BlbmFpLWNoYXRncHQtaHVtYW4tcmlnaHRzLWNvbXBsYWludC1jbGltYXRl",
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -84,6 +129,15 @@
       "publishedAt": "2026-12-03T17:30:05.000Z"
     },
     {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2dvb2dsZS1haS11cGRhdGVzLW5vdmVtYmVyLTIwMjYv",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-03T17:00:00.000Z"
+    },
+    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL2h1YW5nLWV4cGxhaW5zLXdoeS1udmlkaWEtYmFubmVkLW1lZ2FzcGVlZC1pbi1qdW5lLTIwMjUv",
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
       "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan...",
@@ -122,7 +176,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL3dhcnJlbi10ZWFycy1pbnRvLW52aWRpYXMtaHVhbmctb3Zlci1jaGluYS1jaGlwLXNhbGVzLWFuZC10cnVtcC10aWVzLw==",
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal....",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal...",
       "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -255,15 +309,6 @@
       "publishedAt": "2026-12-02T20:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL3BlcnBsZXhpdHktY2F1Z2h0LWFuLWF1dG9ub21vdXMtYWktaGFja2VyLXRyeWluZy10by1zdGVhbC10b2tlbnMv",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-02T19:29:16.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nb29nbGUtcmV2ZWFscy1nZW1pbmktNC1saXZlLWFuZC1nZW1pbmktNC1saXZlLXRyYW5zbGF0ZS13aXRoLWEtbWFqb3Itc3BlZWQtYm9vc3Qv",
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
@@ -271,33 +316,6 @@
       "source": "Ars Technica AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-02T19:21:36.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODk3Ny9nb29nbGUtZ2VtaW5pLTQtbGl2ZS1sYXVuY2g=",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive vi...",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-02T19:01:43.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAyL2FpLXNvZnR3YXJlLWZhY3Rvcmllcy1zdGlsbC1uZWVkLWh1bWFuLWhlbHAtc2F5cy1zb25hci1jZW8tdGFyaXEtc2hhdWthdC8=",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-02T17:02:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0ODY5OS9pbnN0YWdyYW0tdW5sYWJlbGVkLWFpLWNvbnRlbnQtcmVjb21tZW5kYXRpb25zLWJsb2NrZWQ=",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t...",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-02T16:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL1NlcnZpY2VOb3ctQUkvZXZhLWJlbmNoLWdvZXMtbXVsdGlsaW5ndWFs",
@@ -523,24 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "Meta",
       "publishedAt": "2026-11-26T11:37:17.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzExL2Fycy1saXZlLXJlY2FwLWRvbnQtZXhwZWN0LW1pbGl0YXJ5LWF0dGFja3Mtb24tZGF0YS1jZW50ZXJzLXRvLXN0b3Av",
-      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-      "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
-      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T16:47:14.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9haS1jYW4tZG8tdGhlLWNhbGN1bGF0aW9ucy1waHlzaWNpc3RzLWFyZS1maWd1cmluZy1vdXQtd2hhdC1jb21lcy1uZXh0Lw==",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-11-25T12:00:28.000Z"
     }
   ]
 }
