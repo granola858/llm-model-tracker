@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T15:06:27.639Z",
+  "lastUpdated": "2026-12-04T18:08:00.536Z",
   "items": [
     {
       "provider": "OpenAI",
@@ -22,15 +22,15 @@
       "name": "Gemini Argon",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.32,
+      "probability": 0.295,
       "url": "https://polymarket.com/event/next-gemini-argon-released-byptptpt-20261014"
     },
     {
       "provider": "Meta",
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
-      "precision": "by",
-      "probability": 0.51,
+      "precision": "after",
+      "probability": 0.495,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Grok 4.8+",
       "date": "2026-12-22",
       "precision": "near",
-      "probability": 0.56,
+      "probability": 0.555,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
