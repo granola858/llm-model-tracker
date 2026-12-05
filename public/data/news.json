@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-05T15:05:57.747Z",
+  "lastUpdated": "2026-12-05T18:07:04.790Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA1L2plbnNlbi1odWFuZy1kb2VzLW5vdC1yZWNhbGwv",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-05T16:45:11.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA0OTQzNi9vZHlzc2V5LWNlby1vbGl2ZXItY2FtZXJvbi1haS13b3JsZC1tb2RlbHMtcm9ib3RpY3Mtc2VsZi1kcml2aW5nLWNhcnMtYXV0b21hdGlvbg==",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -10,6 +19,15 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2pvaW50LXN0YXRlbWVudC1yZWNlbnQtYWR2YW5jZXMtY3J5cHRvZ3JhcGh5",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-05T09:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L2luLW5ldy1zZWMtZmlsaW5nLW52aWRpYS1mYXVsdHMtaXRzLW93bi1ib3NzZXMtYXMtaHVhbmctcHJvYmUtY29udGludWVzLw==",
@@ -264,15 +282,6 @@
       "publishedAt": "2026-12-03T17:42:52.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL3RoZS1ib2FyZC1kaWQtbm90LWFzay1tZS10by1sZWF2ZS1qZW5zZW4taHVhbmctc2F5cy8=",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch AI",
-      "providerTag": "Meta",
-      "publishedAt": "2026-12-03T17:36:34.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk2NDAvbGlua2VkaW4tYWktZ2VuZXJhdGVkLXBvc3RzLWluY3JlYXNl",
       "title": "LinkedIn still has a ton of AI posts",
       "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That...",
@@ -412,15 +421,6 @@
       "title": "Momentic builds software tests that adapt as products change",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2JyaW5naW5nLWRvdHMtdG8tbW9yZS1wZW9wbGUtaW4tY2hhdGdwdA==",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-02T00:00:00.000Z"
