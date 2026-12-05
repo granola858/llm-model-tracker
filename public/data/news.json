@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-04T21:05:54.775Z",
+  "lastUpdated": "2026-12-05T00:15:39.632Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L29wZW5haXMtYW5udWFsaXplZC1yZXZlbnVlLXJlcG9ydGVkbHktaG92ZXJzLWF0LTUwYi8=",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-05T00:14:47.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L3RzbWMtYWRkcy0xMDBiLXRvLWFyaXpvbmEtZmFjdG9yeS1iZWNhdXNlLWV2ZXJ5b25lLWlzLXRoaXJzdHktZm9yLWNoaXBzLw==",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-04T22:07:35.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L29wZW5haS1pcy1yZXN0cmljdGluZy1pdHMtaW5kZXBlbmRlbnQtZXZhbHVhdG9ycy1hcG9sbG8tcmVzZWFyY2gtZXhlYy1zYXlzLw==",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -109,6 +127,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-04T00:14:12.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvc2llcnJhLWludGVybmFsLWFpLWNvZGV4",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-04T00:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F3ZW40",
@@ -255,15 +282,6 @@
       "publishedAt": "2026-12-03T16:40:08.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL2Fpa2lkby1xdWFkcnVwbGVzLWl0cy12YWx1YXRpb24tdG8tNGItYmVjb21pbmctZXVyb3Blcy1tb3N0LXZhbHVhYmxlLWN5YmVyc2VjdXJpdHktc3RhcnR1cC8=",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-03T16:27:49.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0OTQzNC9hbWF6b24tYWktY2hhdGJvdC10b3lzLXJlbW92ZWQtc2FmZXR5LWNvbmNlcm5z",
       "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
       "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be ...",
@@ -280,15 +298,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-03T15:55:32.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL3dhcnJlbi10ZWFycy1pbnRvLW52aWRpYXMtaHVhbmctb3Zlci1jaGluYS1jaGlwLXNhbGVzLWFuZC10cnVtcC10aWVzLw==",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal...",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-03T15:48:02.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaW50dWl0",
@@ -433,15 +442,6 @@
       "source": "Ars Technica AI",
       "providerTag": "Anthropic",
       "publishedAt": "2026-12-01T19:17:08.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L29wZW5haS1hd3MtcmVpbnZlbnQtMjAyNg==",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-01T16:30:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9jdWdhLWxlc3NvbnMtZnJvbS12YWtyYQ==",
