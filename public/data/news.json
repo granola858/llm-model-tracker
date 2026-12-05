@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-05T12:08:20.852Z",
+  "lastUpdated": "2026-12-05T15:05:57.747Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA0OTQzNi9vZHlzc2V5LWNlby1vbGl2ZXItY2FtZXJvbi1haS13b3JsZC1tb2RlbHMtcm9ib3RpY3Mtc2VsZi1kcml2aW5nLWNhcnMtYXV0b21hdGlvbg==",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an...",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-05T15:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L2luLW5ldy1zZWMtZmlsaW5nLW52aWRpYS1mYXVsdHMtaXRzLW93bi1ib3NzZXMtYXMtaHVhbmctcHJvYmUtY29udGludWVzLw==",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -280,15 +289,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-03T17:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0OTQzNC9hbWF6b24tYWktY2hhdGJvdC10b3lzLXJlbW92ZWQtc2FmZXR5LWNvbmNlcm5z",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be ...",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-03T16:24:27.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvbW9sbW8z",
