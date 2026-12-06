@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05T21:05:41.869Z",
+  "lastUpdated": "2026-12-06T00:16:44.521Z",
   "items": [
     {
       "provider": "OpenAI",
       "name": "GPT Astra 6.3+",
       "date": "2026-12-31",
       "precision": "by",
-      "probability": 0.595,
+      "probability": 0.565,
       "url": "https://polymarket.com/event/gpt-astra-6pt3-released-byptptpt"
     },
     {
@@ -29,8 +29,8 @@
       "provider": "Meta",
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
-      "precision": "by",
-      "probability": 0.505,
+      "precision": "after",
+      "probability": 0.495,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Grok 4.8+",
       "date": "2026-12-22",
       "precision": "near",
-      "probability": 0.585,
+      "probability": 0.59,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
