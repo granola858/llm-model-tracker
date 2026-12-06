@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-06T15:05:30.199Z",
+  "lastUpdated": "2026-12-06T18:07:05.065Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L3BhbmdyYW0tY2VvLXNheXMtd2Utc2hvdWxkLW5vdC1wcmV0ZW5kLWl0cy1haS1kZXRlY3Rvci1pcy1pbmZhbGxpYmxlLw==",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-06T16:32:36.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTEwNjQveW91dHViZS1kZW1vbmV0aXppbmctYWktbXVzaWM=",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-06T16:21:15.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTA5NTYvYnJvb2tseW4tYXJ0LXNwYWNlLWZhY2VzLWJhY2tsYXNoLWFmdGVyLWhvc3RpbmctcGFsYW50aXItaG9saWRheS1wYXJ0eQ==",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -237,15 +255,6 @@
       "publishedAt": "2026-12-03T22:59:14.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzAzL3ZpYmUtY29kaW5nLXN0YXJ0dXBzLWxvb2stdG8tYWR2ZXJ0aXNpbmctZm9yLWdyb3d0aC1idXQtc3BhbS1yaXNrcy1sb29tLw==",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-03T22:22:38.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tdGlnaHRlbnMtc2FmZXR5LXJ1bGVzLWFmdGVyLWFpLXRveXMtdGVhY2gta2lkcy1hYm91dC1rbml2ZXMtYW5kLXNleC8=",
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
@@ -278,15 +287,6 @@
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c...",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA0OTY1OS9nb29nbGUtcGlsbG93Zm9ydC1sYWJzLWFpLWV4cGVyaW1lbnQtZ2FtaW5n",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, i...",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-03T18:00:00.000Z"
     },
