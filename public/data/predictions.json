@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T06:09:58.784Z",
+  "lastUpdated": "2026-12-06T09:06:34.565Z",
   "items": [
     {
       "provider": "OpenAI",
@@ -14,7 +14,7 @@
       "name": "Claude Fable 5.3+",
       "date": "2027-02-28",
       "precision": "by",
-      "probability": 0.71,
+      "probability": 0.73,
       "url": "https://polymarket.com/event/next-fable-model-5pt3-released-byptptpt"
     },
     {
@@ -30,15 +30,15 @@
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.48,
+      "probability": 0.485,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
       "provider": "xAI",
       "name": "Grok 4.8+",
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "precision": "near",
-      "probability": 0.54,
+      "probability": 0.61,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
