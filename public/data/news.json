@@ -1,16 +1,7 @@
 {
-  "lastUpdated": "2026-12-06T09:06:32.626Z",
+  "lastUpdated": "2026-12-06T12:08:18.194Z",
   "totalSources": 7,
   "items": [
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTA5NTYvYnJvb2tseW4tYXJ0LXNwYWNlLWZhY2VzLWJhY2tsYXNoLWFmdGVyLWhvc3RpbmctcGFsYW50aXItaG9saWRheS1wYXJ0eQ==",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-05T22:46:47.000Z"
-    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA1L29wZW5haS1hbmQtYW50aHJvcGljLXNheS1uZXdmb3VuZC1jcnlwdG9ncmFwaHktdnVsbmVyYWJpbGl0aWVzLWFyZW50LWFuLWltbWVkaWF0ZS10aHJlYXQv",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -289,6 +280,15 @@
       "source": "The Verge AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-03T18:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDQ5NjMzL2JsYWNrLWZyaWRheS1jeWJlci1tb25kYXktYWdlbnRpYy1haS1zaG9wcGluZy10ZXN0",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s...",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-03T17:42:52.000Z"
     },
     {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2dvb2dsZS1haS11cGRhdGVzLW5vdmVtYmVyLTIwMjYv",
