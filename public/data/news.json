@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-06T21:05:50.049Z",
+  "lastUpdated": "2026-12-07T00:16:27.483Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L3ZpYmUtY29kaW5nLXN0YXJ0dXAtYW55dGhpbmctc2h1dHMtZG93bi1pdHMtYWktYXBwLWJ1aWxkZXItYS15ZWFyLWFmdGVyLXJlYWNoaW5nLTEwMG0tdmFsdWF0aW9uLw==",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-06T21:42:49.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L3NubC1sYW1wb29ucy10aGUtYmlwYXJ0aXNhbi13aG9vcGFzcy1vZi1qZW5zZW4taHVhbmdzLXNlbmF0ZS1oZWFyaW5nLw==",
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
@@ -208,15 +217,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-04T13:57:34.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L3RoZS1iaWdnZXN0LW9ic3RhY2xlLXRvLXJ1bmF3YXktYWktaXMtcGF5aW5nLWZvci1jb21wdXRlLw==",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-04T13:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MDExMC93aGF0LWlzLWEtdmlkZW8td29ybGQtbGFicy1hdGxhcy1oaWdnc2ZpZWxkLXNlZWRhbmNlLXRoZS1yZWlkcy1nYXVzc2lhbi1zcGxhdA==",
