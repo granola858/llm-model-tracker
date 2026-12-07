@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-07T18:07:56.614Z",
+  "lastUpdated": "2026-12-07T21:05:34.530Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L3N1bm8td2FudHMtdG8tcmVkZWZpbmUtd2hhdC1jb3VudHMtYXMtYWktZ2VuZXJhdGVkLW11c2ljLXdpdGgtbmV3LWxhYmVsLw==",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL2lyYW4tY2xhaW1zLWl0LWNhcHR1cmVkLXVzLWRyb25lLWJvYXQtdGhhdC1yZXNjdWVkLWYtMTYtcGlsb3QtbmVhci1zdHJhaXQtb2YtaG9ybXV6Lw==",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-07T19:02:43.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTEzNzEvbnZpZGlhLW1pY3Jvc29mdC1vcGVuYWktYWktYWdlbnRzLWNvbm5lY3Q=",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-07T18:26:12.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2RldmVsb3BlcnMtdG9vbHMva2FnZ2xlLWFpLWV2YWx1YXRpb24taW50ZW5zaXZlLWNvdXJzZS1qYW51YXJ5LTIwMjcv",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and regi...",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-07T18:00:00.000Z"
+    },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9jcnVzYWRlci1raW5ncy0zLWRpcmVjdG9yLWFkbWl0cy11bmRpc2Nsb3NlZC1haS11c2UtbGVkLXRvLWxvdy1xdWFsaXR5LXdyaXRpbmcv",
       "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
@@ -22,7 +58,7 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L29wZW5haS1tb3Zlcy10by1kaXNtaXNzLXNjaG9vbC1zaG9vdGluZy1sYXdzdWl0cy1hZnRlci1qdWRnZS1yZWplY3RzLWJpZC10by1zZWFsLWNoYXRncHQtY29udmVyc2F0aW9ucy8=",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch AI",
@@ -49,8 +85,8 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L2NvaGVyZS11cGRhdGVzLWl0cy1vcGVuLXNvdXJjZS10cmFuc2NyaXB0aW9uLW1vZGVsLWxhdW5jaGVzLWEtbmFuby12ZXJzaW9uLw==",
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -58,7 +94,7 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L3Fpei1zZWN1cml0eS1yYWlzZXMtMTktbWlsbGlvbi1zZXJpZXMtYS1wcm9taXNpbmctYmV0dGVyLWVuY3J5cHRpb24taW4tYS10aW1lLW9mLWN5YmVyLWFueGlldHkv",
-      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
       "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
       "source": "TechCrunch AI",
@@ -94,7 +130,7 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L3NubC1sYW1wb29ucy10aGUtYmlwYXJ0aXNhbi13aG9vcGFzcy1vZi1qZW5zZW4taHVhbmdzLXNlbmF0ZS1oZWFyaW5nLw==",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "summary": "This was probably inevitable.",
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "source": "TechCrunch AI",
@@ -201,15 +237,6 @@
       "publishedAt": "2026-12-05T09:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L2luLW5ldy1zZWMtZmlsaW5nLW52aWRpYS1mYXVsdHMtaXRzLW93bi1ib3NzZXMtYXMtaHVhbmctcHJvYmUtY29udGludWVzLw==",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-05T01:29:08.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9yb2JvLXNvbGRpZXItc3RhcnR1cC1pbXBsb2RpbmctYWZ0ZXItY28tZm91bmRlci1maXJpbmctbWlzc2VkLXBheXJvbGxzLw==",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
@@ -280,15 +307,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "Qwen",
       "publishedAt": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTAwNDkvamVuc2VuLWh1YW5nLWRpc2FzdHJvdXMtcGVyZm9ybWFuY2UtY29uZ3Jlc3M=",
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-03T23:15:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tdGlnaHRlbnMtc2FmZXR5LXJ1bGVzLWFmdGVyLWFpLXRveXMtdGVhY2gta2lkcy1hYm91dC1rbml2ZXMtYW5kLXNleC8=",
@@ -516,15 +534,6 @@
       "publishedAt": "2026-11-30T20:13:36.000Z"
     },
     {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMS9hbnRocm9waWMtZGVsYXlzLWFpLW1vZGVsLXRyYWluaW5nLXRvLWFkZHJlc3Mtc2FmZXR5LXNlbGYtaW1wcm92ZW1lbnQtY29uY2VybnMv",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "Ars Technica AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-11-30T17:22:08.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2RldmVsb3BlcnMtdG9vbHMvZ29vZ2xlLWFudGlncmF2aXR5LXZhcnVuLW1vaGFuLw==",
       "title": "How agents are reshaping software engineering",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are re...",
@@ -532,15 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1ncmFuaXRlL2dyYW5pdGUtZG9jbGluZy12Mi1jb21wYWN0LXZpc2lvbi1sYW5ndWFnZS1tb2RlbHM=",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-11-30T15:10:01.000Z"
     }
   ]
 }
