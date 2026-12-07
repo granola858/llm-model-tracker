@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-07T15:06:10.704Z",
+  "lastUpdated": "2026-12-07T18:07:56.614Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9jcnVzYWRlci1raW5ncy0zLWRpcmVjdG9yLWFkbWl0cy11bmRpc2Nsb3NlZC1haS11c2UtbGVkLXRvLWxvdy1xdWFsaXR5LXdyaXRpbmcv",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-07T17:52:54.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc3RhZmYvMjAyNi8xMi9hcnMtbGl2ZS1ob3ctdG8tbWFrZS1zdXJlLWFpLWJlbmVmaXRzLXNvY2lldHkv",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-07T16:00:39.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L29wZW5haS1tb3Zlcy10by1kaXNtaXNzLXNjaG9vbC1zaG9vdGluZy1sYXdzdWl0cy1hZnRlci1qdWRnZS1yZWplY3RzLWJpZC10by1zZWFsLWNoYXRncHQtY29udmVyc2F0aW9ucy8=",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-07T15:47:33.000Z"
+    },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL3RpZGFsLWlzLWtpY2tpbmctYWktbXVzaWMtb2ZmLWl0cy1zdHJlYW1pbmctc2VydmljZS8=",
       "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
@@ -37,6 +64,24 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-07T13:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDkxMDUvc2hyZWstNS1kcmFnb24tYWktcGFyYW5vaWE=",
+      "title": "Welcome to the age of AI paranoia",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when th...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-07T12:30:00.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2hhcm5lc3MtYWRhcHRlcnMtZm9yLWFsbA==",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-07T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L3ZpYmUtY29kaW5nLXN0YXJ0dXAtYW55dGhpbmctc2h1dHMtZG93bi1pdHMtYWktYXBwLWJ1aWxkZXItYS15ZWFyLWFmdGVyLXJlYWNoaW5nLTEwMG0tdmFsdWF0aW9uLw==",
@@ -165,15 +210,6 @@
       "publishedAt": "2026-12-05T01:29:08.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA0L29wZW5haXMtYW5udWFsaXplZC1yZXZlbnVlLXJlcG9ydGVkbHktaG92ZXJzLWF0LTUwYi8=",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-05T00:14:47.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9yb2JvLXNvbGRpZXItc3RhcnR1cC1pbXBsb2RpbmctYWZ0ZXItY28tZm91bmRlci1maXJpbmctbWlzc2VkLXBheXJvbGxzLw==",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
@@ -181,15 +217,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-04T20:37:49.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc3RhZmYvMjAyNi8xMi9hcnMtbGl2ZS1ob3ctdG8tbWFrZS1zdXJlLWFpLWJlbmVmaXRzLXNvY2lldHkv",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-04T19:48:39.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDUwNTUzL3RydW1wLWplbnNlbi1odWFuZy10ZXN0aW1vbnktYmFiZS1ydXRo",
@@ -262,15 +289,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-03T23:15:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk4NTIvZW5jcnlwdGlvbi1haS1jcmFja2VkLXJ1bW9ycw==",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-03T22:59:14.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tdGlnaHRlbnMtc2FmZXR5LXJ1bGVzLWFmdGVyLWFpLXRveXMtdGVhY2gta2lkcy1hYm91dC1rbml2ZXMtYW5kLXNleC8=",
@@ -523,24 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-11-30T15:10:01.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9zZWFyY2gtc2VydmljZXMtaGlzdG9yeS1jb250cm9scy8=",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping ...",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-11-30T15:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMS9vcGVuYWktc2F5cy1hcHBsZS1pcy10cnlpbmctdG8tY3J1c2gtaXRzLWhhcmR3YXJlLWFtYml0aW9ucy8=",
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "source": "Ars Technica AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-11-30T14:40:03.000Z"
     }
   ]
 }
