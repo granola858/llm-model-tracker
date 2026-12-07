@@ -3922,13 +3922,14 @@
     "contextTokens": 1048576,
     "modalities": [
       "Text",
-      "Vision"
+      "Vision",
+      "Video"
     ],
     "license": "Open-Weights",
     "category": "General",
     "isFlagship": false,
     "isReasoning": true,
-    "highlights": "Qwen4 世代的開放權重稀疏 MoE 模型，總參數 35B、每個 token 僅啟用 3B，採 Apache 2.0 授權，支援圖文輸入與約 1M token 上下文，在 Hugging Face 提供下載。",
+    "highlights": "Qwen4 世代的開放權重稀疏 MoE 模型，總參數 35B、每個 token 僅啟用 3B，採 Apache 2.0 授權，原生支援文字、圖像與影片輸入，具 1M token 上下文，在 Hugging Face 提供下載。",
     "officialUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
   }
 ]
