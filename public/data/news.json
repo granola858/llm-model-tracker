@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-07T21:05:34.530Z",
+  "lastUpdated": "2026-12-08T00:16:02.450Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L2luc3RpbmN0LWFuZC1kb29yZGFzaC10ZWFtLXVwLWZvci1hZ2VudC1sZWQtZGVsaXZlcmllcy8=",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-07T23:21:34.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L252aWRpYXMtc2VjcmV0LWRlYWwtd2l0aC1iZWlqaW5nLXJlZ3VsYXRvcnMtaGVscGVkLWNoaW5lc2UtYWktbGFicy1jYXRjaC11cC8=",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "providerTag": "DeepSeek",
+      "publishedAt": "2026-12-07T21:23:35.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L3N1bm8td2FudHMtdG8tcmVkZWZpbmUtd2hhdC1jb3VudHMtYXMtYWktZ2VuZXJhdGVkLW11c2ljLXdpdGgtbmV3LWxhYmVsLw==",
       "title": "Suno wants to redefine what counts as AI-generated music with new label",
@@ -158,7 +176,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L3BhbmdyYW0tY2VvLXNheXMtd2Utc2hvdWxkLW5vdC1wcmV0ZW5kLWl0cy1haS1kZXRlY3Rvci1pcy1pbmZhbGxpYmxlLw==",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -199,24 +217,6 @@
       "source": "The Verge AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-05T19:49:32.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA1L3lvdXR1YmUtc2F5cy1pdHMtY3V0dGluZy1vZmYtZnVsbHktYWktdHJhY2tzLWZyb20tc3Vic2NyaXB0aW9uLXBheW91dHMv",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-05T18:51:03.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA1L2plbnNlbi1odWFuZy1kb2VzLW5vdC1yZWNhbGwv",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-05T16:45:11.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA0OTQzNi9vZHlzc2V5LWNlby1vbGl2ZXItY2FtZXJvbi1haS13b3JsZC1tb2RlbHMtcm9ib3RpY3Mtc2VsZi1kcml2aW5nLWNhcnMtYXV0b21hdGlvbg==",
