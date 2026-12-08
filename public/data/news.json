@@ -1,10 +1,46 @@
 {
-  "lastUpdated": "2026-12-08T12:09:26.969Z",
+  "lastUpdated": "2026-12-08T15:06:25.162Z",
   "totalSources": 7,
   "items": [
     {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L3RoZS1uZXcteW9yay10aW1lcy1zdWVzLXNwYWNleGFpLWZvci1hbGxlZ2VkbHktdHJhaW5pbmctZ3Jvay1vbi1pdHMtY29weXJpZ2h0ZWQtd29yay8=",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-08T15:01:22.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc3RhZmYvMjAyNi8xMi9hcnMtbGl2ZS1ob3ctdG8tbWFrZS1zdXJlLWFpLWJlbmVmaXRzLXNvY2lldHkv",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T14:30:39.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2dydWJodWItY28tZm91bmRlcnMtYWktbmF0aXZlLWZvb2Qtb3JkZXJpbmctc3RhcnR1cC1iaXRlcy1yYWlzZXMtNi1taWxsaW9uLw==",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplace...",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-08T14:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MTYzNC8yMDI2LWluLXJldmlldy1haS1lbG9uLW11c2stZ3RhLTYtZm9sZGFibGVz",
+      "title": "The Verge’s 2026 in review",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve str...",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T13:35:49.000Z"
+    },
+    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTE4MTEvbnl0LXN1ZXMtZWxvbi1tdXNrcy1zcGFjZXgtZ3Jvay1jb3B5cmlnaHQ=",
-      "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
       "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court ...",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
       "source": "The Verge AI",
@@ -19,6 +55,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T11:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21pbGxlbm5pdW0tZXhwYW5kcy1vcGVuYWktYWNjZXNz",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-08T05:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3NzaC1wb3N0LXF1YW50dW0=",
@@ -91,15 +136,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-07T17:52:54.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc3RhZmYvMjAyNi8xMi9hcnMtbGl2ZS1ob3ctdG8tbWFrZS1zdXJlLWFpLWJlbmVmaXRzLXNvY2lldHkv",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-07T16:00:39.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L29wZW5haS1tb3Zlcy10by1kaXNtaXNzLXNjaG9vbC1zaG9vdGluZy1sYXdzdWl0cy1hZnRlci1qdWRnZS1yZWplY3RzLWJpZC10by1zZWFsLWNoYXRncHQtY29udmVyc2F0aW9ucy8=",
@@ -183,15 +219,6 @@
       "publishedAt": "2026-12-06T21:03:40.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L2F0dG9ybmV5LWdlbmVyYWwtdG9kZC1ibGFuY2hlLWRvZXNudC10aGluay1udmlkaWEtY29tbWl0dGVkLWFueS1jcmltZXMv",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-06T20:29:22.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTEwODEvYXBwbGUtYWktYWdlbnQtYXBwLXN0b3Jl",
       "title": "Apple could build an App Store for AI agents",
       "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t...",
@@ -199,15 +226,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-06T19:11:59.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA2L3BhbmdyYW0tY2VvLXNheXMtd2Utc2hvdWxkLW5vdC1wcmV0ZW5kLWl0cy1haS1kZXRlY3Rvci1pcy1pbmZhbGxpYmxlLw==",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-06T16:32:36.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTEwNjQveW91dHViZS1kZW1vbmV0aXppbmctYWktbXVzaWM=",
@@ -289,15 +307,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-04T15:30:06.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MDMwNC9kb29yZGFzaC1ub3ZlbWJlci1jeWJlcmF0dGFjay1haS10b29scy1kYXRhLWJyZWFjaA==",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u...",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-04T13:57:34.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvc2llcnJhLWludGVybmFsLWFpLWNvZGV4",
@@ -466,15 +475,6 @@
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
       "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW9tZW50aWM=",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-02T00:00:00.000Z"
