@@ -1,7 +1,88 @@
 {
-  "lastUpdated": "2026-12-08T18:07:54.373Z",
+  "lastUpdated": "2026-12-08T21:05:50.426Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2NvbmNlcHQtcmFpc2VzLTE4bS10by10ZWFjaC1haS1hZ2VudHMtaG93LXRvLWJlLWdvb2QtY293b3JrZXJzLw==",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing ...",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T20:32:13.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2ludGVyZXN0aW5nLWZhY3QtbnZpZGlhLXRvb2stZW5yb25zLXBsYWNlLW9uLXRoZS1zcC01MDAv",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&#038;P 500",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T20:08:46.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvc3BlY3RlcjM=",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T20:06:21.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tcm9sbHMtb3V0LWRlbGl2ZXJ5LXJvYm90cy1hZ2Fpbi1mb3ItZGVsaXZlcmllcy10by10ZXhhcy1jdXN0b21lcnMv",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T19:53:50.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2FudGhyb3BpYy1iYW5zLXVzZS1vZi1jbGF1ZGUtdG8tcmVzZWFyY2gtdnVsbmVyYWJpbGl0aWVzLWluLXdpZGVseS11c2VkLWVuY3J5cHRpb24v",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-08T19:45:07.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMi9tc2Z0LXByZXNpZGVudC1zYXlzLWFpLW1vZGVscy1jb252ZXJzZS11c2luZy1sYW5ndWFnZS1odW1hbnMtZG9udC11bmRlcnN0YW5kLw==",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T19:44:47.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MjIzNC9tZWdhc3BlZWQtY2hpcC1kaXZlcnNpb24taW5kaWN0bWVudC11cy1kb2o=",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated in...",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T19:40:46.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9ueXQtbGF3c3VpdC1zYXlzLW11c2stZGVzaWduZWQtZ3Jvay10by1zdGVhbC1icmVha2luZy1uZXdzLXJlY29uc3RydWN0LXN0b3JpZXMv",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "source": "Ars Technica AI",
+      "providerTag": "xAI",
+      "publishedAt": "2026-12-08T19:22:29.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDUyMDk4L21pY3Jvc29mdC1wcmVzaWRlbnQtYnJhZC1zbWl0aC1haS1zYWZldHk=",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift l...",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T18:21:20.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L3F1aXZlci1kZWJ1dHMtYS1uZXdzcmVhZGVyLXRoYXQtdXNlcy1haS10by1vcmdhbml6ZS1hcnRpY2xlcy1ieS10b3BpYy8=",
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
@@ -93,19 +174,19 @@
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L25vdGhpbmdzLTE5OS1ub3RldGFraW5nLWVhcmJ1ZHMtaXMtdGhlLWNvbXBhbnlzLWZpcnN0LWJldC1hdC1haS1wcm9kdWN0aXZpdHkv",
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L25vcmktbGF1bmNoZXMtYW4tYWktYWdlbnQtdG8taGVscC1mYW1pbGllcy1tYW5hZ2UtdGhlaXItZXZlcnlkYXktbGl2ZXMv",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T16:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L25vcmktbGF1bmNoZXMtYW4tYWktYWdlbnQtdG8taGVscC1mYW1pbGllcy1tYW5hZ2UtdGhlaXItZXZlcnlkYXktbGl2ZXMv",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L25vdGhpbmdzLTE5OS1ub3RldGFraW5nLWVhcmJ1ZHMtYXJlLXRoZS1jb21wYW55cy1maXJzdC1iZXQtYXQtYWktcHJvZHVjdGl2aXR5Lw==",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T16:00:00.000Z"
@@ -156,15 +237,6 @@
       "publishedAt": "2026-12-08T14:30:39.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2dydWJodWItY28tZm91bmRlcnMtYWktbmF0aXZlLWZvb2Qtb3JkZXJpbmctc3RhcnR1cC1iaXRlcy1yYWlzZXMtNi1taWxsaW9uLw==",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplace...",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-08T14:00:00.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MTYzNC8yMDI2LWluLXJldmlldy1haS1lbG9uLW11c2stZ3RhLTYtZm9sZGFibGVz",
       "title": "The Verge’s 2026 in review",
       "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve str...",
@@ -183,13 +255,13 @@
       "publishedAt": "2026-12-08T11:35:34.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2luY28tYWktd2FudHMtdG8tc3BlZWQtdXAtYWktaW5mZXJlbmNlLXVzaW5nLXlvdS1ndWVzc2VkLWl0LWFpLWFnZW50cy8=",
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting th...",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T11:00:00.000Z"
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGVycGxleGl0eS1idWlsZHMtYW5kLXNlY3VyZXMtY29kZXg=",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-08T08:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21pbGxlbm5pdW0tZXhwYW5kcy1vcGVuYWktYWNjZXNz",
@@ -208,15 +280,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA3L2luc3RpbmN0LWFuZC1kb29yZGFzaC10ZWFtLXVwLWZvci1hZ2VudC1sZWQtZGVsaXZlcmllcy8=",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-07T23:21:34.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL2lyYW4tY2xhaW1zLWl0LWNhcHR1cmVkLXVzLWRyb25lLWJvYXQtdGhhdC1yZXNjdWVkLWYtMTYtcGlsb3QtbmVhci1zdHJhaXQtb2YtaG9ybXV6Lw==",
@@ -289,24 +352,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-06T19:11:59.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTEwNjQveW91dHViZS1kZW1vbmV0aXppbmctYWktbXVzaWM=",
-      "title": "YouTube is demonetizing AI music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-06T16:21:15.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTA5NTYvYnJvb2tseW4tYXJ0LXNwYWNlLWZhY2VzLWJhY2tsYXNoLWFmdGVyLWhvc3RpbmctcGFsYW50aXItaG9saWRheS1wYXJ0eQ==",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-05T22:46:47.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2pvaW50LXN0YXRlbWVudC1yZWNlbnQtYWR2YW5jZXMtY3J5cHRvZ3JhcGh5",
@@ -399,15 +444,6 @@
       "publishedAt": "2026-12-03T17:00:00.000Z"
     },
     {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvbW9sbW8z",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-03T15:55:32.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaW50dWl0",
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
@@ -471,15 +507,6 @@
       "publishedAt": "2026-12-02T20:00:00.000Z"
     },
     {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nb29nbGUtcmV2ZWFscy1nZW1pbmktNC1saXZlLWFuZC1nZW1pbmktNC1saXZlLXRyYW5zbGF0ZS13aXRoLWEtbWFqb3Itc3BlZWQtYm9vc3Qv",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-02T19:21:36.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL1NlcnZpY2VOb3ctQUkvZXZhLWJlbmNoLWdvZXMtbXVsdGlsaW5ndWFs",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
       "summary": "點擊閱讀完整原文報導。",
@@ -507,15 +534,6 @@
       "publishedAt": "2026-12-02T01:05:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvZ29kYWRkeQ==",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3ZvaWNlLWNvZGUtYmVuY2g=",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "summary": "點擊閱讀完整原文報導。",
@@ -523,24 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMi9mb3JnZXQtdGhlLWh5cGVyYm9sZS1oZXJlcy13aGF0LWFudGhyb3BpY3MtZW5jcnlwdGlvbi1wYXBlci1yZWFsbHktbWVhbnMv",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "Ars Technica AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-01T19:17:08.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9jdWdhLWxlc3NvbnMtZnJvbS12YWtyYQ==",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-01T15:50:26.000Z"
     }
   ]
 }
