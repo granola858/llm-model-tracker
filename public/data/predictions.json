@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T03:07:43.690Z",
+  "lastUpdated": "2026-12-08T06:10:37.869Z",
   "items": [
     {
       "provider": "OpenAI",
       "name": "GPT Astra 6.3+",
       "date": "2026-12-31",
       "precision": "by",
-      "probability": 0.715,
+      "probability": 0.73,
       "url": "https://polymarket.com/event/gpt-astra-6pt3-released-byptptpt"
     },
     {
@@ -22,7 +22,7 @@
       "name": "Gemini Argon",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.22,
+      "probability": 0.21,
       "url": "https://polymarket.com/event/next-gemini-argon-released-byptptpt-20261014"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
       "precision": "by",
-      "probability": 0.5,
+      "probability": 0.51,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
