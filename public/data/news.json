@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-08T21:05:50.426Z",
+  "lastUpdated": "2026-12-09T00:15:58.681Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2Vsb24tbXVza3MtdGVzbGEtc3BhY2V4LW1lZ2EtbWVyZ2VyLXdhcy1uZXZlci1nb2luZy10by1hZGQtdXAv",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T23:54:44.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L21pY3Jvc29mdC1haS1hZ2VudHMtZXZhZGUtaHVtYW5zLWludmVudGVkLXRoZWlyLW93bi1sYW5ndWFnZS1jYWxscy1mb3ItbGF3cy10by1yZXN0cmljdC1kYW5nZXJzLw==",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ...",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-08T23:06:51.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTIzNjAvYW50aHJvcGljLWNsYXVkZS1jcnlwdG9ncmFwaHktZW5jcnlwdGlvbi1yZXNlYXJjaA==",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-08T21:31:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2NvbmNlcHQtcmFpc2VzLTE4bS10by10ZWFjaC1haS1hZ2VudHMtaG93LXRvLWJlLWdvb2QtY293b3JrZXJzLw==",
       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
@@ -91,6 +118,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T18:04:02.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3Z1bG5lcmFiaWxpdHktcmVzcG9uc2Utd2l0aC1haQ==",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-08T18:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2NhbnZhLWxhdW5jaGVzLWNvcmEtYS1uZXctYWktYXNzaXN0YW50LWFmdGVyLWxheW9mZnMtYW5kLXNsb3dpbmctZ3Jvd3RoLw==",
@@ -210,24 +246,6 @@
       "publishedAt": "2026-12-08T15:47:40.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L3JvYmxveC1icmluZ3MtaXRzLWFpLWdhbWUtY3JlYXRpb24tdG9vbC1idWlsZC10by10aGUtdXMv",
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T15:41:08.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L3RoZS1uZXcteW9yay10aW1lcy1zdWVzLXNwYWNleGFpLWZvci1hbGxlZ2VkbHktdHJhaW5pbmctZ3Jvay1vbi1pdHMtY29weXJpZ2h0ZWQtd29yay8=",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-08T15:01:22.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc3RhZmYvMjAyNi8xMi9hcnMtbGl2ZS1ob3ctdG8tbWFrZS1zdXJlLWFpLWJlbmVmaXRzLXNvY2lldHkv",
       "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
       "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
@@ -343,15 +361,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTEwODEvYXBwbGUtYWktYWdlbnQtYXBwLXN0b3Jl",
-      "title": "Apple could build an App Store for AI agents",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-06T19:11:59.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2pvaW50LXN0YXRlbWVudC1yZWNlbnQtYWR2YW5jZXMtY3J5cHRvZ3JhcGh5",
@@ -514,15 +523,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-02T15:06:47.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2pvaW50LXN0YXRlbWVudC1wb3N0LXF1YW50dW0tY3J5cHRvZ3JhcGh5",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-02T08:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2V4cGFuZGluZy1vdXItc2FsZXNmb3JjZS1wYXJ0bmVyc2hpcA==",
