@@ -1,7 +1,88 @@
 {
-  "lastUpdated": "2026-12-09T15:07:27.093Z",
+  "lastUpdated": "2026-12-09T18:08:20.649Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2FzLWdvb2dsZS1sYXVuY2hlcy1pdHMtYWktYWdlbnQtbWluaXMtbWV0YXMtbXVzZS1jb21lcy10by1tZXNzZW5nZXIv",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-09T17:50:19.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2NoYXRncHQtaXMtb25jZS1hZ2Fpbi1hcHBsZXMtbW9zdC1kb3dubG9hZGVkLWZyZWUtaXBob25lLWFwcC1pbi10aGUtdXMv",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-09T17:47:47.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTI5NzcvdGhlLXRyYW5zaXRpb24tdG8tcG9zdC1xdWFudHVtLWNyeXB0b2dyYXBoeS1pcy11cmdlbnQtYnV0LWNvbmZ1c2luZw==",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T17:34:17.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9jdWdhLWFnZW50cy10aGF0LXdha2UtdXA=",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T17:04:49.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dvb2dsZS1yZXNlYXJjaC9wb2xpY3ktY29tcGFzcy1zb3V0aC1hZnJpY2EtYWktcmVzZWFyY2gv",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test dra...",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2ZvdW5kZXItd2hvLXNvbGQtZmlnLXRvLWFtYXpvbi1yYWlzZXMtNDFtLXRvLWJyaW5nLXZpYmUtY29kaW5nLXRvLWJ1c2luZXNzZXMv",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2JpbGxpb25haXJlLWludmVzdG9yLWNoYW1hdGgtcGFsaWhhcGl0aXlhLWlzLWJldHRpbmctYXJpem9uYS13aWxsLWJlLXRoZS1uZXh0LWFpLWRhdGEtY2VudGVyLWhvdHNwb3Qv",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the ...",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T16:30:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21hemRhLW9wZW5haS1hdXRvbW90aXZlLWRlc2lnbi1hc3RyYQ==",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2FnZW50cGhvbmUtcmFpc2VzLTQtNW0tdG8tZ2l2ZS1haS1hZ2VudHMtdGhlaXItb3duLXBob25lLW51bWJlcnMv",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T15:25:26.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2dvb2dsZS1sYXVuY2hlcy1nZW1pbmktbWluaXMtY3V0ZS1hc3Npc3RhbnRzLWxpa2UtZG90cy1hbmQtbXVzZS1tZWFudC10by1oZWxwLXlvdS13aXRoLXdvcmsv",
       "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
@@ -120,15 +201,6 @@
       "publishedAt": "2026-12-08T19:53:50.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2FudGhyb3BpYy1iYW5zLXVzZS1vZi1jbGF1ZGUtdG8tcmVzZWFyY2gtdnVsbmVyYWJpbGl0aWVzLWluLXdpZGVseS11c2VkLWVuY3J5cHRpb24v",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-08T19:45:07.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMi9tc2Z0LXByZXNpZGVudC1zYXlzLWFpLW1vZGVscy1jb252ZXJzZS11c2luZy1sYW5ndWFnZS1odW1hbnMtZG9udC11bmRlcnN0YW5kLw==",
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
@@ -165,30 +237,12 @@
       "publishedAt": "2026-12-08T18:21:20.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L3F1aXZlci1kZWJ1dHMtYS1uZXdzcmVhZGVyLXRoYXQtdXNlcy1haS10by1vcmdhbml6ZS1hcnRpY2xlcy1ieS10b3BpYy8=",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T18:04:02.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3Z1bG5lcmFiaWxpdHktcmVzcG9uc2Utd2l0aC1haQ==",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
-      "publishedAt": "2026-12-08T18:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2NhbnZhLWxhdW5jaGVzLWNvcmEtYS1uZXctYWktYXNzaXN0YW50LWFmdGVyLWxheW9mZnMtYW5kLXNsb3dpbmctZ3Jvd3RoLw==",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
       "publishedAt": "2026-12-08T18:00:00.000Z"
     },
     {
@@ -219,15 +273,6 @@
       "publishedAt": "2026-12-08T17:14:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L3VzLWNoYXJnZXMtdGhyZWUtbWVuLXdpdGgtZGl2ZXJ0aW5nLW52aWRpYS1ncHVzLXRvLXNlbGwtdG8tbWVnYXNwZWVkLw==",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T17:00:38.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9uYW5vLWJhbmFuYS0zLXNlYXJjaC8=",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\">Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step ed...",
@@ -242,15 +287,6 @@
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Ge...",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2dvb2dsZXMtbmV3LWltYWdlLW1vZGVsLW5hbm8tYmFuYW5hLTMtYnJpbmdzLW5vbi1kZXN0cnVjdGl2ZS1lZGl0aW5nLWNob3BzLXdpdGgtc3VwcG9ydC1mb3ItbGF5ZXJzLw==",
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "source": "TechCrunch AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
@@ -289,15 +325,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T13:35:49.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTE4MTEvbnl0LXN1ZXMtZWxvbi1tdXNrcy1zcGFjZXgtZ3Jvay1jb3B5cmlnaHQ=",
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court ...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "source": "The Verge AI",
-      "providerTag": "xAI",
-      "publishedAt": "2026-12-08T11:35:34.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGVycGxleGl0eS1idWlsZHMtYW5kLXNlY3VyZXMtY29kZXg=",
@@ -514,33 +541,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-02T20:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbGVhdmUtYS1uZXN0",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-02T20:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL1NlcnZpY2VOb3ctQUkvZXZhLWJlbmNoLWdvZXMtbXVsdGlsaW5ndWFs",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-02T15:06:47.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2V4cGFuZGluZy1vdXItc2FsZXNmb3JjZS1wYXJ0bmVyc2hpcA==",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-02T01:05:00.000Z"
     }
   ]
 }
