@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-10T18:08:14.314Z",
+  "lastUpdated": "2026-12-10T21:06:41.062Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL2FtYXpvbi13aWxsLXJlbGVhc2UtbW9iaWxlLWFpLWdhZGdldHMtaW4tMjAyNy1jdXN0b21lcnMtd2FudC1pdC1wYW5heS1zYXlzLw==",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-10T19:48:22.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9vcGVuLWRhdGEtYmVoaW5kLW5lbW90cm9uLW1vZGVscw==",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-10T19:15:09.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2dlbWluaS1pbi1jaHJvbWUtY2FuLW5vdy1hdXRvbWF0aWNhbGx5LWFwcGx5LXNhdmVkLWFpLXNraWxscy8=",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-10T18:49:39.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MzU5NC9leHBsYWluZXItY3J5cHRvZ3JhcGh5LXRlcm1zLWVsbGlwdGljLWN1cnZlLXBvc3QtcXVhbnR1bS1haQ==",
       "title": "Cryptography for normies",
@@ -113,7 +140,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL25zY2FsZXMtYW50aHJvcGljLWRhdGEtY2VudGVyLW9uLWhvbGQtYXMtbnZpZGlhcy1hdXN0ZXJpdHktYml0ZXMv",
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
       "source": "TechCrunch AI",
       "providerTag": "Anthropic",
@@ -147,6 +174,15 @@
       "publishedAt": "2026-12-10T13:00:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL3BvbGljaWVzL2F1LXByaXZhY3ktaW5mb3JtYXRpb24=",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-10T12:00:00.000Z"
+    },
+    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdHJhbnNjcmliZXBzeTI=",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "點擊閱讀完整原文報導。",
@@ -154,6 +190,15 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-10T09:18:08.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3JlY29uc3RydWN0aW5nLW1vbGVjdWxhci1zdHJ1Y3R1cmVzLXdpdGgtYWk=",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L25vdGhpbmctcGxhbnMtdG8tYmUtbW9yZS10aGFuLWEtY2hhbGxlbmdlci1pbi1haS13ZWFyYWJsZXMtc2F5cy1jYXJsLXBlaS8=",
@@ -262,15 +307,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-09T21:15:28.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L3NlbmF0b3ItaGF3bGV5LWludHJvZHVjZXMtYS1kYXRhLWNlbnRlci1tb3JhdG9yaXVtLWJpbGwtdGhlLWZpcnN0LWZyb20tYS1yZXB1YmxpY2FuLw==",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T20:53:13.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL0RoYXJtYS1BSS9sZW5vdm8tbnZpZGlhLWhhY2thdGhvbi10aGlua3N0YXRpb24tcGd4",
@@ -505,42 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-07T19:02:43.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2RldmVsb3BlcnMtdG9vbHMva2FnZ2xlLWFpLWV2YWx1YXRpb24taW50ZW5zaXZlLWNvdXJzZS1qYW51YXJ5LTIwMjcv",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and regi...",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-07T18:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9jcnVzYWRlci1raW5ncy0zLWRpcmVjdG9yLWFkbWl0cy11bmRpc2Nsb3NlZC1haS11c2UtbGVkLXRvLWxvdy1xdWFsaXR5LXdyaXRpbmcv",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-07T17:52:54.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL3RpZGFsLWlzLWtpY2tpbmctYWktbXVzaWMtb2ZmLWl0cy1zdHJlYW1pbmctc2VydmljZS8=",
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-07T14:27:44.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2hhcm5lc3MtYWRhcHRlcnMtZm9yLWFsbA==",
-      "title": "Harness Adapters for All, Now!",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-07T00:00:00.000Z"
     }
   ]
 }
