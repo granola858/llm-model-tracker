@@ -1,7 +1,70 @@
 {
-  "lastUpdated": "2026-12-09T21:07:07.788Z",
+  "lastUpdated": "2026-12-10T00:18:22.034Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTM0NDMvb3BlbmFpLWNoYXRncHQtdmlvbGVudC1jb252ZXJzYXRpb25z",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account a...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-09T23:19:04.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2RldmVsb3BlcnMtdG9vbHMvZ29vZ2xlLWFpLXVsdHJhLWVsaWdpYmxlLWNvZGluZy1hZ2VudHMv",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes A...",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-09T22:30:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2Zvcm1lci1wcm9kdWN0LWNoaWVmLWF0LXgtbGF1bmNoZXMtdHJ1c3QtaW5mcmFzdHJ1Y3R1cmUtc3RhcnR1cC1jYWxsZWQtZm9pbC8=",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T22:26:39.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2FpLWRydWctZGlzY292ZXJ5LXN0YXJ0dXAtdmFsa2FpLWhpdHMtMS01Yi12YWx1YXRpb24tYWZ0ZXItY2hlY2tzLWZyb20tc2VxdW9pYS1pbmRleC1hMTZ6Lw==",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T22:19:32.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L252aWRpYS1oYXMtcmVkdWNlZC1qZW5zZW4taHVhbmdzLXNhbGFyeS10by0xLw==",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T21:48:56.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L3dvcmxkLW1lY2hhbmljcy1sYXVuY2hlcy13aXRoLTMwLW1pbGxpb24tdG8tcGVlci1pbnNpZGUtdGhlLWFpLXRoYXQtcG93ZXJzLXJvYm90cy8=",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T21:17:22.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi91bnNlYWxlZC10ZXh0cy1zaG93LWFsaWNlLWh1YW5ncy1hbGxlZ2VkLXJvbGUtaW4tc211Z2dsaW5nLW52aWRpYS1jaGlwcy10by1jaGluYS8=",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-09T21:15:28.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L3NlbmF0b3ItaGF3bGV5LWludHJvZHVjZXMtYS1kYXRhLWNlbnRlci1tb3JhdG9yaXVtLWJpbGwtdGhlLWZpcnN0LWZyb20tYS1yZXB1YmxpY2FuLw==",
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
@@ -138,15 +201,6 @@
       "publishedAt": "2026-12-09T15:25:26.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2dvb2dsZS1sYXVuY2hlcy1nZW1pbmktbWluaXMtY3V0ZS1hc3Npc3RhbnRzLWxpa2UtZG90cy1hbmQtbXVzZS1tZWFudC10by1oZWxwLXlvdS13aXRoLXdvcmsv",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "summary": "Google has launched its own breed of cute little AI helpers.",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-09T14:30:00.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MjUzMi9nb29nbGUtZ2VtaW5pLWFpLWFnZW50LXdvcmstbWluaXM=",
       "title": "Google is rolling out its Gemini AI agent for work",
       "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will b...",
@@ -154,24 +208,6 @@
       "source": "The Verge AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-09T14:30:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L25vYm9keS1saWtlcy1teS1wcmV0dHktcGluay1zdXJ2ZWlsbGFuY2UtZGV2aWNlLw==",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T14:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L3JlZmxlY3Rpb24tcm9ib3RpY3MtbmV3LW1vZGVsLWFpbXMtdG8tb25lLXNob3QtZWxlY3Ryb25pY3MtbWFudWZhY3R1cmluZy8=",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning m...",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T12:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTI3MDgvbmV3LXlvcmstZ292ZXJub3Ita2F0aHktaG9jaHVsLWFpLXJlZm9ybXM=",
@@ -183,6 +219,15 @@
       "publishedAt": "2026-12-09T12:00:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvdy1tdWNoLXdhdGVyLWFuZC1lbGVjdHJpY2l0eS1kb2VzLWFpLXVzZQ==",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3JlY2FsbC1ldmFs",
       "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
       "summary": "點擊閱讀完整原文報導。",
@@ -190,15 +235,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA4L2Vsb24tbXVza3MtdGVzbGEtc3BhY2V4LW1lZ2EtbWVyZ2VyLXdhcy1uZXZlci1nb2luZy10by1hZGQtdXAv",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T23:54:44.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTIzNjAvYW50aHJvcGljLWNsYXVkZS1jcnlwdG9ncmFwaHktZW5jcnlwdGlvbi1yZXNlYXJjaA==",
@@ -325,15 +361,6 @@
       "source": "The Verge AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MTgxNi9ub3RoaW5nLWVhci1ub3RlLXJlY29yZGVyLWhlYWRwaG9uZXM=",
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help...",
-      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T16:00:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc3RhZmYvMjAyNi8xMi9hcnMtbGl2ZS1ob3ctdG8tbWFrZS1zdXJlLWFpLWJlbmVmaXRzLXNvY2lldHkv",
@@ -480,15 +507,6 @@
       "publishedAt": "2026-12-03T21:38:30.000Z"
     },
     {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9taWNyb3NvZnQtc3VlZC1ieS1mYW1pbGllcy1zaWNrLW9mLWRhdGEtY2VudGVycy0yNC03LW5vaXNlLWhpZ2gtcGl0Y2hlZC1zcXVlYWxpbmcv",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-03T18:39:06.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2RldmVsb3BlcnMtdG9vbHMvZ2VtaW5pLWFwaS1taWQtY29udmVyc2F0aW9uLXVwZGF0ZXMv",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c...",
@@ -523,24 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvdy13ZS1tZWFzdXJlLWFsaWdubWVudA==",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGlsbHNidXJ5",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-03T08:00:00.000Z"
     }
   ]
 }
