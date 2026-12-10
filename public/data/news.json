@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-10T12:11:35.167Z",
+  "lastUpdated": "2026-12-10T15:07:42.244Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvZ29vZ2xlLWNsb3VkLW5ldXJpcHM=",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-10T15:05:52.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL25zY2FsZXMtYW50aHJvcGljLWRhdGEtY2VudGVyLW9uLWhvbGQtYXMtbnZpZGlhcy1hdXN0ZXJpdHktYml0ZXMv",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-10T14:58:02.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvbm9yaW5nLWh1bWFuLXJpZ2h0cy1kZWZlbmRlcnM=",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MzU1My93YXJieS1wYXJrZXItZ2VudGxlLW1vbnN0ZXItZ29vZ2xlLWFuZHJvaWQteHItc21hcnQtZ2xhc3Nlcy1oYW5kcy1vbg==",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few ne...",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL3BhbGFudGlyLWFsdW1zLWhpdC0xLTM1Yi12YWx1YXRpb24tYmV0dGluZy1vbi13aGF0LWFpLWNvZGluZy10b29scy1taXNzLw==",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-10T13:00:00.000Z"
+    },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdHJhbnNjcmliZXBzeTI=",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -28,6 +73,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-10T00:38:14.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2V2YWxldmFsLWV1LWFpLW9mZmljZQ==",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-10T00:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTM0NDMvb3BlbmFpLWNoYXRncHQtdmlvbGVudC1jb252ZXJzYXRpb25z",
@@ -156,15 +210,6 @@
       "publishedAt": "2026-12-09T17:50:19.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2NoYXRncHQtaXMtb25jZS1hZ2Fpbi1hcHBsZXMtbW9zdC1kb3dubG9hZGVkLWZyZWUtaXBob25lLWFwcC1pbi10aGUtdXMv",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-09T17:47:47.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTI5NzcvdGhlLXRyYW5zaXRpb24tdG8tcG9zdC1xdWFudHVtLWNyeXB0b2dyYXBoeS1pcy11cmdlbnQtYnV0LWNvbmZ1c2luZw==",
       "title": "The transition to post-quantum cryptography is urgent but confusing",
       "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to ...",
@@ -189,15 +234,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "source": "Google AI Blog",
       "providerTag": "Google",
-      "publishedAt": "2026-12-09T17:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2ZvdW5kZXItd2hvLXNvbGQtZmlnLXRvLWFtYXpvbi1yYWlzZXMtNDFtLXRvLWJyaW5nLXZpYmUtY29kaW5nLXRvLWJ1c2luZXNzZXMv",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
       "publishedAt": "2026-12-09T17:00:00.000Z"
     },
     {
@@ -253,15 +289,6 @@
       "source": "The Verge AI",
       "providerTag": "Anthropic",
       "publishedAt": "2026-12-08T21:31:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvc3BlY3RlcjM=",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T20:06:21.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tcm9sbHMtb3V0LWRlbGl2ZXJ5LXJvYm90cy1hZ2Fpbi1mb3ItZGVsaXZlcmllcy10by10ZXhhcy1jdXN0b21lcnMv",
@@ -359,15 +386,6 @@
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Ge...",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MTYyMC9nb29nbGUtZ2VtaW5pLW5hbm8tYmFuYW5hLTMtYWktaW1hZ2UtZ2VuZXJhdG9y",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simp...",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "source": "The Verge AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
@@ -523,24 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2dvb2dsZS1haS11cGRhdGVzLW5vdmVtYmVyLTIwMjYv",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-03T17:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaW50dWl0",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
     }
   ]
 }
