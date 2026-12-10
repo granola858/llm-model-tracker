@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-10T09:09:00.955Z",
+  "lastUpdated": "2026-12-10T12:11:35.167Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdHJhbnNjcmliZXBzeTI=",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-10T09:18:08.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L25vdGhpbmctcGxhbnMtdG8tYmUtbW9yZS10aGFuLWEtY2hhbGxlbmdlci1pbi1haS13ZWFyYWJsZXMtc2F5cy1jYXJsLXBlaS8=",
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -531,15 +540,6 @@
       "url": "https://openai.com/business/customer-stories/intuit",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9wcm9kdWN0cy9nZW1pbmktYXBwL2hvbGlkYXktdHJlbmRzLXRpcHMtcHJvbXB0cy0yMDI2Lw==",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swap...",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
       "publishedAt": "2026-12-03T14:00:00.000Z"
     }
   ]
