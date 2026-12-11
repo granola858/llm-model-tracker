@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-11T00:18:40.782Z",
+  "lastUpdated": "2026-12-11T03:09:19.607Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL252aWRpYXMtc3RvY2stZ2l2ZXMtYmFjay1pdHMtaHVhbmctYnVtcC1lbnRpcmVseS8=",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-11T00:55:42.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NDExMy9hcHBsZS1ob21ldmlldy1zb2Z0d2FyZS12ZXJzaW9uLTI3LTMtdXBkYXRlLWFpLWFzc2lzdGFudHM=",
       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -316,15 +325,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-09T22:26:39.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2FpLWRydWctZGlzY292ZXJ5LXN0YXJ0dXAtdmFsa2FpLWhpdHMtMS01Yi12YWx1YXRpb24tYWZ0ZXItY2hlY2tzLWZyb20tc2VxdW9pYS1pbmRleC1hMTZ6Lw==",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T22:19:32.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi91bnNlYWxlZC10ZXh0cy1zaG93LWFsaWNlLWh1YW5ncy1hbGxlZ2VkLXJvbGUtaW4tc211Z2dsaW5nLW52aWRpYS1jaGlwcy10by1jaGluYS8=",
