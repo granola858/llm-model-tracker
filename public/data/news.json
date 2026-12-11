@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-11T06:13:06.562Z",
+  "lastUpdated": "2026-12-11T09:08:32.784Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2FpLWFnZW50LWluc3RpbmN0LXJvbGxzLW91dC1pdHMtb3duLWFwcC1haGVhZC1vZi13aGF0c2FwcC1yZW1vdmFsLw==",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-11T07:41:20.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL252aWRpYXMtc3RvY2stZ2l2ZXMtYmFjay1pdHMtaHVhbmctYnVtcC1lbnRpcmVseS8=",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -316,15 +325,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-09T22:30:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L2Zvcm1lci1wcm9kdWN0LWNoaWVmLWF0LXgtbGF1bmNoZXMtdHJ1c3QtaW5mcmFzdHJ1Y3R1cmUtc3RhcnR1cC1jYWxsZWQtZm9pbC8=",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T22:26:39.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi91bnNlYWxlZC10ZXh0cy1zaG93LWFsaWNlLWh1YW5ncy1hbGxlZ2VkLXJvbGUtaW4tc211Z2dsaW5nLW52aWRpYS1jaGlwcy10by1jaGluYS8=",
