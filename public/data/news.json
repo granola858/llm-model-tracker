@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-11T09:08:32.784Z",
+  "lastUpdated": "2026-12-11T12:10:55.936Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTQzMTgvY2hhbWJlcmxhaW4tbXlxLXRvcy1qYW4tNi1kZWMtMTAtcmV2aXNpb25zLW9wdC1pbi1haS10cmFpbmluZy1pbnRlbGxlY3R1YWwtcHJvcGVydHk=",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6t...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-11T09:07:13.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2FpLWFnZW50LWluc3RpbmN0LXJvbGxzLW91dC1pdHMtb3duLWFwcC1haGVhZC1vZi13aGF0c2FwcC1yZW1vdmFsLw==",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -19,6 +28,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-11T00:55:42.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2hmLXMzcmVhbQ==",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NDExMy9hcHBsZS1ob21ldmlldy1zb2Z0d2FyZS12ZXJzaW9uLTI3LTMtdXBkYXRlLWFpLWFzc2lzdGFudHM=",
@@ -399,15 +417,6 @@
       "publishedAt": "2026-12-09T16:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MjUzMi9nb29nbGUtZ2VtaW5pLWFpLWFnZW50LXdvcmstbWluaXM=",
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will b...",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "source": "The Verge AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-09T14:30:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvdy1tdWNoLXdhdGVyLWFuZC1lbGVjdHJpY2l0eS1kb2VzLWFpLXVzZQ==",
       "title": "How much water and electricity does AI use?",
       "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
@@ -532,15 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL2lyYW4tY2xhaW1zLWl0LWNhcHR1cmVkLXVzLWRyb25lLWJvYXQtdGhhdC1yZXNjdWVkLWYtMTYtcGlsb3QtbmVhci1zdHJhaXQtb2YtaG9ybXV6Lw==",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-07T19:02:43.000Z"
     }
   ]
 }
