@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-11T18:09:01.404Z",
+  "lastUpdated": "2026-12-11T21:06:48.289Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzExL3NwYWNleC1pcy1idWlsZGluZy1hLTY0LWZvb3Qtd2FsbC1hcm91bmQtaXRzLWRhdGEtY2VudGVycy13aWxsLWl0LXN0b3AtY29tcGxhaW50cy8=",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "providerTag": "xAI",
+      "publishedAt": "2026-12-11T20:57:05.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTMtYXN0cmE=",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTQ5ODcvb3BlbmFpLWdwdC02LTMtYXN0cmE=",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzExL3NwYWNleC1pbnNwaXJlZC1oZWF0LXB1bXAtc3RhcnR1cC1yYWlzZXMtMzIwbS10by1jb29sLWRhdGEtY2VudGVycy8=",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -77,7 +104,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL252aWRpYXMtc3RvY2stZ2l2ZXMtYmFjay1pdHMtaHVhbmctYnVtcC1lbnRpcmVseS8=",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -291,30 +318,12 @@
       "publishedAt": "2026-12-10T15:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL25zY2FsZXMtYW50aHJvcGljLWRhdGEtY2VudGVyLW9uLWhvbGQtYXMtbnZpZGlhcy1hdXN0ZXJpdHktYml0ZXMv",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-10T14:58:02.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvbm9yaW5nLWh1bWFuLXJpZ2h0cy1kZWZlbmRlcnM=",
       "title": "Honoring human rights defenders",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
-      "publishedAt": "2026-12-10T14:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MzU1My93YXJieS1wYXJrZXItZ2VudGxlLW1vbnN0ZXItZ29vZ2xlLWFuZHJvaWQteHItc21hcnQtZ2xhc3Nlcy1oYW5kcy1vbg==",
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few ne...",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "source": "The Verge AI",
-      "providerTag": "Google",
       "publishedAt": "2026-12-10T14:00:00.000Z"
     },
     {
@@ -532,15 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T14:30:39.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGVycGxleGl0eS1idWlsZHMtYW5kLXNlY3VyZXMtY29kZXg=",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-08T08:00:00.000Z"
     }
   ]
 }
