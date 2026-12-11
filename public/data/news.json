@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-10T21:06:41.062Z",
+  "lastUpdated": "2026-12-11T00:18:40.782Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NDExMy9hcHBsZS1ob21ldmlldy1zb2Z0d2FyZS12ZXJzaW9uLTI3LTMtdXBkYXRlLWFpLWFzc2lzdGFudHM=",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released...",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-10T21:59:56.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NDAzMy9qZW5zZW4taHVhbmctbnZpZGlhLWhvdXNlLWludGVsbGlnZW5jZS1oZWFyaW5n",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang sa...",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-10T21:28:16.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2hlcmUtaXMtamVuc2VuLWh1YW5ncy1wbGFuLXRvLXN0b3AtbnZpZGlhLWNoaXAtZGl2ZXJzaW9uLw==",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-10T21:20:03.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2dvb2dsZS1lbmdpbmVlci1yZXNpZ25zLW92ZXItcmVja2xlc3MtcGFjZS1vZi1haS1kZXZlbG9wbWVudC8=",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-10T21:14:59.000Z"
+    },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL2FtYXpvbi13aWxsLXJlbGVhc2UtbW9iaWxlLWFpLWdhZGdldHMtaW4tMjAyNy1jdXN0b21lcnMtd2FudC1pdC1wYW5heS1zYXlzLw==",
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
@@ -10,6 +46,15 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-10T19:48:22.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL25ld3MvMTA1Mzk3Ny9nb29nbGUtZ2VtaW5pLXRyYW5zY3JpYmUtbGl2ZS0xLWFpLWF1ZGlvLW1vZGVs",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accura...",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-10T19:29:32.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9vcGVuLWRhdGEtYmVoaW5kLW5lbW90cm9uLW1vZGVscw==",
@@ -282,24 +327,6 @@
       "publishedAt": "2026-12-09T22:19:32.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L252aWRpYS1oYXMtcmVkdWNlZC1qZW5zZW4taHVhbmdzLXNhbGFyeS10by0xLw==",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T21:48:56.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzA5L3dvcmxkLW1lY2hhbmljcy1sYXVuY2hlcy13aXRoLTMwLW1pbGxpb24tdG8tcGVlci1pbnNpZGUtdGhlLWFpLXRoYXQtcG93ZXJzLXJvYm90cy8=",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T21:17:22.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi91bnNlYWxlZC10ZXh0cy1zaG93LWFsaWNlLWh1YW5ncy1hbGxlZ2VkLXJvbGUtaW4tc211Z2dsaW5nLW52aWRpYS1jaGlwcy10by1jaGluYS8=",
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
       "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
@@ -381,15 +408,6 @@
       "publishedAt": "2026-12-09T14:30:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTI3MDgvbmV3LXlvcmstZ292ZXJub3Ita2F0aHktaG9jaHVsLWFpLXJlZm9ybXM=",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more chan...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T12:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvdy1tdWNoLXdhdGVyLWFuZC1lbGVjdHJpY2l0eS1kb2VzLWFpLXVzZQ==",
       "title": "How much water and electricity does AI use?",
       "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
@@ -408,15 +426,6 @@
       "publishedAt": "2026-12-09T00:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTIzNjAvYW50aHJvcGljLWNsYXVkZS1jcnlwdG9ncmFwaHktZW5jcnlwdGlvbi1yZXNlYXJjaA==",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source": "The Verge AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-08T21:31:00.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tcm9sbHMtb3V0LWRlbGl2ZXJ5LXJvYm90cy1hZ2Fpbi1mb3ItZGVsaXZlcmllcy10by10ZXhhcy1jdXN0b21lcnMv",
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
@@ -433,15 +442,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T19:44:47.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MjIzNC9tZWdhc3BlZWQtY2hpcC1kaXZlcnNpb24taW5kaWN0bWVudC11cy1kb2o=",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated in...",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T19:40:46.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9ueXQtbGF3c3VpdC1zYXlzLW11c2stZGVzaWduZWQtZ3Jvay10by1zdGVhbC1icmVha2luZy1uZXdzLXJlY29uc3RydWN0LXN0b3JpZXMv",
