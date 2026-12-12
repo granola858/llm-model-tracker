@@ -3931,5 +3931,26 @@
     "isReasoning": true,
     "highlights": "Qwen4 世代的開放權重稀疏 MoE 模型，總參數 35B、每個 token 僅啟用 3B，採 Apache 2.0 授權，原生支援文字、圖像與影片輸入，具 1M token 上下文，在 Hugging Face 提供下載。",
     "officialUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+    "id": "openai-gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "releaseDate": "2026-12-11",
+    "parameters": "未公開",
+    "contextWindow": "1.05M",
+    "contextTokens": 1050000,
+    "modalities": [
+      "Text",
+      "Vision",
+      "Audio",
+      "Video"
+    ],
+    "license": "Proprietary",
+    "category": "Flagship",
+    "isFlagship": true,
+    "isReasoning": true,
+    "highlights": "GPT-6.3 世代的新旗艦 Astra，主打代理式程式、專業工作與視覺設計，新增原生音訊與影片理解及持續模式。上線 ChatGPT 與 Codex，Plus、Pro、Business 用量為 GPT-6.2 Astra 的三倍，API 定價不變。",
+    "officialUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
   }
 ]
