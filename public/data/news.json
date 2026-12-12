@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-12T12:09:34.641Z",
+  "lastUpdated": "2026-12-12T15:06:18.061Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTUyNjMvYWktZGVzaS1iYXRtYW4=",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-12T12:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzExL3pvb3gtY28tZm91bmRlcnMtbmV3ZXN0LXByb2plY3QtaXMtYS1zaGFwZS1zaGlmdGluZy1kZWxpdmVyeS1yb2JvdC8=",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -226,15 +235,6 @@
       "source": "TechCrunch AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-10T18:49:39.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MzU5NC9leHBsYWluZXItY3J5cHRvZ3JhcGh5LXRlcm1zLWVsbGlwdGljLWN1cnZlLXBvc3QtcXVhbnR1bS1haQ==",
-      "title": "Cryptography for normies",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcemen...",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-10T17:37:01.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nZW1pbmktbm90ZWJvb2stdXBncmFkZS1wcm9taXNlcy05My1mZXdlci1oYWxsdWNpbmF0aW9ucy8=",
