@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-12T18:08:32.830Z",
+  "lastUpdated": "2026-12-12T21:06:13.868Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL2dvb2dsZS1tYXktaGF2ZS1wYXVzZWQtaXRzLXdvcmstd2l0aC1kYXRhLWxhYmVsaW5nLXN0YXJ0dXAtbWVyY29yLw==",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-12T20:50:56.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTU0MjAvcmVzZWFyY2hlcnMtZGVyYWlsZWQtYWktY3liZXJhdHRhY2tzLXdpdGgtdmlkZW8tZ2FtZXM=",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-12T19:13:02.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL2V4LW9wZW5haS1hbmQtYW50aHJvcGljLXNhZmV0eS1pbnNpZGVycy10dXJuLXRvLWxhd21ha2Vycy10by1yZWluLWluLWZvcm1lci1lbXBsb3llcnMv",
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -201,15 +219,6 @@
       "publishedAt": "2026-12-10T21:59:56.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NDAzMy9qZW5zZW4taHVhbmctbnZpZGlhLWhvdXNlLWludGVsbGlnZW5jZS1oZWFyaW5n",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang sa...",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-10T21:28:16.000Z"
-    },
-    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2hlcmUtaXMtamVuc2VuLWh1YW5ncy1wbGFuLXRvLXN0b3AtbnZpZGlhLWNoaXAtZGl2ZXJzaW9uLw==",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
@@ -244,15 +253,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-10T19:15:09.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2dlbWluaS1pbi1jaHJvbWUtY2FuLW5vdy1hdXRvbWF0aWNhbGx5LWFwcGx5LXNhdmVkLWFpLXNraWxscy8=",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-10T18:49:39.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nZW1pbmktbm90ZWJvb2stdXBncmFkZS1wcm9taXNlcy05My1mZXdlci1oYWxsdWNpbmF0aW9ucy8=",
