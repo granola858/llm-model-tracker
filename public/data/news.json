@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-12T15:06:18.061Z",
+  "lastUpdated": "2026-12-12T18:08:32.830Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL2V4LW9wZW5haS1hbmQtYW50aHJvcGljLXNhZmV0eS1pbnNpZGVycy10dXJuLXRvLWxhd21ha2Vycy10by1yZWluLWluLWZvcm1lci1lbXBsb3llcnMv",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL29wZW5haS1yZXBvcnRlZGx5LXNlZXMtbWFqb3ItcmV2ZW51ZS1zbG93ZG93bi8=",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-12T17:27:55.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDU1MjI1L29wZW5haS1jaGF0Z3B0LXdhdGVyLWVsZWN0cmljaXR5LWRpc2Nsb3N1cmVz",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed...",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-12T17:24:57.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTUyNjMvYWktZGVzaS1iYXRtYW4=",
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
@@ -210,15 +237,6 @@
       "publishedAt": "2026-12-10T19:48:22.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL25ld3MvMTA1Mzk3Ny9nb29nbGUtZ2VtaW5pLXRyYW5zY3JpYmUtbGl2ZS0xLWFpLWF1ZGlvLW1vZGVs",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accura...",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-10T19:29:32.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9vcGVuLWRhdGEtYmVoaW5kLW5lbW90cm9uLW1vZGVscw==",
       "title": "The Open Data Behind Nemotron Models",
       "summary": "點擊閱讀完整原文報導。",
@@ -273,30 +291,12 @@
       "publishedAt": "2026-12-10T17:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL2luc3RpbmN0LWJyaW5ncy1pdHMtYWktYWdlbnQtdG8tZ29vZ2xlLW1lc3NhZ2VzLXdpdGgtcmNzLXN1cHBvcnQv",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-10T16:39:55.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9pbmZyYXN0cnVjdHVyZS1hbmQtY2xvdWQvZ2xvYmFsLW5ldHdvcmsvYW1lcmljYW4tZmFybS1idXJlYXUtZmVkZXJhdGlvbi1wYXJ0bmVyc2hpcC8=",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, a...",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "source": "Google AI Blog",
       "providerTag": "Google",
-      "publishedAt": "2026-12-10T16:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL211c2Utbm93LWludGVncmF0ZXMtd2l0aC1hZG9iZS1odWJzcG90LWFuZC1tb3JlLWJ1c2luZXNzLXBsYXRmb3Jtcy8=",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
       "publishedAt": "2026-12-10T16:00:00.000Z"
     },
     {
