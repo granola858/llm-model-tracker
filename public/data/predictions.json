@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-13T03:09:10.598Z",
+  "lastUpdated": "2026-12-13T06:11:39.996Z",
   "items": [
     {
       "provider": "Anthropic",
       "name": "Claude Fable 5.3+",
       "date": "2027-01-31",
       "precision": "by",
-      "probability": 0.575,
+      "probability": 0.625,
       "url": "https://polymarket.com/event/next-fable-model-5pt3-released-byptptpt"
     },
     {
@@ -14,7 +14,7 @@
       "name": "Gemini Argon",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.325,
+      "probability": 0.375,
       "url": "https://polymarket.com/event/next-gemini-argon-released-byptptpt-20261014"
     },
     {
@@ -22,7 +22,7 @@
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.36,
+      "probability": 0.385,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
