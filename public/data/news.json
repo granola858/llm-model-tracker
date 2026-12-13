@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-13T18:08:52.798Z",
+  "lastUpdated": "2026-12-13T21:06:32.027Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL2NsYXVkZS11c2Vycy1iaWdnZXN0LXJlcXVlc3QtaXMtYWktc2FmZXR5Lw==",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-13T19:33:17.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL3RoZXJlcy1tb3JlLXRvLXRoZS1haS12aWtpbmctc2xvcC10aGF0cy1jaXJjdWxhdGluZy10aGUtaW50ZXJuZXQv",
       "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -190,15 +199,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-11T07:41:20.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEwL252aWRpYXMtc3RvY2stZ2l2ZXMtYmFjay1pdHMtaHVhbmctYnVtcC1lbnRpcmVseS8=",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-11T00:55:42.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW96aWxsYS1maXJlZm94LXNlY3VyaXR5",
