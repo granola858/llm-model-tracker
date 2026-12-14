@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-14T12:11:24.833Z",
+  "lastUpdated": "2026-12-14T15:08:19.008Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA0OTQ0Ny9zdGFjay1vdmVyZmxvdy1jZW8tcHJhc2hhbnRoLWNoYW5kcmFzZWthci1haS1jb2RpbmctYWdlbnRzLWNsYXVkZS1jb2RlLWNvZGV4",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically differen...",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge AI",
+      "providerTag": "Meta",
+      "publishedAt": "2026-12-14T15:00:00.000Z"
+    },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9haS12dWx0dXJlcy1kZXZvdXItcmVtYWlucy1vZi1iYW5rcnVwdC1jb21wYW5pZXMtYW5kLWZlYXN0LW9uLWVtcGxveWVlLWRhdGEv",
       "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
@@ -235,15 +244,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NDExMy9hcHBsZS1ob21ldmlldy1zb2Z0d2FyZS12ZXJzaW9uLTI3LTMtdXBkYXRlLWFpLWFzc2lzdGFudHM=",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released...",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-10T21:59:56.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL2FtYXpvbi13aWxsLXJlbGVhc2UtbW9iaWxlLWFpLWdhZGdldHMtaW4tMjAyNy1jdXN0b21lcnMtd2FudC1pdC1wYW5heS1zYXlzLw==",
