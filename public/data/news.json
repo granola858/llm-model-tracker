@@ -1,24 +1,15 @@
 {
-  "lastUpdated": "2026-12-14T18:09:00.197Z",
+  "lastUpdated": "2026-12-14T18:24:25.604Z",
   "totalSources": 7,
   "items": [
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L25vcmFkLXRyYWNrcy1zYW50YS0yMDI2",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-14T20:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NTgwMC9qb2huLXRlcm51cy1vbXItcG9kY2FzdC1hcHBsZS1haS1pbnRlcnZpZXc=",
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO w...",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-14T17:37:01.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi90aGUtZnJlZS1nZW1pbmktYWdlbnQtYmVnaW5zLXJvbGxpbmctb3V0LWluLWdlbWluaS1hcHAtdG9kYXkv",
@@ -73,6 +64,15 @@
       "source": "Ars Technica AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-14T12:00:59.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvY29kZXJhYmJpdC1kZXNpZ24tcHJvZHVjdGlvbi1jb2RleA==",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL25leHQteWVhci1hcHBsZS1jb3VsZC1sYXVuY2gtc21hcnQtZ2xhc3Nlcy1hbmQtc28tbWFueS1pcGhvbmVzLw==",
@@ -235,6 +235,15 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-11T15:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MzgwMy9tZXRhLW11c2UtY2hhcm0tYWktcmV2aWV3",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of ...",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge AI",
+      "providerTag": "Meta",
+      "publishedAt": "2026-12-11T13:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW96aWxsYS1maXJlZm94LXNlY3VyaXR5",
@@ -532,15 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T17:53:05.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nb29nbGUtdW52ZWlscy1uYW5vLWJhbmFuYS0zLWltYWdlLW1vZGVsLXN1cHBvcnRpbmctdHJhbnNwYXJlbmN5LWFuZC1sYXllcnMv",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-08T17:14:00.000Z"
     }
   ]
 }
