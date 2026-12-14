@@ -3952,5 +3952,24 @@
     "isReasoning": true,
     "highlights": "GPT-6.3 世代的新旗艦 Astra，主打代理式程式、專業工作與視覺設計，新增原生音訊與影片理解及持續模式。上線 ChatGPT 與 Codex，Plus、Pro、Business 用量為 GPT-6.2 Astra 的三倍，API 定價不變。",
     "officialUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "provider": "DeepSeek",
+    "releaseDate": "2026-12-14",
+    "parameters": "552B (16B Active MoE)",
+    "contextWindow": "1M",
+    "contextTokens": 1048576,
+    "modalities": [
+      "Text",
+      "Vision"
+    ],
+    "license": "Open-Weights",
+    "category": "Lightweight",
+    "isFlagship": false,
+    "isReasoning": true,
+    "highlights": "V4.1-Flash 的 12 月更新版，強化程式代理與電腦操作，支援平行工具呼叫以減少等待步驟。在 DeepSWE 與 Terminal-Bench 上優於 V4.1-Flash-1017，以 MIT 授權釋出權重，並同步更新 DeepSeek 網頁、App 與 API。",
+    "officialUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
   }
 ]
