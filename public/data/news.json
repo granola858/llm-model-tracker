@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-14T15:08:19.008Z",
+  "lastUpdated": "2026-12-14T18:09:00.197Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L25vcmFkLXRyYWNrcy1zYW50YS0yMDI2",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-14T20:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NTgwMC9qb2huLXRlcm51cy1vbXItcG9kY2FzdC1hcHBsZS1haS1pbnRlcnZpZXc=",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO w...",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-14T17:37:01.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi90aGUtZnJlZS1nZW1pbmktYWdlbnQtYmVnaW5zLXJvbGxpbmctb3V0LWluLWdlbWluaS1hcHAtdG9kYXkv",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-14T17:00:04.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L2dvb2dsZXMtbmV3LWdlbWluaS1hZ2VudC10YWtlcy1vbi1tdXNlLWFuZC1pbnN0aW5jdC8=",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NTczMy9nb29nbGUtZ2VtaW5pLWFpLWFnZW50",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impress...",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NTY3Ny9tZXRhLXByb2plY3QtdmVsbHVtLWJvb2stc2Nhbm5pbmc=",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a rep...",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI",
+      "providerTag": "Meta",
+      "publishedAt": "2026-12-14T15:27:04.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA0OTQ0Ny9zdGFjay1vdmVyZmxvdy1jZW8tcHJhc2hhbnRoLWNoYW5kcmFzZWthci1haS1jb2RpbmctYWdlbnRzLWNsYXVkZS1jb2RlLWNvZGV4",
       "title": "Stack Overflow’s boss insists it isn’t dying",
@@ -174,15 +228,6 @@
       "publishedAt": "2026-12-11T16:05:06.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzExL2plbnNlbi1odWFuZy1oYWQtYW5vdGhlci1iYWQtZGF5LWluLWNvbmdyZXNzLw==",
-      "title": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-11T15:59:27.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2dhZGdldHMvMTA1NDM0Mi9taW5pbWFsaXN0LXBob25lcy1iZXN0LWFwcHMtbGlnaHQtY29tbW9kb3Jl",
       "title": "The minimalist phones are starting to figure it out",
       "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light ...",
@@ -190,33 +235,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-11T15:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1MzgwMy9tZXRhLW11c2UtY2hhcm0tYWktcmV2aWV3",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of ...",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge AI",
-      "providerTag": "Meta",
-      "publishedAt": "2026-12-11T13:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDU0MTk0L2VsaXphYmV0aC13YXJyZW4tYWktamVuc2VuLWh1YW5n",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to...",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-11T13:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTQzMTgvY2hhbWJlcmxhaW4tbXlxLXRvcy1qYW4tNi1kZWMtMTAtcmV2aXNpb25zLW9wdC1pbi1haS10cmFpbmluZy1pbnRlbGxlY3R1YWwtcHJvcGVydHk=",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6t...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-11T09:07:13.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW96aWxsYS1maXJlZm94LXNlY3VyaXR5",
@@ -523,24 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-08T17:14:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9uYW5vLWJhbmFuYS0zLXNlYXJjaC8=",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\">Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step ed...",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy9tYXJrZXRpbmdwbGF0Zm9ybS9hbmFseXRpY3MvZW5kLW9mLXllYXItYW5hbHl0aWNzLw==",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Ge...",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
     }
   ]
 }
