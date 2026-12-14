@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T18:24:27.644Z",
+  "lastUpdated": "2026-12-14T21:07:18.449Z",
   "items": [
     {
       "provider": "Anthropic",
@@ -14,15 +14,15 @@
       "name": "Gemini Argon",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.305,
+      "probability": 0.28,
       "url": "https://polymarket.com/event/next-gemini-argon-released-byptptpt-20261014"
     },
     {
       "provider": "Meta",
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
-      "precision": "after",
-      "probability": 0.44,
+      "precision": "by",
+      "probability": 0.52,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
