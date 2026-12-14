@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-14T09:10:52.816Z",
+  "lastUpdated": "2026-12-14T12:11:24.833Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9haS12dWx0dXJlcy1kZXZvdXItcmVtYWlucy1vZi1iYW5rcnVwdC1jb21wYW5pZXMtYW5kLWZlYXN0LW9uLWVtcGxveWVlLWRhdGEv",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-14T12:00:59.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL25leHQteWVhci1hcHBsZS1jb3VsZC1sYXVuY2gtc21hcnQtZ2xhc3Nlcy1hbmQtc28tbWFueS1pcGhvbmVzLw==",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -532,15 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc3RhZmYvMjAyNi8xMi9hcnMtbGl2ZS1ob3ctdG8tbWFrZS1zdXJlLWFpLWJlbmVmaXRzLXNvY2lldHkv",
-      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T14:30:39.000Z"
     }
   ]
 }
