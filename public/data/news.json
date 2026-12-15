@@ -1,7 +1,88 @@
 {
-  "lastUpdated": "2026-12-15T15:08:04.947Z",
+  "lastUpdated": "2026-12-15T18:09:06.497Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9udmlkaWEta3Vtby1sYWJzLXRhYnVsYXItbGFuZ3VhZ2UtcHJlZGljdGlvbi1tb2RlbA==",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T18:00:53.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ29vZ2xlLzIwMjYvMTIvZ29vZ2xlLWFubm91bmNlcy1seXJpYS00LW11c2ljLWFpLXdpdGgtbW9yZS1jcmVhdGl2ZS1jb250cm9sLw==",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "source": "Ars Technica AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-15T18:00:31.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dvb2dsZS1kZWVwbWluZC9nZW1pbmktNC1hY2NlbGVyYXRpbmctc2NpZW5jZS8=",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp\">See how Gemini 4 and Google Antigravity are accelerating discovery across quantum ph...",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-15T17:30:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY1MTYvd2lraW1lZGlhLXdpa2lwZWRpYS1oYXJkd2FyZS1jb3N0cy1haS1ib3Rz",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware pu...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T16:46:04.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTYwMDEvam9lLWJlbGZpb3JlLWdhbGlsZW8tYWktY2hhdC1sYXVuY2g=",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Al...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-15T16:30:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY0MDYvcHVibGljLXByby1haS1uYXRpdmUtdHJhZGluZy1wbGF0Zm9ybQ==",
+      "title": "Public’s new trading platform is built around AI",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface t...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T16:03:16.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL011bHRpdmVyc2VDb21wdXRpbmdDQUkvYXNoLW9uLWEtcmVhbC1yb2JvdC1hcm0=",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T15:47:52.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9yYWQtdGZt",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T15:13:08.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L252aWRpYS1yZXBvcnRlZGx5LXBhdXNlcy1haS1jaGlwLXNoaXBtZW50cy10by1jaGluYS8=",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T15:11:14.000Z"
+    },
     {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2FpLXNjaWVuY2UtcmVzZWFyY2gtZGVjZW1iZXItMjAyNi8=",
       "title": "How scientists really use AI, according to new data",
@@ -75,6 +156,15 @@
       "publishedAt": "2026-12-15T11:30:59.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbWVlc2hvLWNvZGUtcmV2aWV3LWNvZGV4",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2VudGVycHJpc2UtYWktaW4tMjAyNw==",
       "title": "AI use is accelerating. So is the gap between companies.",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
@@ -93,13 +183,22 @@
       "publishedAt": "2026-12-15T00:46:47.000Z"
     },
     {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9wcm9ncmFtbWF0aWMtaW5mZXJlbmNl",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2RpZmZ1c2Vyc2pz",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "url": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog",
       "providerTag": "General",
-      "publishedAt": "2026-12-14T21:49:44.000Z"
+      "publishedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3Bob25vbi1zbWFsbA==",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L3BlcnBsZXhpdHktcmFpc2VzLWF0LTM1LWJpbGxpb24tdmFsdWF0aW9uLXdpdGgtcGFydGljaXBhdGlvbi1mcm9tLW52aWRpYS8=",
@@ -228,24 +327,6 @@
       "publishedAt": "2026-12-14T17:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NTY3Ny9tZXRhLXByb2plY3QtdmVsbHVtLWJvb2stc2Nhbm5pbmc=",
-      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a rep...",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "source": "The Verge AI",
-      "providerTag": "Meta",
-      "publishedAt": "2026-12-14T15:27:04.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA0OTQ0Ny9zdGFjay1vdmVyZmxvdy1jZW8tcHJhc2hhbnRoLWNoYW5kcmFzZWthci1haS1jb2RpbmctYWdlbnRzLWNsYXVkZS1jb2RlLWNvZGV4",
-      "title": "Stack Overflow’s boss insists it isn’t dying",
-      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically differen...",
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "source": "The Verge AI",
-      "providerTag": "Meta",
-      "publishedAt": "2026-12-14T15:00:00.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9haS12dWx0dXJlcy1kZXZvdXItcmVtYWlucy1vZi1iYW5rcnVwdC1jb21wYW5pZXMtYW5kLWZlYXN0LW9uLWVtcGxveWVlLWRhdGEv",
       "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
       "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
@@ -262,6 +343,15 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvb2xsaXZlLWFpLWRlY2lzaW9ucy1hcGk=",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbWl4aS1jb2RleA==",
@@ -282,15 +372,6 @@
       "publishedAt": "2026-12-14T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvb2xsaXZlLWFpLWRlY2lzaW9ucy1hcGk=",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-14T00:00:00.000Z"
-    },
-    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL25leHQteWVhci1hcHBsZS1jb3VsZC1sYXVuY2gtc21hcnQtZ2xhc3Nlcy1hbmQtc28tbWFueS1pcGhvbmVzLw==",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
@@ -298,24 +379,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-13T21:51:05.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL2NsYXVkZS11c2Vycy1iaWdnZXN0LXJlcXVlc3QtaXMtYWktc2FmZXR5Lw==",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-13T19:33:17.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTU0MjAvcmVzZWFyY2hlcnMtZGVyYWlsZWQtYWktY3liZXJhdHRhY2tzLXdpdGgtdmlkZW8tZ2FtZXM=",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-12T19:13:02.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTMtYXN0cmE=",
@@ -361,15 +424,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-10T19:48:22.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9vcGVuLWRhdGEtYmVoaW5kLW5lbW90cm9uLW1vZGVscw==",
-      "title": "The Open Data Behind Nemotron Models",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-10T19:15:09.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nZW1pbmktbm90ZWJvb2stdXBncmFkZS1wcm9taXNlcy05My1mZXdlci1oYWxsdWNpbmF0aW9ucy8=",
@@ -435,15 +489,6 @@
       "publishedAt": "2026-12-10T15:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvbm9yaW5nLWh1bWFuLXJpZ2h0cy1kZWZlbmRlcnM=",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-10T14:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdHJhbnNjcmliZXBzeTI=",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "點擊閱讀完整原文報導。",
@@ -496,51 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-09T21:15:28.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL0RoYXJtYS1BSS9sZW5vdm8tbnZpZGlhLWhhY2thdGhvbi10aGlua3N0YXRpb24tcGd4",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T19:14:53.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dvb2dsZS1yZXNlYXJjaC9wb2xpY3ktY29tcGFzcy1zb3V0aC1hZnJpY2EtYWktcmVzZWFyY2gv",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test dra...",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-09T17:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3JlY2FsbC1ldmFs",
-      "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hbWF6b24tcm9sbHMtb3V0LWRlbGl2ZXJ5LXJvYm90cy1hZ2Fpbi1mb3ItZGVsaXZlcmllcy10by10ZXhhcy1jdXN0b21lcnMv",
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T19:53:50.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMi9tc2Z0LXByZXNpZGVudC1zYXlzLWFpLW1vZGVscy1jb252ZXJzZS11c2luZy1sYW5ndWFnZS1odW1hbnMtZG9udC11bmRlcnN0YW5kLw==",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T19:44:47.000Z"
     }
   ]
 }
