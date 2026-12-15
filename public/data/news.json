@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-14T21:07:16.708Z",
+  "lastUpdated": "2026-12-15T00:18:51.454Z",
   "totalSources": 7,
   "items": [
     {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9wcm9ncmFtbWF0aWMtaW5mZXJlbmNl",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-14T21:49:44.000Z"
+    },
+    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L3BlcnBsZXhpdHktcmFpc2VzLWF0LTM1LWJpbGxpb24tdmFsdWF0aW9uLXdpdGgtcGFydGljaXBhdGlvbi1mcm9tLW52aWRpYS8=",
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "summary": "Perplexity's pivot to enterprise AI is working.",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "source": "TechCrunch AI",
@@ -75,6 +84,15 @@
       "publishedAt": "2026-12-14T18:00:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2lzLWluc3VyYW5jZS10aGUtYW5zd2Vy",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-14T18:00:00.000Z"
+    },
+    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NTgwMC9qb2huLXRlcm51cy1vbXItcG9kY2FzdC1hcHBsZS1haS1pbnRlcnZpZXc=",
       "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
       "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO w...",
@@ -91,6 +109,15 @@
       "source": "Ars Technica AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-14T17:00:04.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L2thcmEtcmFpc2VzLTgtMm0tdG8tY29vbC1haS1jaGlwcy13aXRoLWxhYi1ncm93bi1kaWFtb25kcy8=",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L2dvb2dsZXMtbmV3LWdlbWluaS1hZ2VudC10YWtlcy1vbi1tdXNlLWFuZC1pbnN0aW5jdC8=",
@@ -138,6 +165,24 @@
       "publishedAt": "2026-12-14T12:00:59.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3ByZXNlcnZpbmctaHVtYW4tdW5kZXJzdGFuZGluZw==",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbWl4aS1jb2RleA==",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvY29kZXJhYmJpdC1kZXNpZ24tcHJvZHVjdGlvbi1jb2RleA==",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
@@ -166,7 +211,7 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL3RoZXJlcy1tb3JlLXRvLXRoZS1haS12aWtpbmctc2xvcC10aGF0cy1jaXJjdWxhdGluZy1vbi10aGUtaW50ZXJuZXQv",
-      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "source": "TechCrunch AI",
@@ -235,15 +280,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-12T12:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzExL3pvb3gtY28tZm91bmRlcnMtbmV3ZXN0LXByb2plY3QtaXMtYS1zaGFwZS1zaGlmdGluZy1kZWxpdmVyeS1yb2JvdC8=",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-12T00:11:21.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTMtYXN0cmE=",
@@ -453,24 +489,6 @@
       "publishedAt": "2026-12-09T19:14:53.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3Zpb2xlbmNlLWludGVydmVudGlvbnMtaW4tY2hhdGdwdA==",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-09T18:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9jdWdhLWFnZW50cy10aGF0LXdha2UtdXA=",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-09T17:04:49.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dvb2dsZS1yZXNlYXJjaC9wb2xpY3ktY29tcGFzcy1zb3V0aC1hZnJpY2EtYWktcmVzZWFyY2gv",
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test dra...",
@@ -478,24 +496,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-09T17:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21hemRhLW9wZW5haS1hdXRvbW90aXZlLWRlc2lnbi1hc3RyYQ==",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-09T16:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2hvdy1tdWNoLXdhdGVyLWFuZC1lbGVjdHJpY2l0eS1kb2VzLWFpLXVzZQ==",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-09T09:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3JlY2FsbC1ldmFs",
