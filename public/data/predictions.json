@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T03:09:38.625Z",
+  "lastUpdated": "2026-12-15T06:13:14.631Z",
   "items": [
     {
       "provider": "Anthropic",
@@ -22,7 +22,7 @@
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.495,
+      "probability": 0.435,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
