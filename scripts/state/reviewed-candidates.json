@@ -46,5 +46,6 @@
   "openrouter:openai/gpt-6.3-astra": "2026-12-12",
   "news:https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-12",
   "openrouter:deepseek/deepseek-v4.1-flash-1214": "2026-12-14",
-  "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-14"
+  "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-14",
+  "news:https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": "2026-12-15"
 }
