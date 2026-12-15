@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-15T09:08:55.782Z",
+  "lastUpdated": "2026-12-15T12:10:49.447Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk0NTUvMjAyNi1haS1maWxtcy1tb3ZpZXMtZGF2aWQtZmluY2hlci1pbnRlcnBvc2l0aXZlLWFzaC1rb29zaGEtZGFycmVuLWFyb25vZnNreQ==",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T12:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2dhZGdldHMvMTA1NjIxNC9mdWppZmlsbS13YXJuaW5nLXZpYmUtY29kZS1jYW1lcmEtc29mdHdhcmU=",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that ...",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T11:30:59.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L29yYWNsZS10aHVtYnMtaXRzLW5vc2UtYXQtYWktYmVhcnMtc2F5cy1pdHMtZnVsbHktZnVuZGVkLXRocm91Z2gtMjAzMC1mb3ItaXRzLWFpLWJ1aWxkLW91dC8=",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
@@ -271,24 +289,6 @@
       "source": "TechCrunch AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDU1MjI1L29wZW5haS1jaGF0Z3B0LXdhdGVyLWVsZWN0cmljaXR5LWRpc2Nsb3N1cmVz",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed...",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-12T17:24:57.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTUyNjMvYWktZGVzaS1iYXRtYW4=",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-12T12:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTMtYXN0cmE=",
