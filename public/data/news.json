@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-15T00:18:51.454Z",
+  "lastUpdated": "2026-12-15T03:09:36.721Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L29yYWNsZS10aHVtYnMtaXRzLW5vc2UtYXQtYWktYmVhcnMtc2F5cy1pdHMtZnVsbHktZnVuZGVkLXRocm91Z2gtMjAzMC1mb3ItaXRzLWFpLWJ1aWxkLW91dC8=",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T00:46:47.000Z"
+    },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9wcm9ncmFtbWF0aWMtaW5mZXJlbmNl",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -192,6 +201,15 @@
       "publishedAt": "2026-12-14T00:00:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvb2xsaXZlLWFpLWRlY2lzaW9ucy1hcGk=",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL25leHQteWVhci1hcHBsZS1jb3VsZC1sYXVuY2gtc21hcnQtZ2xhc3Nlcy1hbmQtc28tbWFueS1pcGhvbmVzLw==",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
@@ -253,15 +271,6 @@
       "source": "TechCrunch AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL29wZW5haS1yZXBvcnRlZGx5LXNlZXMtbWFqb3ItcmV2ZW51ZS1zbG93ZG93bi8=",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-12T17:27:55.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDU1MjI1L29wZW5haS1jaGF0Z3B0LXdhdGVyLWVsZWN0cmljaXR5LWRpc2Nsb3N1cmVz",
@@ -424,15 +433,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-10T09:18:08.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3JlY29uc3RydWN0aW5nLW1vbGVjdWxhci1zdHJ1Y3R1cmVzLXdpdGgtYWk=",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3Bob25vbi0xNS1sYW5ndWFnZXM=",
