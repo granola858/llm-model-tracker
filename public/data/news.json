@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-15T12:10:49.447Z",
+  "lastUpdated": "2026-12-15T15:08:04.947Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2FpLXNjaWVuY2UtcmVzZWFyY2gtZGVjZW1iZXItMjAyNi8=",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\">New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time...",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-15T15:00:00.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2FpLWVjb25vbXktYXRsYXMtZGVjZW1iZXItMjAyNi8=",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work....",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L2ZyZWVidWZmLXJhaXNlcy0xNW0tYXMtaXQtYmV0cy1hZHMtY2FuLXBheS1mb3ItZnJlZS1haS10b29scy8=",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L3Vrcy1jbWEtb3JkZXJzLXdoYXRzYXBwLXRvLWFsbG93LW90aGVyLWFpLWFnZW50cy1hZnRlci1pdC1ibG9ja2VkLWluc3RpbmN0Lw==",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T12:41:58.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L2NsYXVkZS1ub3ctbGV0cy15b3UtY3JlYXRlLXdpZGdldHMtb24taW9zLWFuZC1hbmRyb2lkLw==",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-15T12:24:20.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L25ldXJhbHdhdHQtc2F5cy1pdC1jYW4tZG91YmxlLWluZmVyZW5jZS1jYXBhY2l0eS13aXRob3V0LW5ldy1wb3dlci1wbGFudHMtaGVyZXMtaG93Lw==",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T12:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk0NTUvMjAyNi1haS1maWxtcy1tb3ZpZXMtZGF2aWQtZmluY2hlci1pbnRlcnBvc2l0aXZlLWFzaC1rb29zaGEtZGFycmVuLWFyb25vZnNreQ==",
       "title": "In 2026, AI entertainment was still too sloppy for its own good",
@@ -19,6 +73,15 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-15T11:30:59.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2VudGVycHJpc2UtYWktaW4tMjAyNw==",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-15T06:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L29yYWNsZS10aHVtYnMtaXRzLW5vc2UtYXQtYWktYmVhcnMtc2F5cy1pdHMtZnVsbHktZnVuZGVkLXRocm91Z2gtMjAzMC1mb3ItaXRzLWFpLWJ1aWxkLW91dC8=",
@@ -246,33 +309,6 @@
       "publishedAt": "2026-12-13T19:33:17.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL3RoZXJlcy1tb3JlLXRvLXRoZS1haS12aWtpbmctc2xvcC10aGF0cy1jaXJjdWxhdGluZy1vbi10aGUtaW50ZXJuZXQv",
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-13T16:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEzL3Jlc2VhcmNoZXJzLWZvdW5kLXRoYXQtdmlkZW8tZ2FtZXMtbGlrZS10ZXRyaXMtY2FuLWhpbmRlci1haS1jeWJlcmF0dGFja3Mv",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-13T15:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL2dvb2dsZS1tYXktaGF2ZS1wYXVzZWQtaXRzLXdvcmstd2l0aC1kYXRhLWxhYmVsaW5nLXN0YXJ0dXAtbWVyY29yLw==",
-      "title": "Google may have paused its work with data-labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-12T20:50:56.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTU0MjAvcmVzZWFyY2hlcnMtZGVyYWlsZWQtYWktY3liZXJhdHRhY2tzLXdpdGgtdmlkZW8tZ2FtZXM=",
       "title": "Researchers derailed AI cyberattacks with video games",
       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm...",
@@ -280,15 +316,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-12T19:13:02.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL2V4LW9wZW5haS1hbmQtYW50aHJvcGljLXNhZmV0eS1pbnNpZGVycy10dXJuLXRvLWxhd21ha2Vycy10by1yZWluLWluLWZvcm1lci1lbXBsb3llcnMv",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-12T18:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTMtYXN0cmE=",
@@ -417,15 +444,6 @@
       "publishedAt": "2026-12-10T14:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL3BvbGljaWVzL2F1LXByaXZhY3ktaW5mb3JtYXRpb24=",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-10T12:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F2YWMvdHJhbnNjcmliZXBzeTI=",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "點擊閱讀完整原文報導。",
@@ -523,24 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-08T19:44:47.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9ueXQtbGF3c3VpdC1zYXlzLW11c2stZGVzaWduZWQtZ3Jvay10by1zdGVhbC1icmVha2luZy1uZXdzLXJlY29uc3RydWN0LXN0b3JpZXMv",
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "summary": "NYT wants all Grok models trained on its articles destroyed.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "source": "Ars Technica AI",
-      "providerTag": "xAI",
-      "publishedAt": "2026-12-08T19:22:29.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vY2Fycy8yMDI2LzEyL2FpLWZ1ZWxlZC1jaGlwLXNob3J0YWdlLXdpbGwtYWRkLTMwMC10by1uZXctY2FyLXByaWNlcy1ieS0yMDI3LXJlcG9ydC1zYXlzLw==",
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-08T17:53:05.000Z"
     }
   ]
 }
