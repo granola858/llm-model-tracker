@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-16T12:08:07.375Z",
+  "lastUpdated": "2026-12-16T15:05:39.273Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2Fkb2JlLXdpbGwtbGV0LXBob3Rvc2hvcC1hbmQtbGlnaHRyb29tLXVzZXJzLXR1cm4tb2ZmLWdlbmVyYXRpdmUtYWkv",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTczNjQvc3RhdGVzLXN1ZS1haS1jb21wYW5pZXMtb3Zlci1haS11bHRyYWhhemFyZG91cy1hY3Rpdml0eQ==",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-16T13:13:06.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24=",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how goo...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-16T13:00:00.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9oaXMtbGF3eWVyLWlzLWNoYXRncHQtd2hlbi1jYW4taGUtc2hvdy1pdC1jb25maWRlbnRpYWwtZXZpZGVuY2Uv",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source": "Ars Technica AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-16T12:15:53.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDU0ODQ0L2FnZW50aWMtc2hvcHBpbmctYm90cy1ibG9ja2Vycy1jYXBpdGFsaXNt",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisle...",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-16T12:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L21ldGEtYnJpbmdzLW11c2UtdG8taW5kaWEtYWZ0ZXItZm9yY2luZy1pbnN0aW5jdC1vZmYtd2hhdHNhcHAv",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -201,15 +246,6 @@
       "publishedAt": "2026-12-15T16:30:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY0MDYvcHVibGljLXByby1haS1uYXRpdmUtdHJhZGluZy1wbGF0Zm9ybQ==",
-      "title": "Public’s new trading platform is built around AI",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface t...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-15T16:03:16.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL011bHRpdmVyc2VDb21wdXRpbmdDQUkvYXNoLW9uLWEtcmVhbC1yb2JvdC1hcm0=",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "summary": "點擊閱讀完整原文報導。",
@@ -280,33 +316,6 @@
       "source": "TechCrunch AI",
       "providerTag": "Anthropic",
       "publishedAt": "2026-12-15T12:24:20.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L25ldXJhbHdhdHQtc2F5cy1pdC1jYW4tZG91YmxlLWluZmVyZW5jZS1jYXBhY2l0eS13aXRob3V0LW5ldy1wb3dlci1wbGFudHMtaGVyZXMtaG93Lw==",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNDk0NTUvMjAyNi1haS1maWxtcy1tb3ZpZXMtZGF2aWQtZmluY2hlci1pbnRlcnBvc2l0aXZlLWFzaC1rb29zaGEtZGFycmVuLWFyb25vZnNreQ==",
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2dhZGdldHMvMTA1NjIxNC9mdWppZmlsbS13YXJuaW5nLXZpYmUtY29kZS1jYW1lcmEtc29mdHdhcmU=",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that ...",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-15T11:30:59.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbWVlc2hvLWNvZGUtcmV2aWV3LWNvZGV4",
@@ -529,15 +538,6 @@
       "title": "Accelerating Color’s beta development with open models",
       "summary": "點擊閱讀完整原文報導。",
       "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2V2YWxldmFsLWV1LWFpLW9mZmljZQ==",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-10T00:00:00.000Z"
