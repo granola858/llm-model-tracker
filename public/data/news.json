@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-15T21:06:54.612Z",
+  "lastUpdated": "2026-12-16T00:17:11.158Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L2FsbHN0YXRlLWZpbmFsbHktYWRtaXRzLW1hc3NpdmUtdGVjaC1vdXRhZ2Utd2FzLWNhdXNlZC1ieS1haS1kcml2ZW4tY3liZXJhdHRhY2tzLw==",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T23:48:41.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L2dvb2RmaXJlLW9uZS1vZi1vcGVuYWlzLXNhZmV0eS1hdWRpdG9ycy1yYWlzZXMtMjAwbS1hdC0yLTFiLXZhbHVhdGlvbi8=",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-15T23:35:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTcwNjAvZ29vZ2xlLWdlbWluaS1tYWMtY29tcHV0ZXItdXNlLWZyZWU=",
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-15T21:45:14.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L252aWRpYS1pcy1sYXRlc3QtdG8tY2hhbGxlbmdlLWpldi13aXRoLWl0cy1maXJzdC1vcGVuLXdlaWdodC1kZWNpc2lvbi1tb2RlbC8=",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T21:34:10.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1Njk1MC9ueXQtZ29vZ2xlLWFpLWxpY2Vuc2luZy1kZWFs",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie...",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-15T21:09:49.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L2EtbmV3LWtpbmQtb2YtY3liZXJhdHRhY2staXMtdGFyZ2V0aW5nLWNvZGluZy1hZ2VudHMv",
       "title": "A new kind of cyberattack is targeting coding agents",
@@ -291,15 +336,6 @@
       "publishedAt": "2026-12-15T00:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L3BlcnBsZXhpdHktcmFpc2VzLWF0LTM1LWJpbGxpb24tdmFsdWF0aW9uLXdpdGgtcGFydGljaXBhdGlvbi1mcm9tLW52aWRpYS8=",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-14T20:41:52.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L25vcmFkLXRyYWNrcy1zYW50YS0yMDI2",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
@@ -307,42 +343,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-14T20:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L29wZW5haXMtc2t5ZGl2ZS1vZmZlcnMtaGlnaC1zcGVlZC12b2ljZS1jb250cm9sbGVkLWNvbXB1dGVyLXVzZS8=",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-14T19:38:11.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L2FwcGxlLXNheXMtc2lyaS1yZWNhcC1hbmQtbGl2ZS1yZXdpbmQtd29udC1zaGlwLXdpdGgtaXRzLWxhdGVzdC1zb2Z0d2FyZS11cGRhdGUv",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-14T19:32:28.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTU4NDYvb3BlbmFpLXNreWRpdmUtY2hhdGdwdC1jb21wdXRlci11c2U=",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydiv...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NTYxMC9hcHBsZS1pb3MtMjctMy11cGRhdGUtYXZhaWxhYmlsaXR5",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its ...",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-14T18:32:19.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21lZXQtc2t5ZGl2ZQ==",
