@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-17T00:13:31.476Z",
+  "lastUpdated": "2026-12-17T03:06:47.036Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L21ldGFzLW11c2UtY2FuLW5vdy1tYWtlLWltYWdlcy1hbmQtdmlkZW9zLXNvLWJyYWNlLWZvci1ob2xpZGF5LWFpLXNsb3Av",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T01:09:22.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2Zvcm1lci1haS1yZXNlYXJjaGVycy1hbGxlZ2Utb3BlbmFpLWFuZC1hbnRocm9waWMtYmVudC1zYWZldHktc3RhbmRhcmRzLXRvLXN0YXktY29tcGV0aXRpdmUv",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own...",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-17T00:21:58.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2dvb2dsZS1sYXVuY2hlcy10aXRhbml1bS1pdHMtZmlyc3QtZGVkaWNhdGVkLWZyb250aWVyLWN5YmVyLW1vZGVsLw==",
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -14,7 +32,7 @@
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L3N0YXRlLWFncy1zYXktdGhleS1kb250LW5lZWQtbmV3LWxhd3MtdG8tcmVpbi1pbi1mcm9udGllci1haS8=",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation....",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -201,15 +219,6 @@
       "publishedAt": "2026-12-16T12:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L21ldGEtYnJpbmdzLW11c2UtdG8taW5kaWEtYWZ0ZXItZm9yY2luZy1pbnN0aW5jdC1vZmYtd2hhdHNhcHAv",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "The Muse app will be available only on iOS in India at launch.",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T03:42:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvZGV1dHNjaGUtdGVsZWtvbS1pYXc=",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -235,15 +244,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE1L2FsbHN0YXRlLWZpbmFsbHktYWRtaXRzLW1hc3NpdmUtdGVjaC1vdXRhZ2Utd2FzLWNhdXNlZC1ieS1haS1kcml2ZW4tY3liZXJhdHRhY2tzLw==",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-15T23:48:41.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTcwNjAvZ29vZ2xlLWdlbWluaS1tYWMtY29tcHV0ZXItdXNlLWZyZWU=",
