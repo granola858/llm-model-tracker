@@ -1,7 +1,97 @@
 {
-  "lastUpdated": "2026-12-17T18:06:03.724Z",
+  "lastUpdated": "2026-12-17T21:05:25.764Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L21lcmNvci1hY2tub3dsZWRnZXMtY3VzdG9tZXJzLXBhdXNlZC1wcm9qZWN0cy1hZnRlci1zZWN1cml0eS1pbmNpZGVudC8=",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T20:58:38.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2x1dG5pY2stc3RhbmRzLWJ5LWVtYmF0dGxlZC1udmlkaWEtY2VvLWplbnNlbi1odWFuZy8=",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T20:52:29.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2x1dG5pY2stc2F5cy1oZS13aWxsLXJlcXVpcmUtdGVjaC10by1icmljay1jaGlwcy1hbmQtZ3B1cy1zbXVnZ2xlZC1pbnRvLWNoaW5hLw==",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T19:55:41.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L3NtYWxsLXBpcGVzLWNvdWxkLWJlLWEtYmlnLWJ1c2luZXNzLWlmLWF1dG9mYWMtY2FuLWF1dG9tYXRlLWl0Lw==",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty o...",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T19:30:32.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvbW9sbW8zLXZsbG0=",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T19:24:18.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL2xnLWFubm91bmNlcy1haS1zaWRla2ljay1zb2Z0d2FyZS1mb3ItaXRzLTIwMjctbW9uaXRvcnMv",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T19:18:22.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTg0NDkvb3BlbmFpLWdwdC1hc3RyYS1zdXJ2ZWlsbGFuY2UtbWFjaGluZQ==",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-17T18:53:08.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L21pc3RyYWwtdGFrZXMtYWltLWF0LWNoaW5hcy1vcGVuLWFpLWRvbWluYW5jZS13aXRoLXR3by1uZXctbW9kZWxzLw==",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI",
+      "providerTag": "Mistral",
+      "publishedAt": "2026-12-17T18:29:37.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTg0MjEvYW50aHJvcGljLWNsYXVkZS1xdWljay13cml0ZS1kaWN0YXRpb24=",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-17T18:12:25.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2xvdmFibGUtbm93LWxldHMteW91LXZpYmUtY29kZS1uYXRpdmUtaW9zLWFuZC1hbmRyb2lkLWFwcHMv",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-17T18:09:35.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L21ldGFzLW11c2Utd2FudHMtdG8tYmUtdGhlLXZvaWNlLW9mLXlvdXItYXBwLw==",
       "title": "Meta’s Muse wants to be the voice of your app",
@@ -129,33 +219,6 @@
       "publishedAt": "2026-12-17T12:00:05.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2hvdy1oaWdnc2ZpZWxkLWJ1aWx0LWEtZmFzdC1ncm93aW5nLWJ1c2luZXNzLWFyb3VuZC1haS12aWRlby8=",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T04:53:24.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L21ldGFzLW11c2UtY2FuLW5vdy1tYWtlLWltYWdlcy1hbmQtdmlkZW9zLXNvLWJyYWNlLWZvci1ob2xpZGF5LWFpLXNsb3Av",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T01:09:22.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2Zvcm1lci1haS1yZXNlYXJjaGVycy1hbGxlZ2Utb3BlbmFpLWFuZC1hbnRocm9waWMtYmVudC1zYWZldHktc3RhbmRhcmRzLXRvLXN0YXktY29tcGV0aXRpdmUv",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own...",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-17T00:21:58.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGVyZmVjdHRlZA==",
       "title": "PerfectTed is making AI everyone’s advantage",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -181,33 +244,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2dvb2dsZS1sYXVuY2hlcy10aXRhbml1bS1pdHMtZmlyc3QtZGVkaWNhdGVkLWZyb250aWVyLWN5YmVyLW1vZGVsLw==",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-16T22:01:11.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L3N0YXRlLWFncy1zYXktdGhleS1kb250LW5lZWQtbmV3LWxhd3MtdG8tcmVpbi1pbi1mcm9udGllci1haS8=",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation....",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T20:48:54.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L252aWRpYS1jZW8tamVuc2VuLWh1YW5ncy1hZmZhaXItd2l0aC1hbGxlZ2VkLWNoaW5lc2Utc3B5LWEtdGltZWxpbmUv",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T20:40:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9ydXNzaWEtdXNlZC1hbnRocm9waWMtb3BlbmFpLWFuZC1tZXRhLXRvb2xzLXRvLXJlY3J1aXQtZm9yZWlnbmVycy1mb3ItcHV0aW5zLXdhci8=",
@@ -309,15 +345,6 @@
       "publishedAt": "2026-12-16T12:15:53.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDU0ODQ0L2FnZW50aWMtc2hvcHBpbmctYm90cy1ibG9ja2Vycy1jYXBpdGFsaXNt",
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisle...",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvZGV1dHNjaGUtdGVsZWtvbS1pYXc=",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -343,15 +370,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTcwNjAvZ29vZ2xlLWdlbWluaS1tYWMtY29tcHV0ZXItdXNlLWZyZWU=",
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-15T21:45:14.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL3dpa2lwZWRpYS1wdWJsaXNoZXJzLWhhcmR3YXJlLWNvc3RzLXRyaXBsZWQtYXMtYWktZGF0YS1jZW50ZXJzLWRyaXZlLXVwLXByaWNlcy8=",
@@ -523,24 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-14T17:00:04.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9haS12dWx0dXJlcy1kZXZvdXItcmVtYWlucy1vZi1iYW5rcnVwdC1jb21wYW5pZXMtYW5kLWZlYXN0LW9uLWVtcGxveWVlLWRhdGEv",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-14T12:00:59.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3ByZXNlcnZpbmctaHVtYW4tdW5kZXJzdGFuZGluZw==",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-14T12:00:00.000Z"
     }
   ]
 }
