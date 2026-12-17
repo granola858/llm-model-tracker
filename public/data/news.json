@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-17T09:06:12.530Z",
+  "lastUpdated": "2026-12-17T12:07:05.604Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9vcGVuLW1vZGVscy1oYWQtYS1tb21lbnQtdGhpcy15ZWFyLWhlcmVzLXdoYXQteW91LW5lZWQtdG8ta25vdy1hYm91dC10aGVtLw==",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T12:00:05.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2hvdy1oaWdnc2ZpZWxkLWJ1aWx0LWEtZmFzdC1ncm93aW5nLWJ1c2luZXNzLWFyb3VuZC1haS12aWRlby8=",
       "title": "How Higgsfield built a fast-growing business around AI video",
@@ -28,6 +37,15 @@
       "source": "TechCrunch AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-17T00:21:58.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGVyZmVjdHRlZA==",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2dvb2dsZS1sYXVuY2hlcy10aXRhbml1bS1pdHMtZmlyc3QtZGVkaWNhdGVkLWZyb250aWVyLWN5YmVyLW1vZGVsLw==",
@@ -300,19 +318,19 @@
       "publishedAt": "2026-12-15T18:00:31.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2R5bmFtaWMtd2VpcmQtbWFjaGluZS1wcm9ncmFtbWluZw==",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3RoZS1qdWRnZW1lbnQtYnViYmxl",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-15T18:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3RoZS1qdWRnZW1lbnQtYnViYmxl",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2R5bmFtaWMtd2VpcmQtbWFjaGluZS1wcm9ncmFtbWluZw==",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-15T18:00:00.000Z"
@@ -462,19 +480,10 @@
       "publishedAt": "2026-12-14T12:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvb2xsaXZlLWFpLWRlY2lzaW9ucy1hcGk=",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbWl4aS1jb2RleA==",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvY29kZXJhYmJpdC1kZXNpZ24tcHJvZHVjdGlvbi1jb2RleA==",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-14T00:00:00.000Z"
@@ -529,15 +538,6 @@
       "title": "Playground is expanding to more countries and languages around the world.",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games wit...",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-10T17:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9zZWFyY2gtbGl2ZS12aXN1YWwtcmVzcG9uc2VzLWdlbWluaS00LWxpdmUv",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the deta...",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-10T17:00:00.000Z"
