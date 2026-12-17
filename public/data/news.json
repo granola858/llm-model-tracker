@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-17T03:06:47.036Z",
+  "lastUpdated": "2026-12-17T06:09:51.635Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2hvdy1oaWdnc2ZpZWxkLWJ1aWx0LWEtZmFzdC1ncm93aW5nLWJ1c2luZXNzLWFyb3VuZC1haS12aWRlby8=",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T04:53:24.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L21ldGFzLW11c2UtY2FuLW5vdy1tYWtlLWltYWdlcy1hbmQtdmlkZW9zLXNvLWJyYWNlLWZvci1ob2xpZGF5LWFpLXNsb3Av",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -163,15 +172,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-16T15:34:04.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE2L2Fkb2JlLXdpbGwtbGV0LXBob3Rvc2hvcC1hbmQtbGlnaHRyb29tLXVzZXJzLXR1cm4tb2ZmLWdlbmVyYXRpdmUtYWkv",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T14:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTczNjQvc3RhdGVzLXN1ZS1haS1jb21wYW5pZXMtb3Zlci1haS11bHRyYWhhemFyZG91cy1hY3Rpdml0eQ==",
