@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-17T21:05:25.764Z",
+  "lastUpdated": "2026-12-18T00:14:01.761Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9uZW1vdHJvbi1kZWNpZGUtaGFuZG9mZg==",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T22:51:03.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2dyb2stb2ZmZXJlZC1zdWljaWRlLWFkdmljZS10by1hLW1hbi13aG8tZ2FtYmxlZC1hd2F5LWhpcy1zYXZpbmdzLWxhd3N1aXQtc2F5cy8=",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch AI",
+      "providerTag": "xAI",
+      "publishedAt": "2026-12-17T22:16:36.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDU4NjU2L2NvbW1lcmNlLXNlY3JldGFyeS1ob3dhcmQtbHV0bmljay1zZW5hdGUtaGVhcmluZw==",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling o...",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-17T21:56:23.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL29wZW5haS1yZXBvcnRlZGx5LWRlbGF5cy1zbWFydC1zcGVha2VyLWFzLWl0LW11bGxzLXBvdGVudGlhbC1idXNpbmVzcy11c2Uv",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-17T21:45:45.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L21lcmNvci1hY2tub3dsZWRnZXMtY3VzdG9tZXJzLXBhdXNlZC1wcm9qZWN0cy1hZnRlci1zZWN1cml0eS1pbmNpZGVudC8=",
       "title": "Mercor acknowledges customers paused projects after security incident",
@@ -183,15 +219,6 @@
       "publishedAt": "2026-12-17T15:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2x1dG5pY2stdGVzdGlmaWVzLW9uLW1lZ2FzcGVlZC1kZWxheS1hcy1zZW5hdG9ycy1hc2std2hvLWtuZXctd2hhdC1hbmQtd2hlbi8=",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T14:30:22.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2FpLWNyZWF0aXZpdHktYXJ0aXN0cy1sZXNzb25zLTIwMjYv",
       "title": "What artists taught us about creative tools in 2026",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are...",
@@ -318,15 +345,6 @@
       "publishedAt": "2026-12-16T13:13:06.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24=",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how goo...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-16T13:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2h1Z2dpbmdmYWNlL2h1Z2dpbmctZmFjZS1tZW1vLXNlcmllcy1zZWN1cml0eQ==",
       "title": "Hugging Face Memo Series",
       "summary": "點擊閱讀完整原文報導。",
@@ -381,15 +399,6 @@
       "publishedAt": "2026-12-15T18:49:20.000Z"
     },
     {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9udmlkaWEta3Vtby1sYWJzLXRhYnVsYXItbGFuZ3VhZ2UtcHJlZGljdGlvbi1tb2RlbA==",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-15T18:00:53.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ29vZ2xlLzIwMjYvMTIvZ29vZ2xlLWFubm91bmNlcy1seXJpYS00LW11c2ljLWFpLXdpdGgtbW9yZS1jcmVhdGl2ZS1jb250cm9sLw==",
       "title": "Google announces Lyria 4 music AI with more \"creative control\"",
       "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
@@ -399,19 +408,19 @@
       "publishedAt": "2026-12-15T18:00:31.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3RoZS1qdWRnZW1lbnQtYnViYmxl",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2R5bmFtaWMtd2VpcmQtbWFjaGluZS1wcm9ncmFtbWluZw==",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-15T18:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2R5bmFtaWMtd2VpcmQtbWFjaGluZS1wcm9ncmFtbWluZw==",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3RoZS1qdWRnZW1lbnQtYnViYmxl",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-15T18:00:00.000Z"
@@ -532,15 +541,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-14T18:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi90aGUtZnJlZS1nZW1pbmktYWdlbnQtYmVnaW5zLXJvbGxpbmctb3V0LWluLWdlbWluaS1hcHAtdG9kYXkv",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-14T17:00:04.000Z"
     }
   ]
 }
