@@ -51,5 +51,8 @@
   "news:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-17",
   "openrouter:mistralai/mistral-5-flash": "2026-12-18",
   "openrouter:mistralai/mistral-5-nano": "2026-12-18",
-  "news:https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": "2026-12-18"
+  "news:https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": "2026-12-18",
+  "openrouter:google/gemini-helium": "2026-12-18",
+  "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-18",
+  "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-18"
 }
