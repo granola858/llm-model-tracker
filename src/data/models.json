@@ -3990,5 +3990,26 @@
     "isReasoning": true,
     "highlights": "Mistral 與 Nvidia 從零預訓練的第一代 Mistral 5 開放權重預覽版 MoE 模型，支援圖文輸入與 1M 上下文。Flash 主打代理式工程與推理，Nano 可在單張 H100 上執行，適合高頻長文處理。",
     "officialUrl": "https://huggingface.co/mistralai"
+  },
+  {
+    "id": "google-gemini-4-helium",
+    "name": "Gemini Helium",
+    "provider": "Google",
+    "releaseDate": "2026-12-18",
+    "parameters": "未公開",
+    "contextWindow": "1M",
+    "contextTokens": 1048576,
+    "modalities": [
+      "Text",
+      "Vision",
+      "Audio",
+      "Video"
+    ],
+    "license": "Proprietary",
+    "category": "General",
+    "isFlagship": false,
+    "isReasoning": true,
+    "highlights": "Gemini 4 Hydrogen 的後繼模型，主打速度與效率，官方稱預設思考設定下智慧分數與 Hydrogen 相當，輸出 token 減少逾 40%。已在 Gemini App 取代 Hydrogen，並於 API 重新提供最低思考等級。",
+    "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
   }
 ]
