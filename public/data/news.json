@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T03:07:02.286Z",
+  "lastUpdated": "2026-12-18T06:09:27.085Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9uZW1vdHJvbi10cmFuc2NyaWJlLWFyYWJpYy1wcm9tcHRz",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-18T05:00:13.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTg3NzQvbWV0YS1haS1kYXRhLWNlbnRlci1iYWFqYS1wZXJtaXR0aW5nLWxhdw==",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -28,15 +37,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-18T01:02:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9uZW1vdHJvbi1kZWNpZGUtaGFuZG9mZg==",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T22:51:03.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2dyb2stb2ZmZXJlZC1zdWljaWRlLWFkdmljZS10by1hLW1hbi13aG8tZ2FtYmxlZC1hd2F5LWhpcy1zYXZpbmdzLWxhd3N1aXQtc2F5cy8=",
