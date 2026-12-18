@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T12:08:17.003Z",
+  "lastUpdated": "2026-12-18T15:05:54.238Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTkwMjkvYW50aHJvcGljLWNsYXVkZS1jb25qZWN0dXJlcy1iaW9sb2d5LWh5cG90aGVzZXM=",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offeri...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-18T13:00:03.000Z"
+    },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL252aWRpYS9uZW1vdHJvbi10cmFuc2NyaWJlLWFyYWJpYy1wcm9tcHRz",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -37,6 +46,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-18T01:02:00.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3F3ZW40LWhhcm5lc3MtYWRhcHRlcnM=",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "providerTag": "Qwen",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2dyb2stb2ZmZXJlZC1zdWljaWRlLWFkdmljZS10by1hLW1hbi13aG8tZ2FtYmxlZC1hd2F5LWhpcy1zYXZpbmdzLWxhd3N1aXQtc2F5cy8=",
@@ -336,15 +354,6 @@
       "publishedAt": "2026-12-16T16:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1NzQ0OS9hZG9iZS1waG90b3Nob3AtbGlnaHRyb29tLWRpc2FibGUtZ2VuZXJhdGl2ZS1haQ==",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in...",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T15:45:27.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2h1Z2dpbmdmYWNlL2h1Z2dpbmctZmFjZS1tZW1vLXNlcmllcy1zZWN1cml0eQ==",
       "title": "Hugging Face Memo Series",
       "summary": "點擊閱讀完整原文報導。",
@@ -529,15 +538,6 @@
       "title": "Meet Skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-14T18:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2lzLWluc3VyYW5jZS10aGUtYW5zd2Vy",
-      "title": "Is insurance the answer?",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "url": "https://openai.com/index/is-insurance-the-answer",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-14T18:00:00.000Z"
