@@ -1,7 +1,4 @@
 {
-  "openrouter:anthropic/claude-fable-5.2": "2026-11-10",
-  "news:https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/": "2026-11-10",
-  "news:https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2": "2026-11-10",
   "openrouter:google/gemini-4-carbon": "2026-11-11",
   "news:https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout": "2026-11-11",
   "news:https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/": "2026-11-11",
@@ -51,5 +48,8 @@
   "openrouter:google/lyria-4": "2026-12-16",
   "openrouter:qwen/qwen3.8-flash-next": "2026-12-16",
   "news:https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": "2026-12-17",
-  "news:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-17"
+  "news:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-17",
+  "openrouter:mistralai/mistral-5-flash": "2026-12-18",
+  "openrouter:mistralai/mistral-5-nano": "2026-12-18",
+  "news:https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": "2026-12-18"
 }
