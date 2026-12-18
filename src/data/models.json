@@ -3971,5 +3971,24 @@
     "isReasoning": true,
     "highlights": "V4.1-Flash 的 12 月更新版，強化程式代理與電腦操作，支援平行工具呼叫以減少等待步驟。在 DeepSWE 與 Terminal-Bench 上優於 V4.1-Flash-1017，以 MIT 授權釋出權重，並同步更新 DeepSeek 網頁、App 與 API。",
     "officialUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+    "id": "mistral-mistral-5-flash-nano",
+    "name": "Mistral 5 Flash (422B) & Nano (95B)",
+    "provider": "Mistral",
+    "releaseDate": "2026-12-17",
+    "parameters": "Flash 422B (24B Active MoE)；Nano 95B (6.7B Active MoE)",
+    "contextWindow": "1M",
+    "contextTokens": 1048576,
+    "modalities": [
+      "Text",
+      "Vision"
+    ],
+    "license": "Open-Weights",
+    "category": "Lightweight",
+    "isFlagship": false,
+    "isReasoning": true,
+    "highlights": "Mistral 與 Nvidia 從零預訓練的第一代 Mistral 5 開放權重預覽版 MoE 模型，支援圖文輸入與 1M 上下文。Flash 主打代理式工程與推理，Nano 可在單張 H100 上執行，適合高頻長文處理。",
+    "officialUrl": "https://huggingface.co/mistralai"
   }
 ]
