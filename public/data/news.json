@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-19T12:07:16.392Z",
+  "lastUpdated": "2026-12-19T15:04:30.044Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2VudGVydGFpbm1lbnQvMTA1OTQ1My9ndGEtNi1haS1lcGljLWdhbWVz",
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge techn...",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-19T14:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA1OTQ2Mi9iZXN0LXRoaW5ncy1pbnN0YWxsZXItMjAyNg==",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This we...",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-19T13:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE4L2ExNnotc3Rhci1tYXJ0aW4tY2FzYWRvLW9uLXdoeS13ZS1zaG91bGRudC1mZWFyLWFuLWFpLXNlY3VyaXR5LWFwb2NhbHlwc2Uv",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -381,15 +399,6 @@
       "publishedAt": "2026-12-17T14:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDU3ODEwL2FpLWFnZW50cy1saWFiaWxpdHktYmFua2luZy1zaG9wcGluZy1sYXc=",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users ...",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T13:30:00.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9vcGVuLW1vZGVscy1oYWQtYS1tb21lbnQtdGhpcy15ZWFyLWhlcmVzLXdoYXQteW91LW5lZWQtdG8ta25vdy1hYm91dC10aGVtLw==",
       "title": "Open models had a moment this year: Here's what you need to know about them.",
       "summary": "Experts explain why open models don’t work quite like open source software.",
@@ -433,15 +442,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-16T18:47:34.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTc2MTIvbWV0YS1yYXktYmFuLWFpLWdsYXNzZXMtbXVzZQ==",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T18:30:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9nb29nbGUtd2lsbC1wYXktMWItZnRjLXNldHRsZW1lbnQtbGV0LWtpZHMtb3B0LW91dC1vZi1haS1pbi1zY2hvb2xzLw==",
