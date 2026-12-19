@@ -1,10 +1,4 @@
 {
-  "openrouter:google/gemini-4-carbon": "2026-11-11",
-  "news:https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout": "2026-11-11",
-  "news:https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/": "2026-11-11",
-  "news:https://openai.com/index/introducing-businesses-chatgpt": "2026-11-11",
-  "news:https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/": "2026-11-11",
-  "news:https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/": "2026-11-11",
   "openrouter:google/gemini-4-hydrogen": "2026-11-13",
   "news:https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/": "2026-11-13",
   "news:https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/": "2026-11-13",
@@ -54,5 +48,6 @@
   "news:https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": "2026-12-18",
   "openrouter:google/gemini-helium": "2026-12-18",
   "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-18",
-  "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-18"
+  "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-18",
+  "news:https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": "2026-12-19"
 }
