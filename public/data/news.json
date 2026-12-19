@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-19T18:06:03.485Z",
+  "lastUpdated": "2026-12-19T21:04:39.016Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE5L2ZhYS13aGlzdGxlYmxvd2VyLXNheXMtYWktcm9sbG91dC1pcy1sZWF2aW5nLWFpci10cmFmZmljLWNvbnRyb2xsZXJzLWNvbmZ1c2VkLWFuZC1mcnVzdHJhdGVkLw==",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-19T20:43:28.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE5L2lzLWFudGhyb3BpYy1yZXN0cmljdGluZy1haS1yZXNlYXJjaC1mb3Itc2FmZXR5LW9yLXRvLWtuZWVjYXAtaXRzLWNvbXBldGl0b3JzLw==",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA1OTEyMC9haS1iYWNrbGFzaC0yMDI2LWFudGhyb3BpYy1vcGVuYWktamVuc2VuLWh1YW5nLW52aWRpYS15ZWFyLWVuZC1yZXZpZXc=",
       "title": "The year AI got better, and the backlash got worse",
@@ -300,15 +318,6 @@
       "publishedAt": "2026-12-17T19:55:41.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L3NtYWxsLXBpcGVzLWNvdWxkLWJlLWEtYmlnLWJ1c2luZXNzLWlmLWF1dG9mYWMtY2FuLWF1dG9tYXRlLWl0Lw==",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty ...",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T19:30:32.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvbW9sbW8zLXZsbG0=",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "summary": "點擊閱讀完整原文報導。",
@@ -334,15 +343,6 @@
       "source": "The Verge AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-17T18:53:08.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L21pc3RyYWwtdGFrZXMtYWltLWF0LWNoaW5hcy1vcGVuLWFpLWRvbWluYW5jZS13aXRoLXR3by1uZXctbW9kZWxzLw==",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch AI",
-      "providerTag": "Mistral",
-      "publishedAt": "2026-12-17T18:29:37.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTg0MjEvYW50aHJvcGljLWNsYXVkZS1xdWljay13cml0ZS1kaWN0YXRpb24=",
