@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T06:08:29.221Z",
+  "lastUpdated": "2026-12-19T09:05:46.487Z",
   "items": [
     {
       "provider": "Anthropic",
@@ -21,8 +21,8 @@
       "provider": "Meta",
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
-      "precision": "after",
-      "probability": 0.42,
+      "precision": "by",
+      "probability": 0.52,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Grok 4.8+",
       "date": "2026-12-31",
       "precision": "near",
-      "probability": 0.815,
+      "probability": 0.835,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
