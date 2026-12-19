@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-19T15:04:30.044Z",
+  "lastUpdated": "2026-12-19T18:06:03.485Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA1OTEyMC9haS1iYWNrbGFzaC0yMDI2LWFudGhyb3BpYy1vcGVuYWktamVuc2VuLWh1YW5nLW52aWRpYS15ZWFyLWVuZC1yZXZpZXc=",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to age...",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-19T15:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2VudGVydGFpbm1lbnQvMTA1OTQ1My9ndGEtNi1haS1lcGljLWdhbWVz",
       "title": "Of course AI can’t make GTA VI",
@@ -379,15 +388,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-17T17:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA1Nzc1MS9zaWduYWwtbWVyZWRpdGgtd2hpdHRha2VyLXByaXZhY3ktYWktY3liZXJzZWN1cml0eS1wb3N0LXF1YW50dW0tZW5jcnlwdGlvbg==",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an...",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T15:00:00.000Z"
     },
     {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2FpLWNyZWF0aXZpdHktYXJ0aXN0cy1sZXNzb25zLTIwMjYv",
