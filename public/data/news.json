@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-20T12:07:15.563Z",
+  "lastUpdated": "2026-12-20T15:04:59.484Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTk5NTAvb3BlbmFpLXNvbHZlcy1hbm90aGVyLW1pbGxlbm5pdW0tcHJpemUtbWF0aGVtYXRpY3MtcHJvYmxlbQ==",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of grou...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-20T11:59:15.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE5L2ZhYS13aGlzdGxlYmxvd2VyLXNheXMtYWktcm9sbG91dC1pcy1sZWF2aW5nLWFpci10cmFmZmljLWNvbnRyb2xsZXJzLWNvbmZ1c2VkLWFuZC1mcnVzdHJhdGVkLw==",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -343,15 +352,6 @@
       "source": "The Verge AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-17T18:53:08.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTg0MjEvYW50aHJvcGljLWNsYXVkZS1xdWljay13cml0ZS1kaWN0YXRpb24=",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-17T18:12:25.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1ncmFuaXRlL2dyYW5pdGUtc3dpdGNoLTQtMS0y",
