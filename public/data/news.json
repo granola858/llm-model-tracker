@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-20T15:04:59.484Z",
+  "lastUpdated": "2026-12-20T18:07:05.697Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL3RpbW90aGVlLWNoYWxhbWV0LWNsb3Nlcy1zbmwtd2l0aC1hLXBsZWEtZm9yLWFpLWd1YXJkcmFpbHMv",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-20T17:26:34.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL2ExNnpzLW1hcnRpbi1jYXNhZG8taGFzLWJlZW4tc28tc3VjY2Vzc2Z1bC1pbi1haS1oZXMtYnVpbGRpbmctaGlzLW93bi13ZXN0d29ybGQv",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "providerTag": "xAI",
+      "publishedAt": "2026-12-20T16:10:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTk5NTAvb3BlbmFpLXNvbHZlcy1hbm90aGVyLW1pbGxlbm5pdW0tcHJpemUtbWF0aGVtYXRpY3MtcHJvYmxlbQ==",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -307,24 +325,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-17T20:58:38.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2x1dG5pY2stc3RhbmRzLWJ5LWVtYmF0dGxlZC1udmlkaWEtY2VvLWplbnNlbi1odWFuZy8=",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T20:52:29.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2x1dG5pY2stc2F5cy1oZS13aWxsLXJlcXVpcmUtdGVjaC10by1icmljay1jaGlwcy1hbmQtZ3B1cy1zbXVnZ2xlZC1pbnRvLWNoaW5hLw==",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T19:55:41.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvbW9sbW8zLXZsbG0=",
