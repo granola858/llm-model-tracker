@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-20T18:07:05.697Z",
+  "lastUpdated": "2026-12-20T21:06:19.204Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL3VzLXNlbmF0ZS1wYXNzZXMtbmV3LWNoaXAtZXhwb3J0LWNvbnRyb2xzLw==",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-20T21:05:06.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL3RpbW90aGVlLWNoYWxhbWV0LWNsb3Nlcy1zbmwtd2l0aC1hLXBsZWEtZm9yLWFpLWd1YXJkcmFpbHMv",
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -316,15 +325,6 @@
       "source": "Ars Technica AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-17T21:45:45.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L21lcmNvci1hY2tub3dsZWRnZXMtY3VzdG9tZXJzLXBhdXNlZC1wcm9qZWN0cy1hZnRlci1zZWN1cml0eS1pbmNpZGVudC8=",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T20:58:38.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FsbGVuYWkvbW9sbW8zLXZsbG0=",
