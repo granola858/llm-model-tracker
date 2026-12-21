@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-21T21:05:19.378Z",
+  "lastUpdated": "2026-12-21T22:31:51.123Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL21pY3Jvc29mdC1jZW8tYmxhc3RzLWFpLWxhYnMtZm9yLWNyZWF0aW5nLWEtY3liZXJzZWN1cml0eS1jcmlzZXMtdGhlbi1jYXNoaW5nLWluLW9uLWl0Lw==",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-21T21:55:48.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi92aWJlLWNvZGVycy10YWtlLW9uLXN0cmF2YXMtODAteWVhci1pbi1zcG9ydC1wYXl3YWxsLw==",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-21T21:44:38.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL29wZW5haS1pcy1sb29zZW5pbmctcmVzdHJpY3Rpb25zLW9uLWl0cy1tb2RlbHMtZm9yLWN5YmVyc2VjdXJpdHktcHJvcy8=",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-21T21:35:40.000Z"
+    },
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi93aGVuLWFpLWNhbi1vdXR0aGluay11cy13aGF0LXN0aWxsLW1ha2VzLWh1bWFucy1zcGVjaWFsLw==",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-21T21:08:03.000Z"
+    },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9yb2JvdHMtYnVpbGQtc29sYXItZmFybXMtYXMtdXMtc29sYXItcG93ZXItZ3Jvd3RoLWZhY2VzLWxhYm9yLXNob3J0YWdlLw==",
       "title": "Robots build solar farms as US solar power growth faces labor shortage",
@@ -217,24 +253,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL2R1bmUtZGlyZWN0b3Itc2F5cy10aGVyZXMtbm8tYWktaW4tdGhlLWZpbG0v",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-20T21:48:42.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL3VzLXNlbmF0ZS1wYXNzZXMtbmV3LWNoaXAtZXhwb3J0LWNvbnRyb2xzLw==",
-      "title": "US Senate passes new chip export controls",
-      "summary": "The House could take up the bill on Monday.",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-20T21:05:06.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTk5NTAvb3BlbmFpLXNvbHZlcy1hbm90aGVyLW1pbGxlbm5pdW0tcHJpemUtbWF0aGVtYXRpY3MtcHJvYmxlbQ==",
@@ -507,15 +525,6 @@
       "publishedAt": "2026-12-16T18:47:34.000Z"
     },
     {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9nb29nbGUtd2lsbC1wYXktMWItZnRjLXNldHRsZW1lbnQtbGV0LWtpZHMtb3B0LW91dC1vZi1haS1pbi1zY2hvb2xzLw==",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-16T17:49:10.000Z"
-    },
-    {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dlbWluaS1tb2RlbHMvZ2VtaW5pLXRpdGFuaXVtLWZyb250aWVyLWN5YmVyLWRlZmVuc2Uv",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\">Gemini Titanium is our frontier cybersecurity model with state-of-the-art performanc...",
@@ -532,15 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-16T12:20:44.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9oaXMtbGF3eWVyLWlzLWNoYXRncHQtd2hlbi1jYW4taGUtc2hvdy1pdC1jb25maWRlbnRpYWwtZXZpZGVuY2Uv",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "source": "Ars Technica AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-16T12:15:53.000Z"
     }
   ]
 }
