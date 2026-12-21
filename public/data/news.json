@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-21T20:11:29.864Z",
+  "lastUpdated": "2026-12-21T21:05:19.378Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9yb2JvdHMtYnVpbGQtc29sYXItZmFybXMtYXMtdXMtc29sYXItcG93ZXItZ3Jvd3RoLWZhY2VzLWxhYm9yLXNob3J0YWdlLw==",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-21T20:29:59.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL2dvb2dsZS1ibGFtZXMtZWRpdG9yaWFsLWxhcHNlLWZvci1kZWxldGVkLWJsb2ctcG9zdC1vbi1haS1zZWFyY2gtYW5kLXRyYWZmaWMtZGVjbGluZXMv",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-21T20:14:47.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL2FudGhyb3BpYy1yZWxlYXNlcy1uZXctc29ubmV0LWFuZC1vcHVzLW1vZGVscy13aXRoLWVuaGFuY2VkLTNkLXNraWxscy8=",
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -84,6 +102,15 @@
       "publishedAt": "2026-12-21T16:42:11.000Z"
     },
     {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2dvb2dsZS1haS10aXBzLTIwMjYv",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\">Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemin...",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA1OTU1NC9kZWNvZGVyLW1haWxiYWctYWktYmFja2xhc2gtYmlsbC1nYXRlcy1jbG91ZGZsYXJlLWplbnNlbi1odWFuZy1vcGVuYWktYW50aHJvcGlj",
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
       "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of c...",
@@ -103,7 +130,7 @@
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL29wZW5haS10aGlua3MtcGVycGxleGl0eS1jb3VsZC1oZWxwLXB1dC1hLXNwZWVkLWxpbWl0LW9uLWFpLXJlc2VhcmNoZXJzLXNlZS1zb21lLWJsaW5kLXNwb3RzLw==",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
@@ -183,6 +210,15 @@
       "publishedAt": "2026-12-21T01:00:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTItY3liZXI=",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL2R1bmUtZGlyZWN0b3Itc2F5cy10aGVyZXMtbm8tYWktaW4tdGhlLWZpbG0v",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "summary": "\"If it replaces human creativity, then there's a problem.\"",
@@ -199,15 +235,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-20T21:05:06.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL3RpbW90aGVlLWNoYWxhbWV0LWNsb3Nlcy1zbmwtd2l0aC1hLXBsZWEtZm9yLWFpLWd1YXJkcmFpbHMv",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-20T17:26:34.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTk5NTAvb3BlbmFpLXNvbHZlcy1hbm90aGVyLW1pbGxlbm5pdW0tcHJpemUtbWF0aGVtYXRpY3MtcHJvYmxlbQ==",
@@ -327,6 +354,15 @@
       "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2Zhc3Rlci1pbmZlcmVuY2Utd2l0aC1ldGNoZWQ=",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21hcmtldC1iZXlvbmQteW91ci1tZWFucw==",
       "title": "Market beyond your means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
@@ -349,15 +385,6 @@
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2Zhc3Rlci1pbmZlcmVuY2Utd2l0aC1ldGNoZWQ=",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -453,15 +480,6 @@
       "publishedAt": "2026-12-17T12:00:05.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcGVyZmVjdHRlZA==",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL21hcHBpbmctZXZhbHVhdGlvbi1lY29zeXN0ZW0=",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "summary": "點擊閱讀完整原文報導。",
@@ -523,24 +541,6 @@
       "source": "Ars Technica AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-16T12:15:53.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3Rva2VuaXplcnMtdjEtcmVsZWFzZQ==",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL3dpa2lwZWRpYS1wdWJsaXNoZXJzLWhhcmR3YXJlLWNvc3RzLXRyaXBsZWQtYXMtYWktZGF0YS1jZW50ZXJzLWRyaXZlLXVwLXByaWNlcy8=",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "source": "Ars Technica AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-15T18:49:20.000Z"
     }
   ]
 }
