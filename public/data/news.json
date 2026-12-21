@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-21T09:08:30.185Z",
+  "lastUpdated": "2026-12-21T12:08:20.571Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi90aGUtYW5zd2VyLWlzLW5vLXdoYXQtY29tZXMtbmV4dC1hZnRlci1hbWVyaWNhbnMtdm90ZWQtYWdhaW5zdC1kYXRhLWNlbnRlcnMv",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-21T12:00:51.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5NDcvbmFyY2lzc3VzLWRpZWQteW91LWtub3c=",
+      "title": "When we look at AI all we see is ourselves",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjAwMzQvb3BlbmFpLWVpbTEtYWktc2FmZXR5LWluY2lkZW50LWdvYWwtZHJpZnQ=",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -318,15 +336,6 @@
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDU4NjU2L2NvbW1lcmNlLXNlY3JldGFyeS1ob3dhcmQtbHV0bmljay1zZW5hdGUtaGVhcmluZw==",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling o...",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T21:56:23.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ2FkZ2V0cy8yMDI2LzEyL29wZW5haS1yZXBvcnRlZGx5LWRlbGF5cy1zbWFydC1zcGVha2VyLWFzLWl0LW11bGxzLXBvdGVudGlhbC1idXNpbmVzcy11c2Uv",
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "summary": "OpenAI canceled plans to unveil the gadget this year.",
@@ -514,15 +523,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-15T18:49:20.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vZ29vZ2xlLzIwMjYvMTIvZ29vZ2xlLWFubm91bmNlcy1seXJpYS00LW11c2ljLWFpLXdpdGgtbW9yZS1jcmVhdGl2ZS1jb250cm9sLw==",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-15T18:00:31.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2R5bmFtaWMtd2VpcmQtbWFjaGluZS1wcm9ncmFtbWluZw==",
