@@ -45,7 +45,7 @@ export const TodaySheet = React.memo(function TodaySheet({ now, models, provider
   return (
     <aside
       aria-label="今天"
-      className="paper-surface flex flex-col bg-paper lg:h-full text-paper-ink lg:min-h-0 lg:overflow-y-auto"
+      className="paper-surface relative flex flex-col bg-paper text-paper-ink lg:h-full lg:min-h-0 lg:overflow-y-auto"
     >
       <div className="sheet-tear flex items-end gap-5 px-6 pt-5 pb-4 lg:flex-col lg:items-center lg:gap-0 lg:pt-7 lg:text-center">
         <p className="sr-only">

@@ -143,12 +143,6 @@
   }
 }
 
-/* 長表格非首屏列延遲渲染，搭配預估高度避免捲動條跳動 */
-.deferred-row {
-  content-visibility: auto;
-  contain-intrinsic-size: auto none auto 44px;
-}
-
 /* 唯一的進場動作：今天這一頁從上緣撕開露出 */
 @keyframes sheet-tear {
   from {

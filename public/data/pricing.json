@@ -1,0 +1,1008 @@
+{
+  "lastUpdated": "2026-12-21T20:11:02.971Z",
+  "source": "OpenRouter",
+  "currency": "USD",
+  "unit": "per_1m_tokens",
+  "matchedCount": 105,
+  "totalModels": 208,
+  "prices": {
+    "anthropic-claude-fable-5": {
+      "sourceId": "anthropic/claude-fable-5",
+      "sourceName": "Claude Fable 5",
+      "inputPerM": 10,
+      "outputPerM": 50,
+      "cacheReadPerM": 1,
+      "variants": [
+        {
+          "sourceId": "anthropic/claude-fable-5",
+          "sourceName": "Claude Fable 5",
+          "inputPerM": 10,
+          "outputPerM": 50,
+          "cacheReadPerM": 1
+        },
+        {
+          "sourceId": "anthropic/claude-mythos-5",
+          "sourceName": "Claude Mythos 5",
+          "inputPerM": 10,
+          "outputPerM": 50,
+          "cacheReadPerM": 1
+        }
+      ]
+    },
+    "anthropic-claude-fable-5-1": {
+      "sourceId": "anthropic/claude-fable-5.1",
+      "sourceName": "Claude Fable 5.1",
+      "inputPerM": 10,
+      "outputPerM": 50,
+      "cacheReadPerM": 0.25,
+      "variants": [
+        {
+          "sourceId": "anthropic/claude-fable-5.1",
+          "sourceName": "Claude Fable 5.1",
+          "inputPerM": 10,
+          "outputPerM": 50,
+          "cacheReadPerM": 0.25
+        },
+        {
+          "sourceId": "anthropic/claude-mythos-5.1",
+          "sourceName": "Claude Mythos 5.1",
+          "inputPerM": 10,
+          "outputPerM": 50,
+          "cacheReadPerM": 0.25
+        }
+      ]
+    },
+    "anthropic-claude-fable-5-2": {
+      "sourceId": "anthropic/claude-fable-5.2",
+      "sourceName": "Claude Fable 5.2",
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "cacheReadPerM": 0.2
+    },
+    "anthropic-claude-haiku-4-5": {
+      "sourceId": "anthropic/claude-haiku-4.5",
+      "sourceName": "Claude Haiku 4.5",
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "cacheReadPerM": 0.1
+    },
+    "anthropic-claude-haiku-5-5": {
+      "sourceId": "anthropic/claude-haiku-5.5",
+      "sourceName": "Claude Haiku 5.5",
+      "inputPerM": 0.1,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.01
+    },
+    "anthropic-claude-opus-4-1": {
+      "sourceId": "anthropic/claude-opus-4.1",
+      "sourceName": "Claude Opus 4.1",
+      "inputPerM": 15,
+      "outputPerM": 75,
+      "cacheReadPerM": 1.5
+    },
+    "anthropic-claude-opus-4-5": {
+      "sourceId": "anthropic/claude-opus-4.5",
+      "sourceName": "Claude Opus 4.5",
+      "inputPerM": 5,
+      "outputPerM": 25,
+      "cacheReadPerM": 0.5
+    },
+    "anthropic-claude-opus-4-6": {
+      "sourceId": "anthropic/claude-opus-4.6",
+      "sourceName": "Claude Opus 4.6",
+      "inputPerM": 5,
+      "outputPerM": 25,
+      "cacheReadPerM": 0.5
+    },
+    "anthropic-claude-opus-4-7": {
+      "sourceId": "anthropic/claude-opus-4.7",
+      "sourceName": "Claude Opus 4.7",
+      "inputPerM": 5,
+      "outputPerM": 25,
+      "cacheReadPerM": 0.5
+    },
+    "anthropic-claude-opus-4-8": {
+      "sourceId": "anthropic/claude-opus-4.8",
+      "sourceName": "Claude Opus 4.8",
+      "inputPerM": 5,
+      "outputPerM": 25,
+      "cacheReadPerM": 0.5
+    },
+    "anthropic-claude-opus-5": {
+      "sourceId": "anthropic/claude-opus-5",
+      "sourceName": "Claude Opus 5",
+      "inputPerM": 5,
+      "outputPerM": 25,
+      "cacheReadPerM": 0.5
+    },
+    "anthropic-claude-opus-5-5": {
+      "sourceId": "anthropic/claude-opus-5.5",
+      "sourceName": "Claude Opus 5.5",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2
+    },
+    "anthropic-claude-sonnet-4-5": {
+      "sourceId": "anthropic/claude-sonnet-4.5",
+      "sourceName": "Claude Sonnet 4.5",
+      "inputPerM": 3,
+      "outputPerM": 15,
+      "cacheReadPerM": 0.3
+    },
+    "anthropic-claude-sonnet-4-6": {
+      "sourceId": "anthropic/claude-sonnet-4.6",
+      "sourceName": "Claude Sonnet 4.6",
+      "inputPerM": 3,
+      "outputPerM": 15,
+      "cacheReadPerM": 0.3
+    },
+    "anthropic-claude-sonnet-5": {
+      "sourceId": "anthropic/claude-sonnet-5",
+      "sourceName": "Claude Sonnet 5",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2
+    },
+    "anthropic-claude-sonnet-5-5": {
+      "sourceId": "anthropic/claude-sonnet-5.5",
+      "sourceName": "Claude Sonnet 5.5",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1
+    },
+    "deepseek-r1-0528": {
+      "sourceId": "deepseek/deepseek-r1-0528",
+      "sourceName": "R1 0528",
+      "inputPerM": 0.5,
+      "outputPerM": 2.15,
+      "cacheReadPerM": 0.35
+    },
+    "deepseek-v3": {
+      "sourceId": "deepseek/deepseek-chat",
+      "sourceName": "DeepSeek V3",
+      "inputPerM": 0.2574,
+      "outputPerM": 1.0287
+    },
+    "deepseek-v3-0324": {
+      "sourceId": "deepseek/deepseek-chat-v3-0324",
+      "sourceName": "DeepSeek V3 0324",
+      "inputPerM": 0.25,
+      "outputPerM": 1
+    },
+    "deepseek-v3-1": {
+      "sourceId": "deepseek/deepseek-chat-v3.1",
+      "sourceName": "DeepSeek V3.1",
+      "inputPerM": 0.25,
+      "outputPerM": 0.95,
+      "cacheReadPerM": 0.13
+    },
+    "deepseek-v3-1-terminus": {
+      "sourceId": "deepseek/deepseek-v3.1-terminus",
+      "sourceName": "DeepSeek V3.1 Terminus",
+      "inputPerM": 0.27,
+      "outputPerM": 1
+    },
+    "deepseek-v3-2": {
+      "sourceId": "deepseek/deepseek-v3.2",
+      "sourceName": "DeepSeek V3.2",
+      "inputPerM": 0.26,
+      "outputPerM": 0.38,
+      "cacheReadPerM": 0.13
+    },
+    "deepseek-v3-2-exp": {
+      "sourceId": "deepseek/deepseek-v3.2-exp",
+      "sourceName": "DeepSeek V3.2 Exp",
+      "inputPerM": 0.27,
+      "outputPerM": 0.41
+    },
+    "deepseek-v4": {
+      "sourceId": "deepseek/deepseek-v4-pro",
+      "sourceName": "DeepSeek V4 Pro 0423",
+      "inputPerM": 0.786,
+      "outputPerM": 1.5652,
+      "cacheReadPerM": 0.2,
+      "variants": [
+        {
+          "sourceId": "deepseek/deepseek-v4-pro",
+          "sourceName": "DeepSeek V4 Pro 0423",
+          "inputPerM": 0.786,
+          "outputPerM": 1.5652,
+          "cacheReadPerM": 0.2
+        },
+        {
+          "sourceId": "deepseek/deepseek-v4-flash",
+          "sourceName": "DeepSeek V4 Flash 0423",
+          "inputPerM": 0.09,
+          "outputPerM": 0.18,
+          "cacheReadPerM": 0.018
+        }
+      ]
+    },
+    "deepseek-v4-1-flash": {
+      "sourceId": "deepseek/deepseek-v4.1-flash",
+      "sourceName": "DeepSeek V4.1 Flash",
+      "inputPerM": 0.13,
+      "outputPerM": 0.59,
+      "cacheReadPerM": 0.002
+    },
+    "deepseek-v4-1-flash-1017": {
+      "sourceId": "deepseek/deepseek-v4.1-flash-1017",
+      "sourceName": "DeepSeek V4.1 Flash 1017",
+      "inputPerM": 0.098,
+      "outputPerM": 0.294,
+      "cacheReadPerM": 0.0029
+    },
+    "deepseek-v4-1-flash-1214": {
+      "sourceId": "deepseek/deepseek-v4.1-flash-1214",
+      "sourceName": "DeepSeek V4.1 Flash 1214",
+      "inputPerM": 0.034,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.0165
+    },
+    "deepseek-v4-flash-0731": {
+      "sourceId": "deepseek/deepseek-v4-flash-0731",
+      "sourceName": "DeepSeek V4 Flash 0731",
+      "inputPerM": 0.06,
+      "outputPerM": 0.18,
+      "cacheReadPerM": 0.015
+    },
+    "deepseek-v4-pro-0813": {
+      "sourceId": "deepseek/deepseek-v4-pro-0813",
+      "sourceName": "DeepSeek V4 Pro 0813",
+      "inputPerM": 0.66,
+      "outputPerM": 1.98,
+      "cacheReadPerM": 0.022
+    },
+    "google-gemini-2-5-pro": {
+      "sourceId": "google/gemini-2.5-pro-preview",
+      "sourceName": "Gemini 2.5 Pro Preview 06-05",
+      "inputPerM": 1.25,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.125
+    },
+    "google-gemini-3-1-pro": {
+      "sourceId": "google/gemini-3.1-pro-preview",
+      "sourceName": "Gemini 3.1 Pro Preview",
+      "inputPerM": 2,
+      "outputPerM": 12,
+      "cacheReadPerM": 0.2
+    },
+    "google-gemini-3-5-flash": {
+      "sourceId": "google/gemini-3.5-flash",
+      "sourceName": "Gemini 3.5 Flash",
+      "inputPerM": 1.5,
+      "outputPerM": 9,
+      "cacheReadPerM": 0.15
+    },
+    "google-gemini-3-6-flash": {
+      "sourceId": "google/gemini-3.6-flash",
+      "sourceName": "Gemini 3.6 Flash",
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "cacheReadPerM": 0.075,
+      "variants": [
+        {
+          "sourceId": "google/gemini-3.6-flash",
+          "sourceName": "Gemini 3.6 Flash",
+          "inputPerM": 0.75,
+          "outputPerM": 3.75,
+          "cacheReadPerM": 0.075
+        },
+        {
+          "sourceId": "google/gemini-3.5-flash-lite",
+          "sourceName": "Gemini 3.5 Flash Lite",
+          "inputPerM": 0.3,
+          "outputPerM": 2.5,
+          "cacheReadPerM": 0.03
+        }
+      ]
+    },
+    "google-gemini-3-7-flash": {
+      "sourceId": "google/gemini-3.7-flash",
+      "sourceName": "Gemini 3.7 Flash",
+      "inputPerM": 0.75,
+      "outputPerM": 3.75,
+      "cacheReadPerM": 0.075
+    },
+    "google-gemini-3-8-flash": {
+      "sourceId": "google/gemini-3.8-flash",
+      "sourceName": "Gemini 3.8 Flash",
+      "inputPerM": 0.825,
+      "outputPerM": 4.125,
+      "cacheReadPerM": 0.0825
+    },
+    "google-gemini-3-flash": {
+      "sourceId": "google/gemini-3-flash-preview",
+      "sourceName": "Gemini 3 Flash Preview",
+      "inputPerM": 0.5,
+      "outputPerM": 3,
+      "cacheReadPerM": 0.05
+    },
+    "google-gemini-4-argon": {
+      "sourceId": "google/gemini-4-argon",
+      "sourceName": "Gemini 4 Argon",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2
+    },
+    "google-gemini-4-carbon": {
+      "sourceId": "google/gemini-4-carbon",
+      "sourceName": "Gemini 4 Carbon",
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2
+    },
+    "google-gemini-4-helium": {
+      "sourceId": "google/gemini-helium",
+      "sourceName": "Gemini Helium",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075
+    },
+    "google-gemini-4-hydrogen": {
+      "sourceId": "google/gemini-4-hydrogen",
+      "sourceName": "Gemini 4 Hydrogen",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.075
+    },
+    "google-gemini-4-neon": {
+      "sourceId": "google/gemini-4-neon",
+      "sourceName": "Gemini 4 Neon",
+      "inputPerM": 3,
+      "outputPerM": 15,
+      "cacheReadPerM": 0.15
+    },
+    "google-gemma-2": {
+      "sourceId": "google/gemma-2-27b-it",
+      "sourceName": "Gemma 2 27B",
+      "inputPerM": 0.65,
+      "outputPerM": 0.65
+    },
+    "google-gemma-3": {
+      "sourceId": "google/gemma-3-4b-it",
+      "sourceName": "Gemma 3 4B",
+      "inputPerM": 0.05,
+      "outputPerM": 0.1,
+      "variants": [
+        {
+          "sourceId": "google/gemma-3-4b-it",
+          "sourceName": "Gemma 3 4B",
+          "inputPerM": 0.05,
+          "outputPerM": 0.1
+        },
+        {
+          "sourceId": "google/gemma-3-12b-it",
+          "sourceName": "Gemma 3 12B",
+          "inputPerM": 0.05,
+          "outputPerM": 0.15
+        },
+        {
+          "sourceId": "google/gemma-3-27b-it",
+          "sourceName": "Gemma 3 27B",
+          "inputPerM": 0.08,
+          "outputPerM": 0.16
+        }
+      ]
+    },
+    "google-gemma-4": {
+      "sourceId": "google/gemma-4-26b-a4b-it",
+      "sourceName": "Gemma 4 26B A4B",
+      "inputPerM": 0.0638,
+      "outputPerM": 0.1913,
+      "cacheReadPerM": 0.0319,
+      "variants": [
+        {
+          "sourceId": "google/gemma-4-26b-a4b-it",
+          "sourceName": "Gemma 4 26B A4B",
+          "inputPerM": 0.0638,
+          "outputPerM": 0.1913,
+          "cacheReadPerM": 0.0319
+        },
+        {
+          "sourceId": "google/gemma-4-31b-it",
+          "sourceName": "Gemma 4 31B",
+          "inputPerM": 0.2,
+          "outputPerM": 0.4
+        }
+      ]
+    },
+    "meta-llama-3-1": {
+      "sourceId": "meta-llama/llama-3.1-70b-instruct",
+      "sourceName": "Llama 3.1 70B Instruct",
+      "inputPerM": 0.72,
+      "outputPerM": 0.72,
+      "variants": [
+        {
+          "sourceId": "meta-llama/llama-3.1-70b-instruct",
+          "sourceName": "Llama 3.1 70B Instruct",
+          "inputPerM": 0.72,
+          "outputPerM": 0.72
+        },
+        {
+          "sourceId": "meta-llama/llama-3.1-8b-instruct",
+          "sourceName": "Llama 3.1 8B Instruct",
+          "inputPerM": 0.05,
+          "outputPerM": 0.08,
+          "cacheReadPerM": 0.025
+        }
+      ]
+    },
+    "meta-llama-3-2": {
+      "sourceId": "meta-llama/llama-3.2-3b-instruct",
+      "sourceName": "Llama 3.2 3B Instruct",
+      "inputPerM": 0.05,
+      "outputPerM": 0.33
+    },
+    "meta-llama-3-3": {
+      "sourceId": "meta-llama/llama-3.3-70b-instruct",
+      "sourceName": "Llama 3.3 70B Instruct",
+      "inputPerM": 0.59,
+      "outputPerM": 0.79,
+      "cacheReadPerM": 0.295
+    },
+    "meta-llama-4": {
+      "sourceId": "meta-llama/llama-4-maverick",
+      "sourceName": "Llama 4 Maverick",
+      "inputPerM": 0.35,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.17,
+      "variants": [
+        {
+          "sourceId": "meta-llama/llama-4-maverick",
+          "sourceName": "Llama 4 Maverick",
+          "inputPerM": 0.35,
+          "outputPerM": 1,
+          "cacheReadPerM": 0.17
+        },
+        {
+          "sourceId": "meta-llama/llama-4-scout",
+          "sourceName": "Llama 4 Scout",
+          "inputPerM": 0.1,
+          "outputPerM": 0.3
+        }
+      ]
+    },
+    "mistral-large-3": {
+      "sourceId": "mistralai/mistral-large-2512",
+      "sourceName": "Mistral Large 3 2512",
+      "inputPerM": 0.5,
+      "outputPerM": 1.5,
+      "cacheReadPerM": 0.05
+    },
+    "mistral-large-4": {
+      "sourceId": "mistralai/mistral-large-4-0",
+      "sourceName": "Mistral Large 4",
+      "inputPerM": 0.7,
+      "outputPerM": 2.1,
+      "cacheReadPerM": 0.07
+    },
+    "mistral-medium-3-5": {
+      "sourceId": "mistralai/mistral-medium-3-5",
+      "sourceName": "Mistral Medium 3.5",
+      "inputPerM": 1.5,
+      "outputPerM": 7.5
+    },
+    "mistral-nemo": {
+      "sourceId": "mistralai/mistral-nemo",
+      "sourceName": "Mistral Nemo",
+      "inputPerM": 0.029,
+      "outputPerM": 0.03
+    },
+    "mistral-pixtral-large": {
+      "sourceId": "mistralai/pixtral-large-2502",
+      "sourceName": "Pixtral Large 2502",
+      "inputPerM": 2,
+      "outputPerM": 6
+    },
+    "mistral-small-3": {
+      "sourceId": "mistralai/mistral-small-24b-instruct-2501",
+      "sourceName": "Mistral Small 3",
+      "inputPerM": 0.05,
+      "outputPerM": 0.08
+    },
+    "mistral-small-3-1": {
+      "sourceId": "mistralai/mistral-small-3.1-24b-instruct",
+      "sourceName": "Mistral Small 3.1 24B",
+      "inputPerM": 0.351,
+      "outputPerM": 0.555
+    },
+    "mistral-small-3-2": {
+      "sourceId": "mistralai/mistral-small-3.2-24b-instruct",
+      "sourceName": "Mistral Small 3.2 24B",
+      "inputPerM": 0.075,
+      "outputPerM": 0.2
+    },
+    "mistral-small-4": {
+      "sourceId": "mistralai/mistral-small-2603",
+      "sourceName": "Mistral Small 4",
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.015
+    },
+    "openai-gpt-4-1": {
+      "sourceId": "openai/gpt-4.1",
+      "sourceName": "GPT-4.1",
+      "inputPerM": 2,
+      "outputPerM": 8,
+      "cacheReadPerM": 0.5,
+      "variants": [
+        {
+          "sourceId": "openai/gpt-4.1",
+          "sourceName": "GPT-4.1",
+          "inputPerM": 2,
+          "outputPerM": 8,
+          "cacheReadPerM": 0.5
+        },
+        {
+          "sourceId": "openai/gpt-4.1-mini",
+          "sourceName": "GPT-4.1 Mini",
+          "inputPerM": 0.4,
+          "outputPerM": 1.6,
+          "cacheReadPerM": 0.1
+        },
+        {
+          "sourceId": "openai/gpt-4.1-nano",
+          "sourceName": "GPT-4.1 Nano",
+          "inputPerM": 0.1,
+          "outputPerM": 0.4,
+          "cacheReadPerM": 0.03
+        }
+      ]
+    },
+    "openai-gpt-4o": {
+      "sourceId": "openai/gpt-4o-2024-11-20",
+      "sourceName": "GPT-4o (2024-11-20)",
+      "inputPerM": 2.5,
+      "outputPerM": 10,
+      "cacheReadPerM": 1.25
+    },
+    "openai-gpt-4o-mini": {
+      "sourceId": "openai/gpt-4o-mini",
+      "sourceName": "GPT-4o-mini",
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.075
+    },
+    "openai-gpt-5": {
+      "sourceId": "openai/gpt-5",
+      "sourceName": "GPT-5",
+      "inputPerM": 1.25,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.125
+    },
+    "openai-gpt-5-1": {
+      "sourceId": "openai/gpt-5.1",
+      "sourceName": "GPT-5.1",
+      "inputPerM": 1.25,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.125
+    },
+    "openai-gpt-5-1-codex": {
+      "sourceId": "openai/gpt-5.1-codex",
+      "sourceName": "GPT-5.1-Codex",
+      "inputPerM": 1.25,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.13
+    },
+    "openai-gpt-5-1-codex-max": {
+      "sourceId": "openai/gpt-5.1-codex-max",
+      "sourceName": "GPT-5.1-Codex-Max",
+      "inputPerM": 1.25,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.125
+    },
+    "openai-gpt-5-2": {
+      "sourceId": "openai/gpt-5.2",
+      "sourceName": "GPT-5.2",
+      "inputPerM": 1.75,
+      "outputPerM": 14,
+      "cacheReadPerM": 0.175
+    },
+    "openai-gpt-5-2-codex": {
+      "sourceId": "openai/gpt-5.2-codex",
+      "sourceName": "GPT-5.2-Codex",
+      "inputPerM": 1.75,
+      "outputPerM": 14,
+      "cacheReadPerM": 0.175
+    },
+    "openai-gpt-5-3-codex": {
+      "sourceId": "openai/gpt-5.3-codex",
+      "sourceName": "GPT-5.3-Codex",
+      "inputPerM": 1.75,
+      "outputPerM": 14,
+      "cacheReadPerM": 0.175
+    },
+    "openai-gpt-5-4": {
+      "sourceId": "openai/gpt-5.4",
+      "sourceName": "GPT-5.4",
+      "inputPerM": 2.5,
+      "outputPerM": 15,
+      "cacheReadPerM": 0.25
+    },
+    "openai-gpt-5-4-mini": {
+      "sourceId": "openai/gpt-5.4-mini",
+      "sourceName": "GPT-5.4 Mini",
+      "inputPerM": 0.75,
+      "outputPerM": 4.5,
+      "cacheReadPerM": 0.075
+    },
+    "openai-gpt-5-5": {
+      "sourceId": "openai/gpt-5.5",
+      "sourceName": "GPT-5.5",
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5
+    },
+    "openai-gpt-5-6": {
+      "sourceId": "openai/gpt-5.6-sol",
+      "sourceName": "GPT-5.6 Sol",
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "cacheReadPerM": 0.5,
+      "variants": [
+        {
+          "sourceId": "openai/gpt-5.6-sol",
+          "sourceName": "GPT-5.6 Sol",
+          "inputPerM": 5,
+          "outputPerM": 30,
+          "cacheReadPerM": 0.5
+        },
+        {
+          "sourceId": "openai/gpt-5.6-terra",
+          "sourceName": "GPT-5.6 Terra",
+          "inputPerM": 2,
+          "outputPerM": 12,
+          "cacheReadPerM": 0.2
+        },
+        {
+          "sourceId": "openai/gpt-5.6-luna",
+          "sourceName": "GPT-5.6 Luna",
+          "inputPerM": 0.2,
+          "outputPerM": 1.2,
+          "cacheReadPerM": 0.02
+        }
+      ]
+    },
+    "openai-gpt-6-1-sol": {
+      "sourceId": "openai/gpt-6.1-sol",
+      "sourceName": "GPT-6.1 Sol",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.1
+    },
+    "openai-gpt-6-1-terra": {
+      "sourceId": "openai/gpt-6.1-terra",
+      "sourceName": "GPT-6.1 Terra",
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "cacheReadPerM": 0.05
+    },
+    "openai-gpt-6-2": {
+      "sourceId": "openai/gpt-6.2-astra",
+      "sourceName": "GPT-6.2 Astra",
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "cacheReadPerM": 0.4,
+      "variants": [
+        {
+          "sourceId": "openai/gpt-6.2-astra",
+          "sourceName": "GPT-6.2 Astra",
+          "inputPerM": 8,
+          "outputPerM": 40,
+          "cacheReadPerM": 0.4
+        },
+        {
+          "sourceId": "openai/gpt-6.2-sol",
+          "sourceName": "GPT-6.2 Sol",
+          "inputPerM": 2,
+          "outputPerM": 10,
+          "cacheReadPerM": 0.1
+        }
+      ]
+    },
+    "openai-gpt-6-3-astra": {
+      "sourceId": "openai/gpt-6.3-astra",
+      "sourceName": "GPT-6.3 Astra",
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "cacheReadPerM": 0.4
+    },
+    "openai-gpt-6-astra": {
+      "sourceId": "openai/gpt-6-astra",
+      "sourceName": "GPT-6 Astra",
+      "inputPerM": 10,
+      "outputPerM": 50,
+      "cacheReadPerM": 1
+    },
+    "openai-gpt-6-sol": {
+      "sourceId": "openai/gpt-6-sol",
+      "sourceName": "GPT-6 Sol",
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "cacheReadPerM": 0.2,
+      "variants": [
+        {
+          "sourceId": "openai/gpt-6-sol",
+          "sourceName": "GPT-6 Sol",
+          "inputPerM": 2,
+          "outputPerM": 10,
+          "cacheReadPerM": 0.2
+        },
+        {
+          "sourceId": "openai/gpt-6-luna",
+          "sourceName": "GPT-6 Luna",
+          "inputPerM": 0.1,
+          "outputPerM": 0.5,
+          "cacheReadPerM": 0.01
+        }
+      ]
+    },
+    "openai-gpt-oss": {
+      "sourceId": "openai/gpt-oss-120b",
+      "sourceName": "gpt-oss-120b",
+      "inputPerM": 0.037,
+      "outputPerM": 0.17,
+      "cacheReadPerM": 0.0185,
+      "variants": [
+        {
+          "sourceId": "openai/gpt-oss-120b",
+          "sourceName": "gpt-oss-120b",
+          "inputPerM": 0.037,
+          "outputPerM": 0.17,
+          "cacheReadPerM": 0.0185
+        },
+        {
+          "sourceId": "openai/gpt-oss-20b",
+          "sourceName": "gpt-oss-20b",
+          "inputPerM": 0.03,
+          "outputPerM": 0.13,
+          "cacheReadPerM": 0.03
+        }
+      ]
+    },
+    "qwen-2-5": {
+      "sourceId": "qwen/qwen-2.5-72b-instruct",
+      "sourceName": "Qwen2.5 72B Instruct",
+      "inputPerM": 0.36,
+      "outputPerM": 0.4
+    },
+    "qwen-2-5-vl": {
+      "sourceId": "qwen/qwen2.5-vl-72b-instruct",
+      "sourceName": "Qwen2.5 VL 72B Instruct",
+      "inputPerM": 0.8,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.4
+    },
+    "qwen-3": {
+      "sourceId": "qwen/qwen3-235b-a22b-2507",
+      "sourceName": "Qwen3 235B A22B Instruct 2507",
+      "inputPerM": 0.14,
+      "outputPerM": 0.8,
+      "cacheReadPerM": 0.05,
+      "variants": [
+        {
+          "sourceId": "qwen/qwen3-235b-a22b-2507",
+          "sourceName": "Qwen3 235B A22B Instruct 2507",
+          "inputPerM": 0.14,
+          "outputPerM": 0.8,
+          "cacheReadPerM": 0.05
+        },
+        {
+          "sourceId": "qwen/qwen3-32b",
+          "sourceName": "Qwen3 32B",
+          "inputPerM": 0.08,
+          "outputPerM": 0.28
+        }
+      ]
+    },
+    "qwen-3-5": {
+      "sourceId": "qwen/qwen3.5-397b-a17b",
+      "sourceName": "Qwen3.5 397B A17B",
+      "inputPerM": 0.45,
+      "outputPerM": 3,
+      "cacheReadPerM": 0.22
+    },
+    "qwen-3-5-medium": {
+      "sourceId": "qwen/qwen3.5-122b-a10b",
+      "sourceName": "Qwen3.5-122B-A10B",
+      "inputPerM": 0.26,
+      "outputPerM": 2.08,
+      "variants": [
+        {
+          "sourceId": "qwen/qwen3.5-122b-a10b",
+          "sourceName": "Qwen3.5-122B-A10B",
+          "inputPerM": 0.26,
+          "outputPerM": 2.08
+        },
+        {
+          "sourceId": "qwen/qwen3.5-35b-a3b",
+          "sourceName": "Qwen3.5-35B-A3B",
+          "inputPerM": 0.065,
+          "outputPerM": 0.75,
+          "cacheReadPerM": 0.0325
+        },
+        {
+          "sourceId": "qwen/qwen3.5-27b",
+          "sourceName": "Qwen3.5-27B",
+          "inputPerM": 0.26,
+          "outputPerM": 2.6
+        }
+      ]
+    },
+    "qwen-3-5-small": {
+      "sourceId": "qwen/qwen3.5-9b",
+      "sourceName": "Qwen3.5-9B",
+      "inputPerM": 0.081,
+      "outputPerM": 0.119,
+      "cacheReadPerM": 0.073
+    },
+    "qwen-3-6-27b": {
+      "sourceId": "qwen/qwen3.6-27b",
+      "sourceName": "Qwen3.6 27B",
+      "inputPerM": 0.45,
+      "outputPerM": 3.2,
+      "cacheReadPerM": 0.1
+    },
+    "qwen-3-6-35b": {
+      "sourceId": "qwen/qwen3.6-35b-a3b",
+      "sourceName": "Qwen3.6 35B A3B",
+      "inputPerM": 0.12,
+      "outputPerM": 0.9,
+      "cacheReadPerM": 0.108
+    },
+    "qwen-3-6-plus": {
+      "sourceId": "qwen/qwen3.6-plus",
+      "sourceName": "Qwen3.6 Plus",
+      "inputPerM": 0.325,
+      "outputPerM": 1.95
+    },
+    "qwen-3-7-max": {
+      "sourceId": "qwen/qwen3.7-max",
+      "sourceName": "Qwen3.7 Max",
+      "inputPerM": 1.475,
+      "outputPerM": 4.425,
+      "cacheReadPerM": 0.295
+    },
+    "qwen-3-7-plus": {
+      "sourceId": "qwen/qwen3.7-plus",
+      "sourceName": "Qwen3.7 Plus",
+      "inputPerM": 0.32,
+      "outputPerM": 1.28,
+      "cacheReadPerM": 0.064
+    },
+    "qwen-3-8-2-4t": {
+      "sourceId": "qwen/qwen3.8-2.4t-a95b",
+      "sourceName": "Qwen3.8 2.4T A95B",
+      "inputPerM": 2,
+      "outputPerM": 6,
+      "cacheReadPerM": 0.25
+    },
+    "qwen-3-8-27b": {
+      "sourceId": "qwen/qwen3.8-27b",
+      "sourceName": "Qwen3.8 27B",
+      "inputPerM": 0.06,
+      "outputPerM": 1.96,
+      "cacheReadPerM": 0.059
+    },
+    "qwen-3-8-flash": {
+      "sourceId": "qwen/qwen3.8-flash",
+      "sourceName": "Qwen3.8 Flash",
+      "inputPerM": 0.15,
+      "outputPerM": 0.47,
+      "cacheReadPerM": 0.016
+    },
+    "qwen-3-8-max": {
+      "sourceId": "qwen/qwen3.8-max-0902",
+      "sourceName": "Qwen3.8 Max (0902)",
+      "inputPerM": 2,
+      "outputPerM": 6,
+      "cacheReadPerM": 0.25
+    },
+    "qwen-3-8-omni-flash": {
+      "sourceId": "qwen/qwen3.8-omni-flash",
+      "sourceName": "Qwen3.8 Omni Flash",
+      "inputPerM": 0.15,
+      "outputPerM": 0.47,
+      "cacheReadPerM": 0.016
+    },
+    "qwen-3-coder": {
+      "sourceId": "qwen/qwen3-coder",
+      "sourceName": "Qwen3 Coder 480B A35B",
+      "inputPerM": 0.3,
+      "outputPerM": 1,
+      "cacheReadPerM": 0.1
+    },
+    "qwen-3-coder-next": {
+      "sourceId": "qwen/qwen3-coder-next",
+      "sourceName": "Qwen3 Coder Next",
+      "inputPerM": 0.12,
+      "outputPerM": 0.8,
+      "cacheReadPerM": 0.07
+    },
+    "qwen-3-next": {
+      "sourceId": "qwen/qwen3-next-80b-a3b-instruct",
+      "sourceName": "Qwen3 Next 80B A3B Instruct",
+      "inputPerM": 0.1,
+      "outputPerM": 1.1,
+      "cacheReadPerM": 0.07
+    },
+    "qwen-3-vl": {
+      "sourceId": "qwen/qwen3-vl-235b-a22b-instruct",
+      "sourceName": "Qwen3 VL 235B A22B Instruct",
+      "inputPerM": 0.21,
+      "outputPerM": 1.9,
+      "cacheReadPerM": 0.1,
+      "variants": [
+        {
+          "sourceId": "qwen/qwen3-vl-235b-a22b-instruct",
+          "sourceName": "Qwen3 VL 235B A22B Instruct",
+          "inputPerM": 0.21,
+          "outputPerM": 1.9,
+          "cacheReadPerM": 0.1
+        },
+        {
+          "sourceId": "qwen/qwen3-vl-30b-a3b-instruct",
+          "sourceName": "Qwen3 VL 30B A3B Instruct",
+          "inputPerM": 0.15,
+          "outputPerM": 0.6
+        },
+        {
+          "sourceId": "qwen/qwen3-vl-8b-instruct",
+          "sourceName": "Qwen3 VL 8B Instruct",
+          "inputPerM": 0.25,
+          "outputPerM": 0.75,
+          "cacheReadPerM": 0.12
+        }
+      ]
+    },
+    "qwen-qwen4-35b-a3b": {
+      "sourceId": "qwen/qwen4-35b-a3b",
+      "sourceName": "Qwen4 35B A3B",
+      "inputPerM": 0.02,
+      "outputPerM": 0.15
+    },
+    "qwen-qwen4-max": {
+      "sourceId": "qwen/qwen4-max",
+      "sourceName": "Qwen4 Max",
+      "inputPerM": 1.425,
+      "outputPerM": 4.275,
+      "cacheReadPerM": 0.0713
+    },
+    "xai-grok-4-20": {
+      "sourceId": "x-ai/grok-4.20",
+      "sourceName": "Grok 4.20",
+      "inputPerM": 1.25,
+      "outputPerM": 2.5,
+      "cacheReadPerM": 0.2
+    },
+    "xai-grok-4-3": {
+      "sourceId": "x-ai/grok-4.3",
+      "sourceName": "Grok 4.3",
+      "inputPerM": 1.25,
+      "outputPerM": 2.5,
+      "cacheReadPerM": 0.2
+    },
+    "xai-grok-4-5": {
+      "sourceId": "x-ai/grok-4.5",
+      "sourceName": "Grok 4.5",
+      "inputPerM": 2,
+      "outputPerM": 6,
+      "cacheReadPerM": 0.3
+    },
+    "xai-grok-4-6": {
+      "sourceId": "x-ai/grok-4.6",
+      "sourceName": "Grok 4.6",
+      "inputPerM": 2,
+      "outputPerM": 6,
+      "cacheReadPerM": 0.5
+    },
+    "xai-grok-4-7": {
+      "sourceId": "x-ai/grok-4.7",
+      "sourceName": "Grok 4.7",
+      "inputPerM": 2,
+      "outputPerM": 6,
+      "cacheReadPerM": 0.5
+    }
+  }
+}

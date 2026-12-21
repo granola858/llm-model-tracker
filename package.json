@@ -10,6 +10,7 @@
     "test": "node --experimental-strip-types --test \"tests/*.test.mjs\"",
     "fetch-news": "node scripts/fetch-news.mjs",
     "fetch-predictions": "node scripts/fetch-predictions.mjs",
+    "fetch-pricing": "node scripts/fetch-pricing.mjs",
     "fetch-models": "node scripts/fetch-models.mjs",
     "refresh-specs": "node scripts/refresh-specs.mjs",
     "validate-models": "node scripts/validate-models.mjs"

@@ -147,7 +147,7 @@ export const App: React.FC = () => {
   }, []);
 
   return (
-    <div className="flex min-h-dvh flex-col lg:h-dvh lg:overflow-hidden">
+    <div className="relative flex min-h-dvh flex-col lg:h-dvh lg:overflow-hidden">
       <a href="#main-content" className="skip-link">
         跳至主內容
       </a>

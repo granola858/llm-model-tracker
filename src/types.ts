@@ -65,3 +65,30 @@ export interface PredictionsPayload {
   lastUpdated: string;
   items: Prediction[];
 }
+
+export interface ModelPriceEntry {
+  sourceId: string;
+  sourceName: string;
+  /** 每百萬 input tokens 價格（美元） */
+  inputPerM: number;
+  /** 每百萬 output tokens 價格（美元） */
+  outputPerM: number;
+  /** 每百萬 cache read tokens 價格（美元，若來源有提供） */
+  cacheReadPerM?: number;
+}
+
+/** 來自 OpenRouter API 的 API 定價（美元 / 百萬 tokens），由 scripts/fetch-pricing.mjs 每日檢查更新 */
+export interface ModelPricing extends ModelPriceEntry {
+  /** 一筆資料含多個子模型時（例如 GPT-6.2 Astra / Sol）列出各自價格 */
+  variants?: ModelPriceEntry[];
+}
+
+export interface PricingPayload {
+  lastUpdated: string;
+  source: string;
+  currency: 'USD';
+  unit: 'per_1m_tokens';
+  matchedCount: number;
+  totalModels: number;
+  prices: Record<string, ModelPricing>;
+}

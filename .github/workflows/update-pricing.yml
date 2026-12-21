@@ -1,0 +1,61 @@
+name: Daily Check Model Pricing
+
+on:
+  # 每天台灣時間 06:30（UTC 22:30）檢查一次 OpenRouter API 定價是否有變動
+  schedule:
+    - cron: '30 22 * * *'
+  workflow_dispatch:
+
+# 預設不給權限，每個 job 只拿自己需要的。
+# 只跑 repo 自己的零依賴腳本 scripts/fetch-pricing.mjs，不裝 npm 套件。
+permissions: {}
+
+concurrency:
+  group: 'update-pricing'
+  cancel-in-progress: false
+
+jobs:
+  update-pricing:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.fetch.outputs.changed }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+
+      - name: Fetch latest model pricing into public/data/pricing.json
+        id: fetch
+        run: npm run fetch-pricing
+
+      - name: Commit updated pricing back to repository (if changed)
+        if: steps.fetch.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/pricing.json
+          if git diff --staged --quiet; then
+            echo "No pricing changes to commit."
+          else
+            git commit -m "chore(data): 自動更新模型 API 定價 [skip ci]"
+            git push
+          fi
+
+  # 價格確實有變動並 push 後，立刻觸發建置與部署到 GitHub Pages
+  deploy:
+    needs: update-pricing
+    if: needs.update-pricing.outputs.changed == 'true'
+    uses: ./.github/workflows/update-news-and-deploy.yml
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
