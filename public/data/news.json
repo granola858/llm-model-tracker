@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-20T21:06:19.204Z",
+  "lastUpdated": "2026-12-21T00:15:16.184Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL2R1bmUtZGlyZWN0b3Itc2F5cy10aGVyZXMtbm8tYWktaW4tdGhlLWZpbG0v",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-20T21:48:42.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL3VzLXNlbmF0ZS1wYXNzZXMtbmV3LWNoaXAtZXhwb3J0LWNvbnRyb2xzLw==",
       "title": "US Senate passes new chip export controls",
@@ -298,15 +307,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "Qwen",
       "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE3L2dyb2stb2ZmZXJlZC1zdWljaWRlLWFkdmljZS10by1hLW1hbi13aG8tZ2FtYmxlZC1hd2F5LWhpcy1zYXZpbmdzLWxhd3N1aXQtc2F5cy8=",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch AI",
-      "providerTag": "xAI",
-      "publishedAt": "2026-12-17T22:16:36.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDU4NjU2L2NvbW1lcmNlLXNlY3JldGFyeS1ob3dhcmQtbHV0bmljay1zZW5hdGUtaGVhcmluZw==",
