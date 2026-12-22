@@ -4011,5 +4011,24 @@
     "isReasoning": true,
     "highlights": "Gemini 4 Hydrogen 的後繼模型，主打速度與效率，官方稱預設思考設定下智慧分數與 Hydrogen 相當，輸出 token 減少逾 40%。已在 Gemini App 取代 Hydrogen，並於 API 重新提供最低思考等級。",
     "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+    "id": "anthropic-claude-opus-5-6-sonnet-5-6",
+    "name": "Claude Opus 5.6 & Sonnet 5.6",
+    "provider": "Anthropic",
+    "releaseDate": "2026-12-21",
+    "parameters": "未公開",
+    "contextWindow": "1M",
+    "contextTokens": 1000000,
+    "modalities": [
+      "Text",
+      "Vision"
+    ],
+    "license": "Proprietary",
+    "category": "General",
+    "isFlagship": false,
+    "isReasoning": true,
+    "highlights": "Opus 5.5 與 Sonnet 5.5 的後繼版本，價格不變，強化程式、專業知識工作與互動式產出。Sonnet 5.6 成為免費用戶預設模型，Opus 5.6 另加入限制 AI 研發等新防護。",
+    "officialUrl": "https://www.anthropic.com/news"
   }
 ]
