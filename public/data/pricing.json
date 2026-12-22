@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-21T22:31:36.841Z",
+  "lastUpdated": "2026-12-22T22:31:51.052Z",
   "source": "OpenRouter",
   "currency": "USD",
   "unit": "per_1m_tokens",
   "matchedCount": 105,
-  "totalModels": 208,
+  "totalModels": 209,
   "prices": {
     "anthropic-claude-fable-5": {
       "sourceId": "anthropic/claude-fable-5",
@@ -198,15 +198,15 @@
     "deepseek-v4": {
       "sourceId": "deepseek/deepseek-v4-pro",
       "sourceName": "DeepSeek V4 Pro 0423",
-      "inputPerM": 0.7251,
-      "outputPerM": 1.5099,
+      "inputPerM": 0.6913,
+      "outputPerM": 1.5451,
       "cacheReadPerM": 0.21,
       "variants": [
         {
           "sourceId": "deepseek/deepseek-v4-pro",
           "sourceName": "DeepSeek V4 Pro 0423",
-          "inputPerM": 0.7251,
-          "outputPerM": 1.5099,
+          "inputPerM": 0.6913,
+          "outputPerM": 1.5451,
           "cacheReadPerM": 0.21
         },
         {
@@ -235,9 +235,9 @@
     "deepseek-v4-1-flash-1214": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1214",
       "sourceName": "DeepSeek V4.1 Flash 1214",
-      "inputPerM": 0.034,
+      "inputPerM": 0.15,
       "outputPerM": 0.6,
-      "cacheReadPerM": 0.0165
+      "cacheReadPerM": 0.003
     },
     "deepseek-v4-flash-0731": {
       "sourceId": "deepseek/deepseek-v4-flash-0731",
@@ -362,14 +362,16 @@
     "google-gemma-3": {
       "sourceId": "google/gemma-3-4b-it",
       "sourceName": "Gemma 3 4B",
-      "inputPerM": 0.05,
-      "outputPerM": 0.1,
+      "inputPerM": 0.04,
+      "outputPerM": 0.05,
+      "cacheReadPerM": 0.02,
       "variants": [
         {
           "sourceId": "google/gemma-3-4b-it",
           "sourceName": "Gemma 3 4B",
-          "inputPerM": 0.05,
-          "outputPerM": 0.1
+          "inputPerM": 0.04,
+          "outputPerM": 0.05,
+          "cacheReadPerM": 0.02
         },
         {
           "sourceId": "google/gemma-3-12b-it",
@@ -381,7 +383,8 @@
           "sourceId": "google/gemma-3-27b-it",
           "sourceName": "Gemma 3 27B",
           "inputPerM": 0.08,
-          "outputPerM": 0.16
+          "outputPerM": 0.45,
+          "cacheReadPerM": 0.04
         }
       ]
     },
@@ -741,16 +744,14 @@
     "openai-gpt-oss": {
       "sourceId": "openai/gpt-oss-120b",
       "sourceName": "gpt-oss-120b",
-      "inputPerM": 0.037,
-      "outputPerM": 0.17,
-      "cacheReadPerM": 0.0185,
+      "inputPerM": 0.09,
+      "outputPerM": 0.36,
       "variants": [
         {
           "sourceId": "openai/gpt-oss-120b",
           "sourceName": "gpt-oss-120b",
-          "inputPerM": 0.037,
-          "outputPerM": 0.17,
-          "cacheReadPerM": 0.0185
+          "inputPerM": 0.09,
+          "outputPerM": 0.36
         },
         {
           "sourceId": "openai/gpt-oss-20b",
@@ -833,9 +834,9 @@
     "qwen-3-5-small": {
       "sourceId": "qwen/qwen3.5-9b",
       "sourceName": "Qwen3.5-9B",
-      "inputPerM": 0.073,
-      "outputPerM": 0.108,
-      "cacheReadPerM": 0.066
+      "inputPerM": 0.085,
+      "outputPerM": 0.125,
+      "cacheReadPerM": 0.0765
     },
     "qwen-3-6-27b": {
       "sourceId": "qwen/qwen3.6-27b",
