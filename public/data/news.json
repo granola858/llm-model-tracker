@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-22T12:07:54.332Z",
+  "lastUpdated": "2026-12-22T15:06:29.151Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIyL2FyZS13ZS1pbi10aGUtbWlkZGxlLW9mLXRoZS1uZXh0LWNyeXB0by13YXIv",
+      "title": "Are we in the middle of the next crypto war?",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIyL2luZGlhbi1ub25wcm9maXQtYXNrcy1jb21wZXRpdGlvbi1yZWd1bGF0b3ItdG8tYmxvY2stbXVzZS1vbi13aGF0c2FwcC11bmxlc3Mtcml2YWwtYWktYXNzaXN0YW50cy1hcmUtYWxsb3dlZC8=",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-22T13:33:18.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MDkwNy9nb29nbGUtYWRtaXRzLWFpLXJlZHVjaW5nLXNlYXJjaC10cmFmZmljLXdlYnNpdGVz",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot...",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-22T13:27:18.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MDgyMi9tZXRhLW11c2UtYWdlbnQtbmV0d29yay1zaGFyZWQtc3BhY2Vz",
       "title": "Meta Muses can now talk to each other",
@@ -10,6 +37,15 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-22T10:41:22.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L29wZW5pbmctYW4tb3BlbmFpLW9mZmljZS1pbi1jYW5hZGE=",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-22T00:00:00.000Z"
     },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDYwNjgwL2NvbmdyZXNzLWNoaXAtZXhwb3J0LWNvbnRyb2xzLW52aWRpYQ==",
@@ -183,15 +219,6 @@
       "publishedAt": "2026-12-21T14:52:36.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL29wZW5haS10aGlua3MtcGVycGxleGl0eS1jb3VsZC1oZWxwLXB1dC1hLXNwZWVkLWxpbWl0LW9uLWFpLXJlc2VhcmNoZXJzLXNlZS1zb21lLWJsaW5kLXNwb3RzLw==",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-21T14:34:10.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3ZveWFnZXI=",
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
@@ -255,15 +282,6 @@
       "publishedAt": "2026-12-21T02:03:04.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIwL2luLWluZGlhLWFzdHJvbG9neS1hcHBzLWhhdmUtb3ZlcnRha2VuLWRhdGluZy1hcHBzLXdpdGgtYS1ib29zdC1mcm9tLWFpLw==",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-21T01:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaGViYmlhLWdwdC02LTMtYXN0cmE=",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
@@ -298,15 +316,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-19T15:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2VudGVydGFpbm1lbnQvMTA1OTQ1My9ndGEtNi1haS1lcGljLWdhbWVz",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge techn...",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-19T14:00:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9tb20tc3Vlcy1nb29nbGUtc2F5cy1nZW1pbmktdXJnZWQtdGVlbi1kYXVnaHRlci10by1ydW4tYXdheS8=",
@@ -381,24 +390,6 @@
       "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2Zhc3Rlci1pbmZlcmVuY2Utd2l0aC1ldGNoZWQ=",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvcW9kbw==",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvYWJ1bmRhbmNlLXdlYWx0aC1jb3Vuc2Vsb3Jz",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
@@ -412,6 +403,15 @@
       "title": "Market beyond your means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2Zhc3Rlci1pbmZlcmVuY2Utd2l0aC1ldGNoZWQ=",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-18T00:00:00.000Z"
