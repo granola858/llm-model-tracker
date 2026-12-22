@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T00:35:39.926Z",
+  "lastUpdated": "2026-12-22T03:06:49.346Z",
   "totalSources": 7,
   "items": [
     {
@@ -255,6 +255,15 @@
       "publishedAt": "2026-12-21T01:00:00.000Z"
     },
     {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaGViYmlhLWdwdC02LTMtYXN0cmE=",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTItY3liZXI=",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -372,10 +381,10 @@
       "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21hcmtldC1iZXlvbmQteW91ci1tZWFucw==",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2Zhc3Rlci1pbmZlcmVuY2Utd2l0aC1ldGNoZWQ=",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -390,19 +399,19 @@
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2Zhc3Rlci1pbmZlcmVuY2Utd2l0aC1ldGNoZWQ=",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvYWJ1bmRhbmNlLXdlYWx0aC1jb3Vuc2Vsb3Jz",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvYWJ1bmRhbmNlLXdlYWx0aC1jb3Vuc2Vsb3Jz",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L21hcmtldC1iZXlvbmQteW91ci1tZWFucw==",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-18T00:00:00.000Z"
@@ -451,15 +460,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-17T17:52:43.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2dsb2JhbC1wb3N0LWVsZWN0aW9uLXJlcG9ydA==",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
     },
     {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2hlYWx0aC9lbWJlZGRpbmdnZW1tYS1iaW9tZWQv",
