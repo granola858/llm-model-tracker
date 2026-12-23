@@ -1,11 +1,20 @@
 {
-  "lastUpdated": "2026-12-23T21:05:22.837Z",
+  "lastUpdated": "2026-12-23T22:31:52.159Z",
   "totalSources": 7,
   "items": [
     {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIzL3NhbS1hbHRtYW4tcHJvcG9zZXMtYS1uZXctZmVkZXJhbC1hZ2VuY3ktc2F5cy1haS1zYWZldHktcmVxdWlyZXMtdGhlLWF0dGVudGlvbi1vZi10aGUtZmVkZXJhbC1nb3Zlcm5tZW50Lw==",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-23T22:19:38.000Z"
+    },
+    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIzL2luc2lkZS1hbnRocm9waWMtYWktYWdlbnRzLXJ1bi10aGUtc2hvdy1hbmQtaHVtYW5zLXRyeS10by1jYXRjaC11cC8=",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the fr...",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f...",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "source": "TechCrunch AI",
       "providerTag": "Anthropic",
@@ -289,15 +298,6 @@
       "source": "TechCrunch AI",
       "providerTag": "Google",
       "publishedAt": "2026-12-21T20:14:47.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL2FudGhyb3BpYy1yZWxlYXNlcy1uZXctc29ubmV0LWFuZC1vcHVzLW1vZGVscy13aXRoLWVuaGFuY2VkLTNkLXNraWxscy8=",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-21T19:30:00.000Z"
     },
     {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL0xpcXVpZEFJL2xmbTMtZGZsYXNoMg==",
