@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T22:32:08.056Z",
+  "lastUpdated": "2026-12-23T00:14:24.627Z",
   "items": [
     {
       "provider": "OpenAI",
@@ -38,7 +38,7 @@
       "name": "Grok 4.8+",
       "date": "2026-12-31",
       "precision": "near",
-      "probability": 0.675,
+      "probability": 0.715,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {

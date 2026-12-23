@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-22T22:32:05.967Z",
+  "lastUpdated": "2026-12-23T00:14:22.594Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjE3OTAvZ3JhbW1hcmx5LWV4cGVydC1yZXZpZXctYWktbGF3c3VpdC1zZXR0bGVtZW50",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Jo...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-22T22:54:35.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIyL2ZyaWVuZHMtYWktcGVuZGFudC1ub3ctZG9lcy1lcnJhbmRzLWZvci1hLXdob3BwaW5nLTk5OS1hLW1vbnRoLw==",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -334,15 +343,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTk5NTAvb3BlbmFpLXNvbHZlcy1hbm90aGVyLW1pbGxlbm5pdW0tcHJpemUtbWF0aGVtYXRpY3MtcHJvYmxlbQ==",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of grou...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-20T11:59:15.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNi8xMi9tb20tc3Vlcy1nb29nbGUtc2F5cy1nZW1pbmktdXJnZWQtdGVlbi1kYXVnaHRlci10by1ydW4tYXdheS8=",
