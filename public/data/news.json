@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-23T12:08:06.438Z",
+  "lastUpdated": "2026-12-23T15:05:49.191Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjE5NjgvZnJpZW5kLWFpLXBlbmRhbnQtOTk5",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is sett...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-23T14:03:21.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MTE1NS9tZXRhLWdsYXNzbGlnaHRpbmctcHJpdmFjeS1ieXN0YW5kZXItZmFjaWFsLWF1ZGlvLXJlZGFjdGlvbi1zbWFydC1nbGFzc2Vz",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from ...",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-23T12:30:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2ZlYXR1cmVzLzEwNTUxMzkvbm8taHVtYW4taW4tdGhlLWxvb3A=",
       "title": "No human in the loop",
@@ -273,30 +291,12 @@
       "publishedAt": "2026-12-21T16:00:00.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvZGNhc3QvMTA1OTU1NC9kZWNvZGVyLW1haWxiYWctYWktYmFja2xhc2gtYmlsbC1nYXRlcy1jbG91ZGZsYXJlLWplbnNlbi1odWFuZy1vcGVuYWktYW50aHJvcGlj",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of c...",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-21T15:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3ZveWFnZXI=",
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "url": "https://openai.com/index/voyager",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
-      "publishedAt": "2026-12-21T14:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MDA5Ni9hbWF6b24tc2hvcHBpbmctaW5zdGluY3QtYWktYWdlbnQtaW50ZWdyYXRpb24=",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh...",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "The Verge AI",
-      "providerTag": "General",
       "publishedAt": "2026-12-21T14:00:00.000Z"
     },
     {
