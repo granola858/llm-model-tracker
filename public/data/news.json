@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-24T12:08:14.425Z",
+  "lastUpdated": "2026-12-24T15:05:39.251Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjI2ODMvbWV0YS1lbnRyZXByZW5ldXItbGF3c3VpdC11bnJlZGFjdGVkLXF1b3Rlcw==",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-24T13:08:03.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3NjaWVuY2UvMTA1ODEyNC9zcGFjZXgtb3JiaXRhbC1kYXRhLWNlbnRlcnMtc3Rhcm1pbmQtYXN0cm9ub215LW5pZ2h0LXNreQ==",
       "title": "The night sky is not your server farm",
@@ -181,15 +190,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-22T20:43:51.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjEzNDQvbWF0aGVtYXRpY2lhbnMtY2hhbGxlbmdlLW9wZW5haS10by1zaG93LXJlY2VpcHRzLW1pbGxlbm5pdW0tcHJpemU=",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner ...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-22T19:43:10.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2NoYXRncHQtZmluYW5jaWFsLXNlcnZpY2VzLXVwZGF0ZXM=",
