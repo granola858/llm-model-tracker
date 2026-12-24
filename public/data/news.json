@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:13:55.241Z",
+  "lastUpdated": "2026-12-24T03:07:09.544Z",
   "totalSources": 7,
   "items": [
     {
@@ -115,6 +115,15 @@
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3N1cnByaXNpbmctYWdlbnQtYmVoYXZpb3ItaW4tZWltMQ==",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-23T00:00:00.000Z"
@@ -363,19 +372,19 @@
       "publishedAt": "2026-12-21T05:44:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTItY3liZXI=",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaGViYmlhLWdwdC02LTMtYXN0cmE=",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-21T00:00:00.000Z"
     },
     {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvaGViYmlhLWdwdC02LTMtYXN0cmE=",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTItY3liZXI=",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-21T00:00:00.000Z"
@@ -439,15 +448,6 @@
       "title": "How we built Intelligent UI in ChatGPT",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI News",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC1saXZlLTEtMg==",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-18T08:00:00.000Z"
