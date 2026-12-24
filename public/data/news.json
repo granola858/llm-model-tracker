@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-24T09:06:22.674Z",
+  "lastUpdated": "2026-12-24T12:08:14.425Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3NjaWVuY2UvMTA1ODEyNC9zcGFjZXgtb3JiaXRhbC1kYXRhLWNlbnRlcnMtc3Rhcm1pbmQtYXN0cm9ub215LW5pZ2h0LXNreQ==",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l...",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-24T12:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjI2NDAvb3BlbmFpLWVpbS0xLW1vZGVsLXRlc3Rpbmctc2VjdXJpdHktaW5jaWRlbnQ=",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-24T10:50:37.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIzL3NhbS1hbHRtYW4tcHJvcG9zZXMtYS1uZXctZmVkZXJhbC1hZ2VuY3ktc2F5cy1haS1zYWZldHktcmVxdWlyZXMtdGhlLWF0dGVudGlvbi1vZi10aGUtZmVkZXJhbC1nb3Zlcm5tZW50Lw==",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -228,15 +246,6 @@
       "publishedAt": "2026-12-22T13:33:18.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MDkwNy9nb29nbGUtYWRtaXRzLWFpLXJlZHVjaW5nLXNlYXJjaC10cmFmZmljLXdlYnNpdGVz",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot...",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-22T13:27:18.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L29wZW5haS1zYWZldHktY2FzZXMtdXBkYXRl",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -244,15 +253,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MDgyMi9tZXRhLW11c2UtYWdlbnQtbmV0d29yay1zaGFyZWQtc3BhY2Vz",
-      "title": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag...",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-22T10:41:22.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L29wZW5pbmctYW4tb3BlbmFpLW9mZmljZS1pbi1jYW5hZGE=",
