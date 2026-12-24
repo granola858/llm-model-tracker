@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-24T18:06:46.894Z",
+  "lastUpdated": "2026-12-24T21:05:14.716Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjI2OTIvcmFiYml0LXIxLXJlYmlydGgtb3MzLXNvZnR3YXJlLXVwZGF0ZQ==",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-24T18:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI0L3doeS10ZWNoLW1hZGUtdXMtZmVlbC1pbnNhbmUtdGhpcy15ZWFyLw==",
       "title": "Why tech made us feel insane this year",
@@ -181,15 +190,6 @@
       "source": "OpenAI News",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjE3OTAvZ3JhbW1hcmx5LWV4cGVydC1yZXZpZXctYWktbGF3c3VpdC1zZXR0bGVtZW50",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Jo...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-22T22:54:35.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIyL2ZyaWVuZHMtYWktcGVuZGFudC1ub3ctZG9lcy1lcnJhbmRzLWZvci1hLXdob3BwaW5nLTk5OS1hLW1vbnRoLw==",
