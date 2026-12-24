@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-24T15:05:39.251Z",
+  "lastUpdated": "2026-12-24T18:06:46.894Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI0L3doeS10ZWNoLW1hZGUtdXMtZmVlbC1pbnNhbmUtdGhpcy15ZWFyLw==",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-24T16:01:28.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI0L3BvcHVsYXItdG8tZG8tYXBwLXRoaW5ncy1ub3ctd29ya3Mtd2l0aC1jaGF0Z3B0LWFuZC1jbGF1ZGUv",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjI2ODMvbWV0YS1lbnRyZXByZW5ldXItbGF3c3VpdC11bnJlZGFjdGVkLXF1b3Rlcw==",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -264,15 +282,6 @@
       "publishedAt": "2026-12-22T00:00:00.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL21pY3Jvc29mdC1jZW8tYmxhc3RzLWFpLWxhYnMtZm9yLWNyZWF0aW5nLWEtY3liZXJzZWN1cml0eS1jcmlzZXMtdGhlbi1jYXNoaW5nLWluLW9uLWl0Lw==",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-21T21:55:48.000Z"
-    },
-    {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi92aWJlLWNvZGVycy10YWtlLW9uLXN0cmF2YXMtODAteWVhci1pbi1zcG9ydC1wYXl3YWxsLw==",
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "summary": "Developers are turning free data export into shareable cards.",
@@ -280,15 +289,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-21T21:44:38.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIxL29wZW5haS1pcy1sb29zZW5pbmctcmVzdHJpY3Rpb25zLW9uLWl0cy1tb2RlbHMtZm9yLWN5YmVyc2VjdXJpdHktcHJvcy8=",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-21T21:35:40.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi93aGVuLWFpLWNhbi1vdXR0aGluay11cy13aGF0LXN0aWxsLW1ha2VzLWh1bWFucy1zcGVjaWFsLw==",
