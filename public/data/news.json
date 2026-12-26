@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-26T21:04:34.903Z",
+  "lastUpdated": "2026-12-26T22:31:35.939Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI2L25vcnRoLWtvcmVhbi1jcnlwdG8taGFja3MtYXJlLXJlcG9ydGVkbHktcG93ZXJlZC1ieS1haS1hbmQtc29jaWFsLWVuZ2luZWVyaW5nLw==",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-26T21:30:32.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI2L3N0dWR5LWZpbmRzLWFpLWNoYXRib3RzLWFiYW5kb24tc2FmZS1tZWRpY2FsLWFkdmljZS13aGVuLXVzZXJzLXB1c2gtYmFjay8=",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -253,15 +262,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-22T17:20:26.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIyL2NvZ25pdGlvbi1icmluZ3MtaXRzLWFpLWNvZGluZy1hZ2VudC1kZXZpbi10by1pcGhvbmUtYW5kLWlwYWQv",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-22T16:41:50.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L29wZW5haS1zYWZldHktY2FzZXMtdXBkYXRl",
