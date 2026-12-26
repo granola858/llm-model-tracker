@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T15:04:51.598Z",
+  "lastUpdated": "2026-12-26T18:06:27.690Z",
   "totalSources": 7,
   "items": [
     {
@@ -327,15 +327,6 @@
       "publishedAt": "2026-12-21T17:08:49.000Z"
     },
     {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2dvb2dsZS1haS10aXBzLTIwMjYv",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\">Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemin...",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-21T16:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L3ZveWFnZXI=",
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
@@ -426,15 +417,6 @@
       "publishedAt": "2026-12-18T16:33:45.000Z"
     },
     {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpLzIwMjYtZ29vZ2xlLXllYXItaW4tcmV2aWV3Lw==",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve probl...",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-18T16:00:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2h1bWFuLW92ZXJzaWdodC1vZi1haS1yZXNlYXJjaA==",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -480,33 +462,6 @@
       "publishedAt": "2026-12-17T17:52:43.000Z"
     },
     {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2hlYWx0aC9lbWJlZGRpbmdnZW1tYS1iaW9tZWQv",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-...",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9nb29nbGUtZmluYW5jZS1pb3MtYXBwLw==",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time da...",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2FpLWNyZWF0aXZpdHktYXJ0aXN0cy1sZXNzb25zLTIwMjYv",
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are...",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-17T14:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL21hcHBpbmctZXZhbHVhdGlvbi1lY29zeXN0ZW0=",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "summary": "點擊閱讀完整原文報導。",
@@ -525,15 +480,6 @@
       "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dlbWluaS1tb2RlbHMvZ2VtaW5pLXRpdGFuaXVtLWZyb250aWVyLWN5YmVyLWRlZmVuc2Uv",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\">Gemini Titanium is our frontier cybersecurity model with state-of-the-art performanc...",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-16T16:00:00.000Z"
-    },
-    {
       "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2h1Z2dpbmdmYWNlL2h1Z2dpbmctZmFjZS1tZW1vLXNlcmllcy1zZWN1cml0eQ==",
       "title": "Hugging Face Memo Series",
       "summary": "點擊閱讀完整原文報導。",
@@ -541,6 +487,42 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-16T12:20:44.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3Rva2VuaXplcnMtdjEtcmVsZWFzZQ==",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL011bHRpdmVyc2VDb21wdXRpbmdDQUkvYXNoLW9uLWEtcmVhbC1yb2JvdC1hcm0=",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T15:47:52.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2libS1yZXNlYXJjaC9yYWQtdGZt",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T15:13:08.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2RpZmZ1c2Vyc2pz",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
     }
   ]
 }
