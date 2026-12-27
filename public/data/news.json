@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-27T15:04:44.435Z",
+  "lastUpdated": "2026-12-27T18:06:24.743Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI3L2FzaWEtcGFjaWZpYy1lbmRzLTIwMjYtb24taGlnaC1jeWJlci1hbGVydC8=",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-27T17:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI2L25vcnRoLWtvcmVhbi1jcnlwdG8taGFja3MtYXJlLXJlcG9ydGVkbHktcG93ZXJlZC1ieS1haS1hbmQtc29jaWFsLWVuZ2luZWVyaW5nLw==",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -235,15 +244,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-22T21:13:30.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIyL2FpLWFnZW50cy1hcmUtYXNraW5nLXF1ZXN0aW9ucy1hYm91dC10aGVpci1jb25zY2lvdXNuZXNzLw==",
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-22T20:43:51.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2NoYXRncHQtZmluYW5jaWFsLXNlcnZpY2VzLXVwZGF0ZXM=",
