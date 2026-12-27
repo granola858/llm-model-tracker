@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T22:31:37.759Z",
+  "lastUpdated": "2026-12-27T00:15:15.410Z",
   "items": [
     {
       "provider": "OpenAI",
@@ -30,7 +30,7 @@
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.325,
+      "probability": 0.315,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
@@ -46,7 +46,7 @@
       "name": "DeepSeek Pro",
       "date": "2026-12-31",
       "precision": "after",
-      "probability": 0.0665,
+      "probability": 0.059,
       "url": "https://polymarket.com/event/next-deepseek-pro-released-byptptpt"
     }
   ]
