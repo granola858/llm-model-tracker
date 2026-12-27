@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T22:31:22.904Z",
+  "lastUpdated": "2026-12-27T22:31:12.021Z",
   "source": "OpenRouter",
   "currency": "USD",
   "unit": "per_1m_tokens",
@@ -228,9 +228,9 @@
     "deepseek-v4-1-flash-1017": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1017",
       "sourceName": "DeepSeek V4.1 Flash 1017",
-      "inputPerM": 0.04,
-      "outputPerM": 0.3,
-      "cacheReadPerM": 0.0111
+      "inputPerM": 0.098,
+      "outputPerM": 0.294,
+      "cacheReadPerM": 0.0029
     },
     "deepseek-v4-1-flash-1214": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1214",
@@ -381,7 +381,8 @@
           "sourceId": "google/gemma-3-27b-it",
           "sourceName": "Gemma 3 27B",
           "inputPerM": 0.08,
-          "outputPerM": 0.16
+          "outputPerM": 0.45,
+          "cacheReadPerM": 0.04
         }
       ]
     },
@@ -467,8 +468,7 @@
       "sourceId": "mistralai/mistral-large-2512",
       "sourceName": "Mistral Large 3 2512",
       "inputPerM": 0.5,
-      "outputPerM": 1.5,
-      "cacheReadPerM": 0.05
+      "outputPerM": 1.5
     },
     "mistral-large-4": {
       "sourceId": "mistralai/mistral-large-4-0",
@@ -880,9 +880,9 @@
     "qwen-3-8-27b": {
       "sourceId": "qwen/qwen3.8-27b",
       "sourceName": "Qwen3.8 27B",
-      "inputPerM": 0.06,
-      "outputPerM": 1.96,
-      "cacheReadPerM": 0.059
+      "inputPerM": 0.04,
+      "outputPerM": 2.3,
+      "cacheReadPerM": 0.02
     },
     "qwen-3-8-flash": {
       "sourceId": "qwen/qwen3.8-flash",
