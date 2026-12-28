@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-28T12:08:29.340Z",
+  "lastUpdated": "2026-12-28T15:06:18.449Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMi8yMDI2LXdhcy10aGUteWVhci10aGF0LWFpLWNoYW5nZWQtc2VjdXJpdHktZm9yZXZlci8=",
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-28T13:00:38.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjIxNjkvZ21haWwtYWktaW5ib3gtbWV0YS1tdXNlLWNoYXRncHQtZG90cy1hZ2VudHM=",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-28T13:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MjAyMy9wYW5ncmFtLWFpLXdyaXRpbmctMjAyNg==",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c...",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-28T12:30:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjEwMTIvYWktcmFjZS1ydXNoLW9wZW5haS1hbnRocm9waWMtd2lu",
       "title": "The AI race to where?",
@@ -210,24 +237,6 @@
       "publishedAt": "2026-12-23T15:13:22.000Z"
     },
     {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjE5NjgvZnJpZW5kLWFpLXBlbmRhbnQtOTk5",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is sett...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-23T14:03:21.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MTE1NS9tZXRhLWdsYXNzbGlnaHRpbmctcHJpdmFjeS1ieXN0YW5kZXItZmFjaWFsLWF1ZGlvLXJlZGFjdGlvbi1zbWFydC1nbGFzc2Vz",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from ...",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-23T12:30:00.000Z"
-    },
-    {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2FuaW1hdGluZy13b3JsZHM=",
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
@@ -415,15 +424,6 @@
       "source": "Ars Technica AI",
       "providerTag": "Anthropic",
       "publishedAt": "2026-12-18T17:00:22.000Z"
-    },
-    {
-      "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9nb29nbGUtZHJvcHMtYWktdmVyc2lvbi1udW1iZXJzLWFubm91bmNlcy1nZW1pbmktaGVsaXVtLWFzLW5ldy1saWdodHdlaWdodC1vcHRpb24v",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-18T16:33:45.000Z"
     },
     {
       "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpLzIwMjYtZ29vZ2xlLXllYXItaW4tcmV2aWV3Lw==",
