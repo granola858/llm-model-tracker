@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-27T22:31:12.021Z",
+  "lastUpdated": "2026-12-28T22:31:24.664Z",
   "source": "OpenRouter",
   "currency": "USD",
   "unit": "per_1m_tokens",
-  "matchedCount": 105,
+  "matchedCount": 104,
   "totalModels": 209,
   "prices": {
     "anthropic-claude-fable-5": {
@@ -198,15 +198,15 @@
     "deepseek-v4": {
       "sourceId": "deepseek/deepseek-v4-pro",
       "sourceName": "DeepSeek V4 Pro 0423",
-      "inputPerM": 0.89,
-      "outputPerM": 1.5069,
+      "inputPerM": 0.8587,
+      "outputPerM": 1.5217,
       "cacheReadPerM": 0.2,
       "variants": [
         {
           "sourceId": "deepseek/deepseek-v4-pro",
           "sourceName": "DeepSeek V4 Pro 0423",
-          "inputPerM": 0.89,
-          "outputPerM": 1.5069,
+          "inputPerM": 0.8587,
+          "outputPerM": 1.5217,
           "cacheReadPerM": 0.2
         },
         {
@@ -228,9 +228,9 @@
     "deepseek-v4-1-flash-1017": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1017",
       "sourceName": "DeepSeek V4.1 Flash 1017",
-      "inputPerM": 0.098,
-      "outputPerM": 0.294,
-      "cacheReadPerM": 0.0029
+      "inputPerM": 0.04,
+      "outputPerM": 0.3,
+      "cacheReadPerM": 0.0111
     },
     "deepseek-v4-1-flash-1214": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1214",
@@ -252,13 +252,6 @@
       "inputPerM": 1.32,
       "outputPerM": 3.96,
       "cacheReadPerM": 0.044
-    },
-    "google-gemini-2-5-pro": {
-      "sourceId": "google/gemini-2.5-pro-preview",
-      "sourceName": "Gemini 2.5 Pro Preview 06-05",
-      "inputPerM": 1.25,
-      "outputPerM": 10,
-      "cacheReadPerM": 0.125
     },
     "google-gemini-3-1-pro": {
       "sourceId": "google/gemini-3.1-pro-preview",
@@ -389,23 +382,22 @@
     "google-gemma-4": {
       "sourceId": "google/gemma-4-26b-a4b-it",
       "sourceName": "Gemma 4 26B A4B",
-      "inputPerM": 0.0562,
-      "outputPerM": 0.1688,
-      "cacheReadPerM": 0.0281,
+      "inputPerM": 0.0638,
+      "outputPerM": 0.1913,
+      "cacheReadPerM": 0.0319,
       "variants": [
         {
           "sourceId": "google/gemma-4-26b-a4b-it",
           "sourceName": "Gemma 4 26B A4B",
-          "inputPerM": 0.0562,
-          "outputPerM": 0.1688,
-          "cacheReadPerM": 0.0281
+          "inputPerM": 0.0638,
+          "outputPerM": 0.1913,
+          "cacheReadPerM": 0.0319
         },
         {
           "sourceId": "google/gemma-4-31b-it",
           "sourceName": "Gemma 4 31B",
-          "inputPerM": 0.069,
-          "outputPerM": 0.116,
-          "cacheReadPerM": 0.034
+          "inputPerM": 0.2,
+          "outputPerM": 0.4
         }
       ]
     },
@@ -880,9 +872,9 @@
     "qwen-3-8-27b": {
       "sourceId": "qwen/qwen3.8-27b",
       "sourceName": "Qwen3.8 27B",
-      "inputPerM": 0.04,
-      "outputPerM": 2.3,
-      "cacheReadPerM": 0.02
+      "inputPerM": 0.06,
+      "outputPerM": 1.96,
+      "cacheReadPerM": 0.059
     },
     "qwen-3-8-flash": {
       "sourceId": "qwen/qwen3.8-flash",
