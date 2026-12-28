@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-28T21:05:01.849Z",
+  "lastUpdated": "2026-12-28T22:31:39.657Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI4L2Fpcy1naWZ0LXRvLXdvcmtlcnMtaW4tMjAyNy1jb3VsZC1iZS1tb3JlLXNlY3VyaXR5LWhvbGVzLXRvLXBhdGNoLw==",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI4L29wZW5haS10aGlua3MtcGVycGxleGl0eS1jb3VsZC1oZWxwLXB1dC1hLXNwZWVkLWxpbWl0LW9uLWFpLXJlc2VhcmNoZXJzLXNlZS1zb21lLWJsaW5kLXNwb3RzLw==",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI4L3doZW4tb3BlbmFpLXNoaXBzLXlvdXItcm9hZG1hcC01LWxlc3NvbnMtZm9yLWFpLWZvdW5kZXJzLWluLTIwMjcv",
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -64,15 +82,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI4L29wZW5haS10aGlua3MtcGVycGxleGl0eS1jb3VsZC1oZWxwLXB1dC1hLXNwZWVkLWxpbWl0LW9uLWFpLXJlc2VhcmNoZXJzLXNlZS1zb21lLWJsaW5kLXNwb3RzLw==",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-28T08:55:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI3L3RydW1wLXdhcm5zLXJlcHVibGljYW5zLXRoYXQtY2hpcC1leHBvcnQtYmlsbC13b3VsZC1tYWtlLWF0dGFjay1vbi10YWl3YW4taW5ldml0YWJsZS8=",
@@ -199,15 +208,6 @@
       "source": "The Verge AI",
       "providerTag": "OpenAI",
       "publishedAt": "2026-12-24T10:50:37.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzIzL3NhbS1hbHRtYW4tcHJvcG9zZXMtYS1uZXctZmVkZXJhbC1hZ2VuY3ktc2F5cy1haS1zYWZldHktcmVxdWlyZXMtdGhlLWF0dGVudGlvbi1vZi10aGUtZmVkZXJhbC1nb3Zlcm5tZW50Lw==",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-23T22:19:38.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hdm9pZC1hbWVyaWNhbmlzbXMtZHJvd25pbmctaW4tYWktY29tcGxhaW50cy11ay1qdWRnZS1zdWdnZXN0cy1iZXR0ZXItcHJvbXB0cy8=",
