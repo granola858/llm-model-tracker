@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-28T15:06:21.088Z",
+  "lastUpdated": "2026-12-28T18:06:51.993Z",
   "items": [
     {
       "provider": "OpenAI",
       "name": "GPT Astra 6.4+",
       "date": "2027-02-28",
       "precision": "by",
-      "probability": 0.75,
+      "probability": 0.765,
       "url": "https://polymarket.com/event/gpt-astra-6pt4-released-by"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Grok 4.8+",
       "date": "2026-12-31",
       "precision": "near",
-      "probability": 0.905,
+      "probability": 0.915,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {

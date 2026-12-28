@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-28T15:06:18.449Z",
+  "lastUpdated": "2026-12-28T18:06:49.955Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9wcm9kdWN0cy1hbmQtcGxhdGZvcm1zL3Byb2R1Y3RzL3NlYXJjaC9uZXcteWVhcnMtcmVzb2x1dGlvbnMtdGlwcy0yMDI3Lw==",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\">See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s reso...",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjI4NjcvdHJ1bXAtZXhwb3J0LWNvbnRyb2xzLW1vZGVybml6YXRpb24tYWN0",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-28T15:13:10.000Z"
+    },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vc2VjdXJpdHkvMjAyNi8xMi8yMDI2LXdhcy10aGUteWVhci10aGF0LWFpLWNoYW5nZWQtc2VjdXJpdHktZm9yZXZlci8=",
       "title": "2026 was the year that AI changed security forever",
@@ -226,15 +244,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-23T16:01:07.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjE5ODYvY2xhdWRlLWlzLXJlZnVzaW5nLXRvLWRvLWEtdG9uLW9mLW1hdGgtbm93",
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-23T15:13:22.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2FuaW1hdGluZy13b3JsZHM=",
@@ -532,15 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-16T16:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2h1Z2dpbmdmYWNlL2h1Z2dpbmctZmFjZS1tZW1vLXNlcmllcy1zZWN1cml0eQ==",
-      "title": "Hugging Face Memo Series",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-16T12:20:44.000Z"
     }
   ]
 }
