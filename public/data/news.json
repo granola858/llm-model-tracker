@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-28T09:08:44.828Z",
+  "lastUpdated": "2026-12-28T12:08:29.340Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjEwMTIvYWktcmFjZS1ydXNoLW9wZW5haS1hbnRocm9waWMtd2lu",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of ...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-28T12:00:00.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI3L3RydW1wLXdhcm5zLXJlcHVibGljYW5zLXRoYXQtY2hpcC1leHBvcnQtYmlsbC13b3VsZC1tYWtlLWF0dGFjay1vbi10YWl3YW4taW5ldml0YWJsZS8=",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -217,15 +226,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-23T12:30:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2ZlYXR1cmVzLzEwNTUxMzkvbm8taHVtYW4taW4tdGhlLWxvb3A=",
-      "title": "No human in the loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so a...",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge AI",
-      "providerTag": "xAI",
-      "publishedAt": "2026-12-23T12:00:00.000Z"
     },
     {
       "id": "OpenAI News-aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2FuaW1hdGluZy13b3JsZHM=",
