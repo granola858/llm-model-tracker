@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T22:31:41.461Z",
+  "lastUpdated": "2026-12-29T00:16:03.883Z",
   "items": [
     {
       "provider": "OpenAI",
@@ -30,8 +30,16 @@
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.3,
+      "probability": 0.275,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
+    },
+    {
+      "provider": "xAI",
+      "name": "Grok 4.8+",
+      "date": "2026-12-31",
+      "precision": "near",
+      "probability": 0.945,
+      "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
       "provider": "DeepSeek",
