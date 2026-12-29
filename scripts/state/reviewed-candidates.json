@@ -1,16 +1,4 @@
 {
-  "openrouter:qwen/qwen4-max": "2026-11-17",
-  "news:https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/": "2026-11-17",
-  "news:https://openai.com/index/lvmh-media-division-partnership": "2026-11-17",
-  "news:https://openai.com/index/the-kings-trust-and-openai": "2026-11-17",
-  "openrouter:openai/gpt-6.2-astra": "2026-11-21",
-  "openrouter:openai/gpt-6.2-sol": "2026-11-21",
-  "openrouter:google/gemini-4-neon": "2026-11-21",
-  "openrouter:mistralai/pixtral-large-2502": "2026-11-21",
-  "openrouter:openai/gpt-6.2-astra-pro": "2026-11-21",
-  "openrouter:openai/gpt-6.2-sol-pro": "2026-11-21",
-  "news:https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/": "2026-11-21",
-  "news:https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/": "2026-11-21",
   "news:https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/": "2026-11-24",
   "news:https://openai.com/index/introducing-shirudo": "2026-11-24",
   "news:https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": "2026-11-26",
@@ -53,5 +41,7 @@
   "openrouter:openai/gpt-6.2-cyber": "2026-12-22",
   "news:https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-22",
   "news:https://openai.com/index/voyager": "2026-12-22",
-  "news:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": "2026-12-23"
+  "news:https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": "2026-12-23",
+  "news:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "2026-12-29",
+  "news:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": "2026-12-29"
 }
