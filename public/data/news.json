@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-29T09:06:25.567Z",
+  "lastUpdated": "2026-12-29T12:08:36.648Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjMxNjcvYW50aHJvcGljLWNsYXVkZS11bWJlci1maW5jaC1tb2R1bGUtZGV2aWNlLXNjYW5uZXI=",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2026-12-29T11:11:29.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI4L2Fpcy1naWZ0LXRvLXdvcmtlcnMtaW4tMjAyNy1jb3VsZC1iZS1tb3JlLXNlY3VyaXR5LWhvbGVzLXRvLXBhdGNoLw==",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -226,15 +235,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-23T17:22:03.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjIxMDcvYW50aHJvcGljLW1ldHItZXZhbHVhdGlvbi1jaGVhdGluZy1zYWZlZ3VhcmRz",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-23T16:07:21.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hcnMtbGl2ZS1mcm9tLWFuLWFpLWJpbGwtb2YtcmlnaHRzLXRvLXN0YXRlLWxldmVsLWFjdGlvbi8=",
