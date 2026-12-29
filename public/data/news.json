@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-29T15:05:42.567Z",
+  "lastUpdated": "2026-12-29T18:07:15.963Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI5L252aWRpYXMtYWktZW1waXJlLWEtbG9vay1hdC1pdHMtdG9wLXN0YXJ0dXAtaW52ZXN0bWVudHMv",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-29T16:05:00.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI5L2FpLXdpbGwtZ2V0LWNoZWFwZXItdG8tdXNlLWFuZC1wcmljaWVyLXRvLWJ1aWxkLWluLTIwMjcv",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-29T15:45:00.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2dvb2dsZS1hbm5vdW5jZW1lbnRzLXJlY2FwLTIwMjYv",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemin...",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS90ZWNobm9sb2d5L2FpL2dvb2dsZS1haS11cGRhdGVzLWRlY2VtYmVyLTIwMjYv",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nfg-mockup-placeholder-image.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-29T15:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2dhbWVzLzEwNjMxODgvc29ueS1wbGF5c3RhdGlvbi1wb2xpY3ktdXBkYXRlLWFpLXRyYWluaW5n",
       "title": "PlayStation has been training AI on your personal data for months",
@@ -199,24 +235,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI0L3doeS10ZWNoLW1hZGUtdXMtZmVlbC1pbnNhbmUtdGhpcy15ZWFyLw==",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-24T16:01:28.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI0L3BvcHVsYXItdG8tZG8tYXBwLXRoaW5ncy1ub3ctd29ya3Mtd2l0aC1jaGF0Z3B0LWFuZC1jbGF1ZGUv",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "providerTag": "OpenAI",
-      "publishedAt": "2026-12-24T15:00:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hdm9pZC1hbWVyaWNhbmlzbXMtZHJvd25pbmctaW4tYWktY29tcGxhaW50cy11ay1qdWRnZS1zdWdnZXN0cy1iZXR0ZXItcHJvbXB0cy8=",
@@ -523,24 +541,6 @@
       "source": "Hugging Face Blog",
       "providerTag": "General",
       "publishedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL3Ntb2xzd2FybQ==",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "id": "Google AI Blog-aHR0cHM6Ly9ibG9nLmdvb2dsZS9pbm5vdmF0aW9uLWFuZC1haS9tb2RlbHMtYW5kLXJlc2VhcmNoL2dlbWluaS1tb2RlbHMvZ2VtaW5pLXRpdGFuaXVtLWZyb250aWVyLWN5YmVyLWRlZmVuc2Uv",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\">Gemini Titanium is our frontier cybersecurity model with state-of-the-art performanc...",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI Blog",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-16T16:00:00.000Z"
     }
   ]
 }
