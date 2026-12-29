@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T22:31:24.664Z",
+  "lastUpdated": "2026-12-29T22:31:32.367Z",
   "source": "OpenRouter",
   "currency": "USD",
   "unit": "per_1m_tokens",
@@ -198,15 +198,15 @@
     "deepseek-v4": {
       "sourceId": "deepseek/deepseek-v4-pro",
       "sourceName": "DeepSeek V4 Pro 0423",
-      "inputPerM": 0.8587,
-      "outputPerM": 1.5217,
+      "inputPerM": 0.8789,
+      "outputPerM": 1.5069,
       "cacheReadPerM": 0.2,
       "variants": [
         {
           "sourceId": "deepseek/deepseek-v4-pro",
           "sourceName": "DeepSeek V4 Pro 0423",
-          "inputPerM": 0.8587,
-          "outputPerM": 1.5217,
+          "inputPerM": 0.8789,
+          "outputPerM": 1.5069,
           "cacheReadPerM": 0.2
         },
         {
@@ -235,9 +235,9 @@
     "deepseek-v4-1-flash-1214": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1214",
       "sourceName": "DeepSeek V4.1 Flash 1214",
-      "inputPerM": 0.02,
-      "outputPerM": 0.1,
-      "cacheReadPerM": 0.018
+      "inputPerM": 0.015,
+      "outputPerM": 0.06,
+      "cacheReadPerM": 0.0003
     },
     "deepseek-v4-flash-0731": {
       "sourceId": "deepseek/deepseek-v4-flash-0731",
@@ -396,8 +396,9 @@
         {
           "sourceId": "google/gemma-4-31b-it",
           "sourceName": "Gemma 4 31B",
-          "inputPerM": 0.2,
-          "outputPerM": 0.4
+          "inputPerM": 0.103,
+          "outputPerM": 0.173,
+          "cacheReadPerM": 0.052
         }
       ]
     },
@@ -767,16 +768,14 @@
     "qwen-3": {
       "sourceId": "qwen/qwen3-235b-a22b-2507",
       "sourceName": "Qwen3 235B A22B Instruct 2507",
-      "inputPerM": 0.14,
-      "outputPerM": 0.8,
-      "cacheReadPerM": 0.05,
+      "inputPerM": 0.09,
+      "outputPerM": 0.55,
       "variants": [
         {
           "sourceId": "qwen/qwen3-235b-a22b-2507",
           "sourceName": "Qwen3 235B A22B Instruct 2507",
-          "inputPerM": 0.14,
-          "outputPerM": 0.8,
-          "cacheReadPerM": 0.05
+          "inputPerM": 0.09,
+          "outputPerM": 0.55
         },
         {
           "sourceId": "qwen/qwen3-32b",
@@ -949,8 +948,9 @@
     "qwen-qwen4-35b-a3b": {
       "sourceId": "qwen/qwen4-35b-a3b",
       "sourceName": "Qwen4 35B A3B",
-      "inputPerM": 0.02,
-      "outputPerM": 0.15
+      "inputPerM": 0.06,
+      "outputPerM": 0.36,
+      "cacheReadPerM": 0.003
     },
     "qwen-qwen4-max": {
       "sourceId": "qwen/qwen4-max",
