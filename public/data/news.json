@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-30T12:08:19.863Z",
+  "lastUpdated": "2026-12-30T15:05:37.608Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MzUzNC9nb29nbGUtZ2VtaW5pLWh5ZHJvZ2VuLWNhcmJvbi1haS1jb2RlLXRoZWZ0LWZiaQ==",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t...",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "providerTag": "Google",
+      "publishedAt": "2026-12-30T14:28:47.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjMwMjgvbnZpZGlhLW5lb2Nsb3VkLWNvcmV3ZWF2ZS1maW5hbmNpbmc=",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-30T13:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjE0MTcvYWktc2VjdXJpdHktaHVnZ2luZy1mYWNlLW9wZW5haS1hbnRocm9waWM=",
       "title": "The year AI hacked it all",
@@ -181,24 +199,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-28T13:00:38.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjIxNjkvZ21haWwtYWktaW5ib3gtbWV0YS1tdXNlLWNoYXRncHQtZG90cy1hZ2VudHM=",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-28T13:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2MjAyMy9wYW5ncmFtLWFpLXdyaXRpbmctMjAyNg==",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c...",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-28T12:30:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI3L3RydW1wLXdhcm5zLXJlcHVibGljYW5zLXRoYXQtY2hpcC1leHBvcnQtYmlsbC13b3VsZC1tYWtlLWF0dGFjay1vbi10YWl3YW4taW5ldml0YWJsZS8=",
