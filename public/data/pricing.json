@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T22:31:32.367Z",
+  "lastUpdated": "2026-12-30T22:31:25.403Z",
   "source": "OpenRouter",
   "currency": "USD",
   "unit": "per_1m_tokens",
@@ -198,16 +198,16 @@
     "deepseek-v4": {
       "sourceId": "deepseek/deepseek-v4-pro",
       "sourceName": "DeepSeek V4 Pro 0423",
-      "inputPerM": 0.8789,
-      "outputPerM": 1.5069,
-      "cacheReadPerM": 0.2,
+      "inputPerM": 0.8991,
+      "outputPerM": 1.7982,
+      "cacheReadPerM": 0.0745,
       "variants": [
         {
           "sourceId": "deepseek/deepseek-v4-pro",
           "sourceName": "DeepSeek V4 Pro 0423",
-          "inputPerM": 0.8789,
-          "outputPerM": 1.5069,
-          "cacheReadPerM": 0.2
+          "inputPerM": 0.8991,
+          "outputPerM": 1.7982,
+          "cacheReadPerM": 0.0745
         },
         {
           "sourceId": "deepseek/deepseek-v4-flash",
@@ -235,9 +235,9 @@
     "deepseek-v4-1-flash-1214": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1214",
       "sourceName": "DeepSeek V4.1 Flash 1214",
-      "inputPerM": 0.015,
-      "outputPerM": 0.06,
-      "cacheReadPerM": 0.0003
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.003
     },
     "deepseek-v4-flash-0731": {
       "sourceId": "deepseek/deepseek-v4-flash-0731",
@@ -382,23 +382,23 @@
     "google-gemma-4": {
       "sourceId": "google/gemma-4-26b-a4b-it",
       "sourceName": "Gemma 4 26B A4B",
-      "inputPerM": 0.0638,
-      "outputPerM": 0.1913,
-      "cacheReadPerM": 0.0319,
+      "inputPerM": 0.0455,
+      "outputPerM": 0.221,
+      "cacheReadPerM": 0.0227,
       "variants": [
         {
           "sourceId": "google/gemma-4-26b-a4b-it",
           "sourceName": "Gemma 4 26B A4B",
-          "inputPerM": 0.0638,
-          "outputPerM": 0.1913,
-          "cacheReadPerM": 0.0319
+          "inputPerM": 0.0455,
+          "outputPerM": 0.221,
+          "cacheReadPerM": 0.0227
         },
         {
           "sourceId": "google/gemma-4-31b-it",
           "sourceName": "Gemma 4 31B",
-          "inputPerM": 0.103,
-          "outputPerM": 0.173,
-          "cacheReadPerM": 0.052
+          "inputPerM": 0.087,
+          "outputPerM": 0.146,
+          "cacheReadPerM": 0.044
         }
       ]
     },
