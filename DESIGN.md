@@ -221,7 +221,7 @@ components:
 ## Typography
 
 **Display Font:** Noto Sans TC 900（後援 PingFang TC、Microsoft JhengHei、sans-serif）
-**Body Font:** Noto Sans TC 400／700（同一字族、自行託管，經 @fontsource 載入 400、700、900 三個字重）
+**Body Font:** Noto Sans TC 400／700（同一字族，經 Google Fonts CDN 載入 400、700、900 三個字重，採 `display=optional` 避免字體跳動）
 
 **Character:** 一個字族撐起整套字級。大日期數字是唯一的展示聲音，以 900 字重、負字距、0.85 行高印成日曆上那個巨大的數字；其餘字級克制，靠粗細而非尺寸分層。全域開啟等寬數字，日期與數量才能對齊。
 

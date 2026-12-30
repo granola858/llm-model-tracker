@@ -1,6 +1,3 @@
-@import '@fontsource/noto-sans-tc/400.css';
-@import '@fontsource/noto-sans-tc/700.css';
-@import '@fontsource/noto-sans-tc/900.css';
 @import 'tailwindcss';
 
 /* 撕日曆・夜間版：墨底、紙白字；燙金只給旗艦，朱紅只給紅日，農民曆綠只給「上次造訪後新增」 */
