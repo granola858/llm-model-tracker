@@ -1,11 +1,38 @@
 {
-  "lastUpdated": "2026-12-29T22:31:47.057Z",
+  "lastUpdated": "2026-12-30T00:14:12.655Z",
   "totalSources": 7,
   "items": [
     {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI5L21ldGEtaGFzLWJlZW4tc2VsbGluZy1hLXN1bm55LXN0b3J5LWFib3V0LWFpLWJ1dC1pbi1wcml2YXRlLWl0cy1jaGllZi1haS1vZmZpY2VyLXBhaW50ZWQtYS1kaWZmZXJlbnQtcGljdHVyZS8=",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI5L3dlLWR1Zy13ZS1wZXN0ZXJlZC13ZS1wdWJsaXNoZWQtb3VyLWZhdm9yaXRlLXNjb29wcy1vZi0yMDI2Lw==",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-29T23:23:56.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjM0MDIvbWV0YS1haS1hbGV4YW5kci13YW5nLXJlY29yZGluZw==",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-29T22:44:41.000Z"
+    },
+    {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI5L3hwZW5nLWNlby1zYXlzLWh1bWFub2lkLXJvYm90cy1jb3VsZC1iZWNvbWUtbW9yZS1wcm9maXRhYmxlLXRoYW4taXRzLWNhcnMv",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "source": "TechCrunch AI",
       "providerTag": "General",
@@ -201,24 +228,6 @@
       "publishedAt": "2026-12-26T21:30:32.000Z"
     },
     {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI2L3N0dWR5LWZpbmRzLWFpLWNoYXRib3RzLWFiYW5kb24tc2FmZS1tZWRpY2FsLWFkdmljZS13aGVuLXVzZXJzLXB1c2gtYmFjay8=",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-26T18:25:12.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI1LzIwMjYtd2FzLXRoZS15ZWFyLWFpLXBhY2UtcXVpdHRpbmctYmVjYW1lLWEtdGhpbmcv",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-25T23:25:29.000Z"
-    },
-    {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTc3MDcvamVuc2VuLWh1YW5nLWZvdW5kZXItbXl0aA==",
       "title": "Jensen Huang and the dark side of the founder myth",
       "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about...",
@@ -226,15 +235,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-25T12:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjI2OTIvcmFiYml0LXIxLXJlYmlydGgtb3MzLXNvZnR3YXJlLXVwZGF0ZQ==",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-24T18:00:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hdm9pZC1hbWVyaWNhbmlzbXMtZHJvd25pbmctaW4tYWktY29tcGxhaW50cy11ay1qdWRnZS1zdWdnZXN0cy1iZXR0ZXItcHJvbXB0cy8=",
