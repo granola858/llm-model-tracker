@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-31T18:06:47.820Z",
+  "lastUpdated": "2026-12-31T21:05:04.490Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzMxL2FpLWlzLWNvbWluZy11cC13aXRoLW1hdGgtdGhhdC1ldmVuLWV4cGVydHMtZmluZC1zdHJhbmdlLw==",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2026-12-31T19:27:58.000Z"
+    },
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzMxL3RoZS1haS1ncmF2ZXlhcmQtYS1ydW5uaW5nLWxpc3Qtb2YtcHJvamVjdHMtYW5kLXN0YXJ0dXBzLXRoYXQtZGlkbnQtbWFrZS1pdC8=",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "providerTag": "OpenAI",
+      "publishedAt": "2026-12-31T18:30:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3JlcG9ydC8xMDU3NzUzL2FpLXRlY2gtZGF0YS1jZW50ZXItaW5mbHVlbmNlLWVuZXJneS1lbGVjdHJpY2l0eS1ncmlkcw==",
       "title": "2026’s biggest power play",
@@ -64,6 +82,15 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FnZW50aWMtcmVzb3VyY2UtZGlzY292ZXJ5",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-30T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI5L3dlLWR1Zy13ZS1wZXN0ZXJlZC13ZS1wdWJsaXNoZWQtb3VyLWZhdm9yaXRlLXNjb29wcy1vZi0yMDI2Lw==",
@@ -217,24 +244,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-27T22:15:00.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI3L2dvb2dsZS1zYXlzLWl0cy1hZGRpbmctZ3VhcmRyYWlscy10by1wcmV2ZW50LWdlbWluaS1mcm9tLXdlYWtlbmluZy1jcnlwdG9ncmFwaHkv",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "providerTag": "Google",
-      "publishedAt": "2026-12-27T19:32:22.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI3L2FzaWEtcGFjaWZpYy1lbmRzLTIwMjYtb24taGlnaC1jeWJlci1hbGVydC8=",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-27T17:00:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hdm9pZC1hbWVyaWNhbmlzbXMtZHJvd25pbmctaW4tYWktY29tcGxhaW50cy11ay1qdWRnZS1zdWdnZXN0cy1iZXR0ZXItcHJvbXB0cy8=",
@@ -532,15 +541,6 @@
       "source": "Google AI Blog",
       "providerTag": "Google",
       "publishedAt": "2026-12-17T14:00:00.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL21hcHBpbmctZXZhbHVhdGlvbi1lY29zeXN0ZW0=",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-17T00:00:00.000Z"
     }
   ]
 }
