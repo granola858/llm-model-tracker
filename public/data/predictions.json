@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-31T21:05:06.984Z",
+  "lastUpdated": "2026-12-31T22:31:41.791Z",
   "items": [
     {
       "provider": "OpenAI",
       "name": "GPT Astra 6.4+",
       "date": "2027-02-28",
       "precision": "by",
-      "probability": 0.825,
+      "probability": 0.82,
       "url": "https://polymarket.com/event/gpt-astra-6pt4-released-by"
     },
     {
@@ -14,7 +14,7 @@
       "name": "Claude Fable 5.3+",
       "date": "2027-01-31",
       "precision": "by",
-      "probability": 0.635,
+      "probability": 0.62,
       "url": "https://polymarket.com/event/next-fable-model-5pt3-released-byptptpt"
     },
     {
@@ -22,7 +22,7 @@
       "name": "Gemini Argon",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.076,
+      "probability": 0.0755,
       "url": "https://polymarket.com/event/next-gemini-argon-released-byptptpt-20261014"
     },
     {
@@ -30,15 +30,15 @@
       "name": "Muse Wonder 1.1+",
       "date": "2027-01-31",
       "precision": "after",
-      "probability": 0.31,
+      "probability": 0.35,
       "url": "https://polymarket.com/event/next-muse-wonder-1pt1-released-byptptpt"
     },
     {
       "provider": "xAI",
       "name": "Grok 4.8+",
-      "date": "2027-01-04",
+      "date": "2026-12-31",
       "precision": "near",
-      "probability": 0.78,
+      "probability": 0.735,
       "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by"
     },
     {
@@ -46,7 +46,7 @@
       "name": "DeepSeek Pro",
       "date": "2027-02-28",
       "precision": "by",
-      "probability": 0.58,
+      "probability": 0.57,
       "url": "https://polymarket.com/event/next-deepseek-pro-released-byptptpt"
     }
   ]
