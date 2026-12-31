@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T22:31:25.403Z",
+  "lastUpdated": "2026-12-31T22:31:31.396Z",
   "source": "OpenRouter",
   "currency": "USD",
   "unit": "per_1m_tokens",
@@ -198,16 +198,16 @@
     "deepseek-v4": {
       "sourceId": "deepseek/deepseek-v4-pro",
       "sourceName": "DeepSeek V4 Pro 0423",
-      "inputPerM": 0.8991,
-      "outputPerM": 1.7982,
-      "cacheReadPerM": 0.0745,
+      "inputPerM": 1.3,
+      "outputPerM": 2.6,
+      "cacheReadPerM": 0.1,
       "variants": [
         {
           "sourceId": "deepseek/deepseek-v4-pro",
           "sourceName": "DeepSeek V4 Pro 0423",
-          "inputPerM": 0.8991,
-          "outputPerM": 1.7982,
-          "cacheReadPerM": 0.0745
+          "inputPerM": 1.3,
+          "outputPerM": 2.6,
+          "cacheReadPerM": 0.1
         },
         {
           "sourceId": "deepseek/deepseek-v4-flash",
@@ -221,9 +221,9 @@
     "deepseek-v4-1-flash": {
       "sourceId": "deepseek/deepseek-v4.1-flash",
       "sourceName": "DeepSeek V4.1 Flash",
-      "inputPerM": 0.05,
-      "outputPerM": 0.24,
-      "cacheReadPerM": 0.018
+      "inputPerM": 0.13,
+      "outputPerM": 0.59,
+      "cacheReadPerM": 0.002
     },
     "deepseek-v4-1-flash-1017": {
       "sourceId": "deepseek/deepseek-v4.1-flash-1017",
@@ -396,9 +396,9 @@
         {
           "sourceId": "google/gemma-4-31b-it",
           "sourceName": "Gemma 4 31B",
-          "inputPerM": 0.087,
-          "outputPerM": 0.146,
-          "cacheReadPerM": 0.044
+          "inputPerM": 0.059,
+          "outputPerM": 0.098,
+          "cacheReadPerM": 0.029
         }
       ]
     },
@@ -948,9 +948,8 @@
     "qwen-qwen4-35b-a3b": {
       "sourceId": "qwen/qwen4-35b-a3b",
       "sourceName": "Qwen4 35B A3B",
-      "inputPerM": 0.06,
-      "outputPerM": 0.36,
-      "cacheReadPerM": 0.003
+      "inputPerM": 0.02,
+      "outputPerM": 0.15
     },
     "qwen-qwen4-max": {
       "sourceId": "qwen/qwen4-max",
