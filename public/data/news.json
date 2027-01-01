@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2027-01-01T21:04:43.661Z",
+  "lastUpdated": "2027-01-01T22:31:29.973Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3RlY2gvMTA2NDA4NS9wbGF1ZC1kYXRhLWJyZWFjaC1kZWNlbWJlci0yMDI2LWFpLXJlY29yZGVy",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where...",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2027-01-01T21:08:31.000Z"
+    },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI3LzAxLzAxL3NvY2lhbC1tZWRpYXMtbmV4dC1ldm9sdXRpb24tdXNlci1jb250cm9sbGVkLWFsZ29yaXRobXMv",
       "title": "How to regain control of your feed if you’re sticking with social media",
@@ -199,15 +208,6 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-29T13:57:14.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTg2NzQvY2xhdWRlLWRvY3Mtc2xpZGVzLW9mZmljZS1zdWl0ZS1haS1zbG9w",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI4L2Fpcy1naWZ0LXRvLXdvcmtlcnMtaW4tMjAyNy1jb3VsZC1iZS1tb3JlLXNlY3VyaXR5LWhvbGVzLXRvLXBhdGNoLw==",
