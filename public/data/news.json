@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2027-01-01T18:06:32.436Z",
+  "lastUpdated": "2027-01-01T21:04:43.661Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI3LzAxLzAxL3NvY2lhbC1tZWRpYXMtbmV4dC1ldm9sdXRpb24tdXNlci1jb250cm9sbGVkLWFsZ29yaXRobXMv",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "providerTag": "General",
+      "publishedAt": "2027-01-01T18:00:00.000Z"
+    },
     {
       "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjM5ODUvYW50aHJvcGljLWNsYXVkZS1jaGF0LWxvY2F0aW9uLWRhdGEtc2lmdA==",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -244,15 +253,6 @@
       "source": "Ars Technica AI",
       "providerTag": "General",
       "publishedAt": "2026-12-28T13:00:38.000Z"
-    },
-    {
-      "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI3L3RydW1wLXdhcm5zLXJlcHVibGljYW5zLXRoYXQtY2hpcC1leHBvcnQtYmlsbC13b3VsZC1tYWtlLWF0dGFjay1vbi10YWl3YW4taW5ldml0YWJsZS8=",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-27T22:15:00.000Z"
     },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNi8xMi9hdm9pZC1hbWVyaWNhbmlzbXMtZHJvd25pbmctaW4tYWktY29tcGxhaW50cy11ay1qdWRnZS1zdWdnZXN0cy1iZXR0ZXItcHJvbXB0cy8=",
