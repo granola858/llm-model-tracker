@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T22:31:31.396Z",
+  "lastUpdated": "2027-01-01T22:31:18.845Z",
   "source": "OpenRouter",
   "currency": "USD",
   "unit": "per_1m_tokens",
@@ -270,16 +270,16 @@
     "google-gemini-3-6-flash": {
       "sourceId": "google/gemini-3.6-flash",
       "sourceName": "Gemini 3.6 Flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15,
       "variants": [
         {
           "sourceId": "google/gemini-3.6-flash",
           "sourceName": "Gemini 3.6 Flash",
-          "inputPerM": 0.75,
-          "outputPerM": 3.75,
-          "cacheReadPerM": 0.075
+          "inputPerM": 1.5,
+          "outputPerM": 7.5,
+          "cacheReadPerM": 0.15
         },
         {
           "sourceId": "google/gemini-3.5-flash-lite",
@@ -293,16 +293,16 @@
     "google-gemini-3-7-flash": {
       "sourceId": "google/gemini-3.7-flash",
       "sourceName": "Gemini 3.7 Flash",
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
-      "cacheReadPerM": 0.075
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
+      "cacheReadPerM": 0.15
     },
     "google-gemini-3-8-flash": {
       "sourceId": "google/gemini-3.8-flash",
       "sourceName": "Gemini 3.8 Flash",
-      "inputPerM": 0.825,
-      "outputPerM": 4.125,
-      "cacheReadPerM": 0.0825
+      "inputPerM": 1.65,
+      "outputPerM": 8.25,
+      "cacheReadPerM": 0.165
     },
     "google-gemini-3-flash": {
       "sourceId": "google/gemini-3-flash-preview",
@@ -355,14 +355,16 @@
     "google-gemma-3": {
       "sourceId": "google/gemma-3-4b-it",
       "sourceName": "Gemma 3 4B",
-      "inputPerM": 0.05,
-      "outputPerM": 0.1,
+      "inputPerM": 0.04,
+      "outputPerM": 0.05,
+      "cacheReadPerM": 0.02,
       "variants": [
         {
           "sourceId": "google/gemma-3-4b-it",
           "sourceName": "Gemma 3 4B",
-          "inputPerM": 0.05,
-          "outputPerM": 0.1
+          "inputPerM": 0.04,
+          "outputPerM": 0.05,
+          "cacheReadPerM": 0.02
         },
         {
           "sourceId": "google/gemma-3-12b-it",
@@ -814,8 +816,8 @@
         {
           "sourceId": "qwen/qwen3.5-27b",
           "sourceName": "Qwen3.5-27B",
-          "inputPerM": 0.26,
-          "outputPerM": 2.6
+          "inputPerM": 0.195,
+          "outputPerM": 1.56
         }
       ]
     },
@@ -829,9 +831,8 @@
     "qwen-3-6-27b": {
       "sourceId": "qwen/qwen3.6-27b",
       "sourceName": "Qwen3.6 27B",
-      "inputPerM": 0.45,
-      "outputPerM": 3.2,
-      "cacheReadPerM": 0.1
+      "inputPerM": 0.32,
+      "outputPerM": 3.2
     },
     "qwen-3-6-35b": {
       "sourceId": "qwen/qwen3.6-35b-a3b",
