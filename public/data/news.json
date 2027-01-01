@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2027-01-01T12:08:21.552Z",
+  "lastUpdated": "2027-01-01T18:06:32.436Z",
   "totalSources": 7,
   "items": [
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjM5ODUvYW50aHJvcGljLWNsYXVkZS1jaGF0LWxvY2F0aW9uLWRhdGEtc2lmdA==",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need a...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "providerTag": "Anthropic",
+      "publishedAt": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDYyNDcyL3N0YXRlLXRlY2gtYWktbGF3cy0yMDI3",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic ...",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "providerTag": "General",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
     {
       "id": "Ars Technica AI-aHR0cHM6Ly9hcnN0ZWNobmljYS5jb20vYWkvMjAyNy8wMS9waHlzaWNhbC1haXMtYmlnLXllYXItY2FtZS13aXRoLWZsYXNoaW5nLXdhcm5pbmctc2lnbnMtZm9yLXJvYm90bWF4eGluZy8=",
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -37,6 +55,15 @@
       "source": "The Verge AI",
       "providerTag": "General",
       "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FnZW50aWMtcmVzb3VyY2UtZGlzY292ZXJ5",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "summary": "點擊閱讀完整原文報導。",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "providerTag": "General",
+      "publishedAt": "2026-12-31T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzMwL2hvdy10by10dXJuLW9mZi1haS1pbi15b3VyLWdvb2dsZS1kb2NzLw==",
@@ -91,15 +118,6 @@
       "source": "TechCrunch AI",
       "providerTag": "General",
       "publishedAt": "2026-12-30T00:02:26.000Z"
-    },
-    {
-      "id": "Hugging Face Blog-aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2FnZW50aWMtcmVzb3VyY2UtZGlzY292ZXJ5",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
-      "summary": "點擊閱讀完整原文報導。",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face Blog",
-      "providerTag": "General",
-      "publishedAt": "2026-12-30T00:00:00.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI5L3dlLWR1Zy13ZS1wZXN0ZXJlZC13ZS1wdWJsaXNoZWQtb3VyLWZhdm9yaXRlLXNjb29wcy1vZi0yMDI2Lw==",
@@ -181,24 +199,6 @@
       "source": "The Verge AI",
       "providerTag": "Anthropic",
       "publishedAt": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL3BvbGljeS8xMDYyMjg3L2RlbW9jcmF0cy1jb25ncmVzcy10ZWNoLXBvbGljeS1haS1kYXRhLWNlbnRlcnM=",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabil...",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge AI",
-      "providerTag": "General",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "id": "The Verge AI-aHR0cHM6Ly93d3cudGhldmVyZ2UuY29tL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNjMxNjcvYW50aHJvcGljLWNsYXVkZS11bWJlci1maW5jaC1tb2R1bGUtZGV2aWNlLXNjYW5uZXI=",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The und...",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge AI",
-      "providerTag": "Anthropic",
-      "publishedAt": "2026-12-29T11:11:29.000Z"
     },
     {
       "id": "TechCrunch AI-aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzI4L2Fpcy1naWZ0LXRvLXdvcmtlcnMtaW4tMjAyNy1jb3VsZC1iZS1tb3JlLXNlY3VyaXR5LWhvbGVzLXRvLXBhdGNoLw==",
